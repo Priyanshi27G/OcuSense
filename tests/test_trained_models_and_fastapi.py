@@ -7,6 +7,7 @@ import json
 import os
 from pathlib import Path
 import subprocess
+import sys
 import tempfile
 import unittest
 
@@ -137,12 +138,11 @@ class TestTrainedModelsAndFastAPI(unittest.TestCase):
         self.assertIn(scr["screening_id"], r_csv.text)
 
     def test_alembic_initial_migration_on_fresh_db(self) -> None:
-        alembic_bin = REPO_ROOT / ".venv" / "bin" / "alembic"
         fresh_db = Path(self.tmpdir.name) / "alembic_migrated.db"
         env = dict(os.environ)
         env["HEMOLENS_DB_PATH"] = str(fresh_db)
         proc = subprocess.run(
-            [str(alembic_bin), "upgrade", "head"],
+            [sys.executable, "-m", "alembic", "upgrade", "head"],
             cwd=str(REPO_ROOT / "backend"),
             env=env,
             capture_output=True,
