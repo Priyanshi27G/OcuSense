@@ -1,0 +1,87 @@
+% ------------------------------------------------------------------
+%  HemoLens -- minimalist, classic Beamer theme
+% ------------------------------------------------------------------
+\ProvidesPackage{beamerthemehemolens}
+
+\RequirePackage[T1]{fontenc}
+\RequirePackage[default]{sourcesanspro}
+\RequirePackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,calc,shapes.geometric,fit,backgrounds}
+\RequirePackage{booktabs}
+\RequirePackage{xcolor}
+
+% ---------------- Colours ----------------
+\definecolor{hlNavy}{HTML}{1F3A5F}
+\definecolor{hlAccent}{HTML}{8C2F39}   % muted crimson (blood / haemoglobin)
+\definecolor{hlText}{HTML}{2B2B2B}
+\definecolor{hlGray}{HTML}{6B7280}
+\definecolor{hlLight}{HTML}{E5E7EB}
+\definecolor{hlPale}{HTML}{F5F6F8}
+
+\setbeamercolor{normal text}{fg=hlText,bg=white}
+\setbeamercolor{structure}{fg=hlNavy}
+\setbeamercolor{frametitle}{fg=hlNavy}
+\setbeamercolor{title}{fg=hlNavy}
+\setbeamercolor{subtitle}{fg=hlGray}
+\setbeamercolor{alerted text}{fg=hlAccent}
+\setbeamercolor{block title}{fg=hlNavy,bg=hlPale}
+\setbeamercolor{block body}{fg=hlText,bg=hlPale}
+\setbeamercolor{itemize item}{fg=hlAccent}
+\setbeamercolor{itemize subitem}{fg=hlGray}
+\setbeamercolor{enumerate item}{fg=hlNavy}
+
+% ---------------- Fonts ----------------
+\setbeamerfont{frametitle}{size=\Large,series=\bfseries}
+\setbeamerfont{title}{size=\LARGE,series=\bfseries}
+\setbeamerfont{subtitle}{size=\normalsize}
+\setbeamerfont{footline}{size=\scriptsize}
+\setbeamerfont{block title}{series=\bfseries,size=\normalsize}
+\setbeamerfont{itemize/enumerate subbody}{size=\normalsize}
+
+% ---------------- Layout ----------------
+\setbeamertemplate{navigation symbols}{}
+\setbeamersize{text margin left=1.1cm,text margin right=1.1cm}
+
+\setbeamertemplate{itemize item}{\raisebox{0.15ex}{\small$\bullet$}}
+\setbeamertemplate{itemize subitem}{\raisebox{0.1ex}{\scriptsize--}}
+\setbeamertemplate{enumerate item}{\insertenumlabel.}
+\setlength{\leftmargini}{1.2em}
+
+\setbeamertemplate{blocks}[default]
+\setbeamertemplate{block begin}{%
+  \par\vskip\medskipamount
+  \begin{beamercolorbox}[sep=6pt,leftskip=2pt,rightskip=2pt]{block title}%
+    \usebeamerfont*{block title}\insertblocktitle
+  \end{beamercolorbox}\vskip-2pt
+  \begin{beamercolorbox}[sep=6pt,leftskip=2pt,rightskip=2pt]{block body}%
+    \usebeamerfont{block body}\raggedright\setlength{\parindent}{0pt}\ignorespaces%
+}
+\setbeamertemplate{block end}{\end{beamercolorbox}\vskip\smallskipamount}
+
+% Frame title: left aligned with a thin rule beneath
+\setbeamertemplate{frametitle}{%
+  \vskip0.55cm
+  \begin{beamercolorbox}[leftskip=0cm,rightskip=0cm]{frametitle}%
+    \usebeamerfont{frametitle}\insertframetitle
+  \end{beamercolorbox}%
+  \vskip0.12cm
+  \makebox[0pt][l]{\color{hlLight}\rule{\linewidth}{0.5pt}}%
+  {\color{hlAccent}\rule[-0.4pt]{1.4cm}{1.3pt}}
+  \vskip0.05cm
+}
+
+% Footline
+\setbeamertemplate{footline}{%
+  \leavevmode
+  \hbox to \paperwidth{%
+    \hspace{1.1cm}%
+    {\usebeamerfont{footline}\color{hlGray}HemoLens \,\textbar\, Major Project 2026--27}%
+    \hfill
+    {\usebeamerfont{footline}\color{hlGray}\insertframenumber\,/\,\inserttotalframenumber}%
+    \hspace{1.1cm}}%
+  \vskip0.45cm
+}
+
+% Helper: small caption text
+\newcommand{\smallnote}[1]{{\footnotesize\color{hlGray}#1}}
+\newcommand{\kw}[1]{{\color{hlNavy}\bfseries #1}}

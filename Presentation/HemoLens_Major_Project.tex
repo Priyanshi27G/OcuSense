@@ -1,0 +1,789 @@
+% !TEX program = xelatex
+% HemoLens — Major Project Presentation (Classic Minimalist Academic Beamer Theme)
+% Compile with: xelatex HemoLens_Major_Project.tex (run twice for slide counts)
+
+\documentclass[aspectratio=169, 9pt]{beamer}
+
+% -----------------------------------------------------------------------------
+% EDITABLE TEAM & GUIDE DETAILS (Update placeholders here before final export)
+% -----------------------------------------------------------------------------
+\newcommand{\InstitutionName}{Indore Institute of Science \& Technology}
+\newcommand{\DepartmentName}{Department of Information Technology}
+\newcommand{\DepartmentShort}{Dept. of Information Technology}
+\newcommand{\ProjectTag}{Major Project}
+\newcommand{\AcademicYear}{2026--2027}
+
+\newcommand{\ProjectTitle}{HemoLens}
+\newcommand{\ProjectSubtitle}{AI-Assisted Non-Invasive Haemoglobin Screening Using Conjunctival Image Analysis}
+
+\newcommand{\GuideName}{[Faculty Guide Name]}
+\newcommand{\GuideDesignation}{[Designation], Dept. of Information Technology}
+
+\newcommand{\StudentOneName}{[Student Name 1]}
+\newcommand{\StudentOneEnroll}{[Enrollment No.]}
+\newcommand{\StudentTwoName}{[Student Name 2]}
+\newcommand{\StudentTwoEnroll}{[Enrollment No.]}
+\newcommand{\StudentThreeName}{[Student Name 3]}
+\newcommand{\StudentThreeEnroll}{[Enrollment No.]}
+
+% -----------------------------------------------------------------------------
+% PACKAGES & FONTS
+% -----------------------------------------------------------------------------
+\usepackage{fontspec}
+\setsansfont{Open Sans}[Scale=0.88]
+\setmainfont{TeX Gyre Pagella}[Scale=0.92]
+\setmonofont{Source Code Pro}[Scale=0.85]
+
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning}
+\usepackage[most]{tcolorbox}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+
+% -----------------------------------------------------------------------------
+% CLASSIC ACADEMIC COLOR PALETTE (Restrained & High-Contrast)
+% -----------------------------------------------------------------------------
+\definecolor{PaperBg}{HTML}{FCFCFA}
+\definecolor{OxfordNavy}{HTML}{162B49}
+\definecolor{SlateBlue}{HTML}{2E4C72}
+\definecolor{Burgundy}{HTML}{8B2635}
+\definecolor{InkCharcoal}{HTML}{222933}
+\definecolor{MutedSlate}{HTML}{5A6577}
+\definecolor{CardBg}{HTML}{F4F6F9}
+\definecolor{SoftWarm}{HTML}{FBF7F5}
+\definecolor{Hairline}{HTML}{D5DCE4}
+
+% -----------------------------------------------------------------------------
+% BEAMER THEME & LAYOUT CUSTOMISATION
+% -----------------------------------------------------------------------------
+\usetheme{default}
+\usecolortheme{default}
+\setbeamertemplate{navigation symbols}{}
+\setbeamersize{text margin left=0.95cm, text margin right=0.95cm}
+
+\setbeamercolor{background canvas}{bg=PaperBg}
+\setbeamercolor{normal text}{fg=InkCharcoal}
+\setbeamercolor{frametitle}{fg=OxfordNavy}
+\setbeamercolor{itemize item}{fg=Burgundy}
+\setbeamercolor{enumerate item}{fg=OxfordNavy}
+
+\setbeamertemplate{itemize item}{\raise0.18ex\hbox{\fontsize{5}{5}\selectfont$\blacksquare$}}
+\setlength{\leftmargini}{1.15em}
+
+% Prevent ugly mid-word hyphenation across slide titles and cards
+\tolerance=1500
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+% Custom frame header with section kicker + title + hairline
+\newcommand{\currentsectionlabel}{Section 00}
+\newcommand{\setkicker}[1]{\renewcommand{\currentsectionlabel}{#1}}
+
+\setbeamertemplate{frametitle}{%
+  \vspace*{0.28cm}
+  {\fontsize{7.2}{8.5}\selectfont\bfseries\color{Burgundy}\MakeUppercase{\currentsectionlabel}}\par
+  \vspace{0.04cm}
+  {\fontsize{14.5}{17}\selectfont\bfseries\color{OxfordNavy}\insertframetitle}\par
+  \vspace{0.08cm}
+  \begin{tikzpicture}
+    \draw[OxfordNavy, line width=0.9pt] (0,0) -- (2.2,0);
+    \draw[Hairline, line width=0.6pt] (2.2,0) -- (\dimexpr\textwidth-1pt\relax,0);
+  \end{tikzpicture}
+  \vspace{-0.18cm}
+}
+
+% Minimal single-line footer for content slides
+\setbeamertemplate{footline}{%
+  \ifnum\value{framenumber}>1
+    \begin{beamercolorbox}[wd=\paperwidth, ht=0.56cm, dp=0.14cm]{footline}%
+      \hspace*{0.95cm}%
+      \begin{minipage}[b]{\dimexpr\paperwidth-1.9cm\relax}
+        {\color{Hairline}\rule{\linewidth}{0.5pt}}\\[0.07cm]
+        {\fontsize{7}{8.5}\selectfont\color{MutedSlate}%
+          \InstitutionName\enspace|\enspace\DepartmentShort\enspace|\enspace\ProjectTag\ (\AcademicYear)%
+          \hfill
+          Slide \insertframenumber\ of \inserttotalframenumber}
+      \end{minipage}%
+    \end{beamercolorbox}%
+  \fi
+}
+
+% Reusable classic flat card (tcolorbox with raggedright & no word breaking)
+\newtcolorbox{classiccard}[1][CardBg]{
+  enhanced,
+  colback=#1,
+  colframe=Hairline,
+  boxrule=0.6pt,
+  arc=2.5pt,
+  left=8.5pt,
+  right=8.5pt,
+  top=5.5pt,
+  bottom=5.5pt,
+  before skip=0pt,
+  after skip=0pt,
+  before upper=\raggedright
+}
+
+\newcommand{\cardhead}[1]{{\fontsize{9.2}{11}\selectfont\bfseries\color{OxfordNavy}#1}\par\vspace{0.20em}}
+\newcommand{\subhead}[1]{{\fontsize{9.2}{11}\selectfont\bfseries\color{Burgundy}#1}\par\vspace{0.20em}}
+
+\begin{document}
+
+% =============================================================================
+% SLIDE 1: TITLE SLIDE
+% =============================================================================
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture, overlay]
+    \fill[OxfordNavy] (current page.north west) rectangle ([yshift=-0.18cm]current page.north east);
+    \fill[Burgundy] ([yshift=-0.18cm]current page.north west) rectangle ([yshift=-0.23cm]current page.north east);
+    \fill[CardBg] (current page.south west) rectangle ([yshift=0.60cm]current page.south east);
+    \draw[Hairline, line width=0.5pt] ([yshift=0.60cm]current page.south west) -- ([yshift=0.60cm]current page.south east);
+  \end{tikzpicture}
+
+  \vspace*{0.14cm}
+  \begin{center}
+    {\fontsize{10}{12}\selectfont\bfseries\color{OxfordNavy}\MakeUppercase{\InstitutionName}}\\[0.06cm]
+    {\fontsize{8.6}{10.5}\selectfont\color{MutedSlate}\DepartmentName\enspace|\enspace\ProjectTag\ Presentation (\AcademicYear)}
+  \end{center}
+
+  \vspace{0.16cm}
+  \begin{center}
+    \begin{tcolorbox}[
+      enhanced, colback=CardBg, colframe=Hairline, boxrule=0.8pt, arc=3pt,
+      width=13.4cm, left=16pt, right=16pt, top=10pt, bottom=10pt, halign=center
+    ]
+      {\rmfamily\fontsize{24}{28}\selectfont\bfseries\color{OxfordNavy}\ProjectTitle}\\[0.16cm]
+      {\fontsize{10.5}{14}\selectfont\color{InkCharcoal}\ProjectSubtitle}
+    \end{tcolorbox}
+  \end{center}
+
+  \vspace{0.16cm}
+  \begin{center}
+    {\color{Burgundy}\rule{13.4cm}{0.8pt}}
+  \end{center}
+
+  \vspace{0.10cm}
+  \hspace*{0.45cm}
+  \begin{minipage}[t]{5.8cm}
+    {\fontsize{8}{10}\selectfont\bfseries\color{Burgundy}\MakeUppercase{Project Guide}}\\[0.18cm]
+    {\fontsize{9.5}{12}\selectfont\bfseries\color{OxfordNavy}\GuideName}\\[0.08cm]
+    {\fontsize{8.5}{11}\selectfont\color{MutedSlate}\GuideDesignation}
+  \end{minipage}
+  \hfill
+  \begin{minipage}[t]{6.9cm}
+    {\fontsize{8}{10}\selectfont\bfseries\color{Burgundy}\MakeUppercase{Presented By (Team of 3)}}\\[0.18cm]
+    {\fontsize{9}{13}\selectfont
+      \begin{tabular}{@{}l@{\hspace{1.2em}}l@{}}
+        1.\enspace \StudentOneName & \color{MutedSlate}\StudentOneEnroll \\
+        2.\enspace \StudentTwoName & \color{MutedSlate}\StudentTwoEnroll \\
+        3.\enspace \StudentThreeName & \color{MutedSlate}\StudentThreeEnroll \\
+      \end{tabular}
+    }
+  \end{minipage}
+  \hspace*{0.35cm}
+
+  \begin{tikzpicture}[remember picture, overlay]
+    \node[anchor=center, font=\fontsize{7.5}{9.5}\selectfont\color{MutedSlate}]
+      at ([yshift=0.30cm]current page.south)
+      {\InstitutionName\enspace$\bullet$\enspace\DepartmentName\enspace$\bullet$\enspace Academic Year \AcademicYear};
+  \end{tikzpicture}
+\end{frame}
+
+% =============================================================================
+% SLIDE 2: OUTLINE
+% =============================================================================
+\setkicker{Section 00  •  Table of Contents}
+\begin{frame}[t]{Presentation Outline}
+  \vspace{0.05cm}
+  \begin{columns}[T, onlytextwidth]
+    \begin{column}{0.485\textwidth}
+      \begin{classiccard}[CardBg]
+        \cardhead{01.\enspace Background \& Motivation}
+        {\fontsize{7.9}{10}\selectfont Health context, rationale \& research question.}
+      \end{classiccard}\vspace{0.08cm}
+      \begin{classiccard}[CardBg]
+        \cardhead{02.\enspace Scope \& Objectives}
+        {\fontsize{7.9}{10}\selectfont Core goals, screening framing \& scope limits.}
+      \end{classiccard}\vspace{0.08cm}
+      \begin{classiccard}[CardBg]
+        \cardhead{03.\enspace Literature \& Datasets}
+        {\fontsize{7.9}{10}\selectfont Prior research cues \& open labelled datasets.}
+      \end{classiccard}\vspace{0.08cm}
+      \begin{classiccard}[CardBg]
+        \cardhead{04.\enspace System Architecture}
+        {\fontsize{7.9}{10}\selectfont Four-layer UI, API, CV/ML engine \& storage.}
+      \end{classiccard}
+    \end{column}
+    \begin{column}{0.485\textwidth}
+      \begin{classiccard}[CardBg]
+        \cardhead{05.\enspace Image Processing \& ML Strategy}
+        {\fontsize{7.9}{10}\selectfont Quality gate, ROI crop, colour prep \& models.}
+      \end{classiccard}\vspace{0.08cm}
+      \begin{classiccard}[CardBg]
+        \cardhead{06.\enspace Trustworthy Outputs \& App}
+        {\fontsize{7.9}{10}\selectfont Confidence range, XAI cues, WHO risk \& portal.}
+      \end{classiccard}\vspace{0.08cm}
+      \begin{classiccard}[CardBg]
+        \cardhead{07.\enspace Evaluation Plan \& Safeguards}
+        {\fontsize{7.9}{10}\selectfont Validation metrics, testing \& privacy checks.}
+      \end{classiccard}\vspace{0.08cm}
+      \begin{classiccard}[CardBg]
+        \cardhead{08.\enspace 3-Month Plan, Roles \& Refs}
+        {\fontsize{7.9}{10}\selectfont Phased timeline, 3-member split \& citations.}
+      \end{classiccard}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% =============================================================================
+% SLIDE 3: BACKGROUND & MOTIVATION
+% =============================================================================
+\setkicker{Section 01  •  Domain Context}
+\begin{frame}[t]{Background \& Motivation}
+  \vspace{0.02cm}
+  \begin{classiccard}[SoftWarm]
+    {\rmfamily\itshape\fontsize{10.2}{13.5}\selectfont\color{Burgundy}
+    ``Can everyday smartphone photographs of the lower eyelid conjunctiva, analysed with computer vision and machine learning, support preliminary non-invasive anaemia screening?''}
+  \end{classiccard}
+  \vspace{0.14cm}
+  \begin{columns}[T, onlytextwidth]
+    \begin{column}{0.485\textwidth}
+      \begin{classiccard}
+        \cardhead{Why Anaemia Screening Needs Support}
+        {\fontsize{8.3}{11.2}\selectfont
+        \begin{itemize}
+          \setlength{\itemsep}{0.32em}
+          \item Anaemia is a major public-health concern affecting women and children (SDG~3).
+          \item Standard Complete Blood Count (CBC) tests require blood draws, consumables, and lab access.
+          \item Frequent preliminary screening in field settings often remains constrained.
+        \end{itemize}}
+      \end{classiccard}
+    \end{column}
+    \begin{column}{0.485\textwidth}
+      \begin{classiccard}
+        \cardhead{Why the Palpebral Conjunctiva?}
+        {\fontsize{8.3}{11.2}\selectfont
+        \begin{itemize}
+          \setlength{\itemsep}{0.32em}
+          \item Clinicians routinely examine the pulled-down lower eyelid for visible pallor.
+          \item Thin tissue and visible micro-vessels reveal blood-colour cues on camera.
+          \item Compared with skin, conjunctival hue is generally less affected by surface melanin.
+        \end{itemize}}
+      \end{classiccard}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% =============================================================================
+% SLIDE 4: PROBLEM STATEMENT & SCOPE BOUNDARIES
+% =============================================================================
+\setkicker{Section 02  •  Scope \& Framing}
+\begin{frame}[t]{Problem Statement \& Honest Scope Boundaries}
+  \vspace{0.02cm}
+  {\fontsize{8.6}{11.5}\selectfont\raggedright
+  Visual pallor assessment is subjective, and mobile photos vary with lighting, camera sensors, and framing.
+  \textbf{HemoLens} explores a structured prototype to examine whether automated quality checks, ROI isolation, and colour analysis can offer useful screening support.}
+  \vspace{0.12cm}
+  \begin{columns}[T, onlytextwidth]
+    \begin{column}{0.485\textwidth}
+      \begin{classiccard}
+        \cardhead{What the Prototype Covers}
+        {\fontsize{8.2}{10.8}\selectfont
+        \begin{itemize}
+          \setlength{\itemsep}{0.26em}
+          \item Guided eye capture with an automated quality gate before analysis.
+          \item Isolating the lower conjunctiva and extracting colour/texture cues.
+          \item Exploring baseline and neural models on paired open datasets.
+          \item A usable web/mobile app with patient logs, PDF reports, and analytics.
+        \end{itemize}}
+      \end{classiccard}
+    \end{column}
+    \begin{column}{0.485\textwidth}
+      \begin{classiccard}[SoftWarm]
+        \subhead{Explicit Boundaries (Not Claimed)}
+        {\fontsize{8.2}{10.8}\selectfont
+        \begin{itemize}
+          \setlength{\itemsep}{0.26em}
+          \item \textbf{Not a medical diagnosis:} Provides a preliminary indicator, never a CBC substitute.
+          \item \textbf{No hospital blood collection:} Trained and evaluated on public research data only.
+          \item \textbf{Cautious accuracy framing:} Results depend on lighting and dataset diversity; uncertainty is always shown.
+        \end{itemize}}
+      \end{classiccard}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% =============================================================================
+% SLIDE 5: PROJECT OBJECTIVES
+% =============================================================================
+\setkicker{Section 02  •  Goals}
+\begin{frame}[t]{Project Objectives}
+  \vspace{0.04cm}
+  \setlength{\tabcolsep}{7pt}
+  \renewcommand{\arraystretch}{1.18}
+  {\fontsize{8.5}{11.2}\selectfont
+  \begin{tabularx}{\textwidth}{@{}c >{\raggedright\arraybackslash}X@{}}
+    \toprule
+    \textbf{\color{OxfordNavy}No.} & \textbf{\color{OxfordNavy}Objective} \\
+    \midrule
+    \textbf{\color{Burgundy}01} &
+    \textbf{Image Quality Assurance:} Provide capture guidance and an automated pre-check to flag blurry, poorly lit, glare-heavy, or unclear eye photos before analysis. \\
+    \textbf{\color{Burgundy}02} &
+    \textbf{Conjunctiva ROI Isolation:} Locate and extract the lower palpebral conjunctiva (with a manual crop fallback) for consistent colour analysis. \\
+    \textbf{\color{Burgundy}03} &
+    \textbf{Feature Study \& Model Comparison:} Analyse colour and texture descriptors and compare classical ML and lightweight neural models for Hb estimation. \\
+    \textbf{\color{Burgundy}04} &
+    \textbf{Interpretable \& Cautious Output:} Display an estimated Hb range, demographic risk category, visual explanation cues, and a clear medical disclaimer. \\
+    \textbf{\color{Burgundy}05} &
+    \textbf{End-to-End Application Prototype:} Deliver a role-based web/PWA interface, REST backend, database records, summary PDF reports, and analytics portal. \\
+    \bottomrule
+  \end{tabularx}}
+\end{frame}
+
+% =============================================================================
+% SLIDE 6: LITERATURE & OPEN DATASETS
+% =============================================================================
+\setkicker{Section 03  •  Research Context}
+\begin{frame}[t]{Literature Cues \& Open Dataset Strategy}
+  \vspace{0.01cm}
+  \begin{classiccard}
+    \cardhead{Key Insights from Existing Literature}
+    {\fontsize{8.0}{10.5}\selectfont
+    \begin{itemize}
+      \setlength{\itemsep}{0.18em}
+      \item Prior studies (e.g., Collings et al., Dimauro et al.) link conjunctival redness cues (CIELAB $a^*$, erythema ratios) with haemoglobin concentration.
+      \item Segmentation and CNN works note \textbf{lighting variation, small sample size, and device differences} as key bottlenecks.
+    \end{itemize}}
+  \end{classiccard}
+  \vspace{0.10cm}
+  {\fontsize{8.5}{10.5}\selectfont\bfseries\color{OxfordNavy}Candidate Public Datasets (Verified for Licences \& Lab Labels)}
+  \vspace{0.04cm}
+  {\fontsize{7.9}{10.2}\selectfont
+  \setlength{\tabcolsep}{5pt}
+  \renewcommand{\arraystretch}{1.08}
+  \begin{tabularx}{\textwidth}{@{}p{2.70cm} p{2.75cm} p{2.85cm} >{\raggedright\arraybackslash}X@{}}
+    \toprule
+    \textbf{Dataset} & \textbf{Cohort / Size} & \textbf{Annotations} & \textbf{Intended Role in Project} \\
+    \midrule
+    \textbf{Eyes-defy-anemia} & Adults (Italy \& India), $\sim$218 imgs & Lab Hb, age, sex, \textbf{ROI masks} & Primary set for segmentation \& Hb regression \\
+    \textbf{CP-AnemiC} & Children (Ghana), $\sim$710 imgs & Clinical Hb \& anaemia labels & Secondary cohort to study cross-group shift \\
+    \textbf{Other Open Sets} & Audited in Week 1 & Paired lab Hb labels & Used only if licence \& label quality verify \\
+    \bottomrule
+  \end{tabularx}}
+  \vspace{0.06cm}
+  {\fontsize{7.6}{9.5}\selectfont\color{MutedSlate}\emph{Validation principle: Training and test splits are strictly separated at the patient level so no individual appears in both.}}
+\end{frame}
+
+% =============================================================================
+% SLIDE 7: SYSTEM ARCHITECTURE
+% =============================================================================
+\setkicker{Section 04  •  Software \& ML Architecture}
+\begin{frame}[t]{Proposed System Architecture}
+  \vspace{0.08cm}
+  \begin{center}
+  \begin{tikzpicture}[
+    layer/.style={
+      draw=OxfordNavy, line width=0.8pt, fill=CardBg, rounded corners=3pt,
+      minimum width=3.05cm, minimum height=4.18cm, anchor=north west
+    },
+    inner/.style={
+      draw=Hairline, line width=0.6pt, fill=white, rounded corners=2pt,
+      text width=2.66cm, minimum height=0.82cm, inner sep=3.5pt, align=center, font=\fontsize{7.1}{9.0}\selectfont
+    },
+    arr/.style={-{Stealth[length=2.1mm]}, OxfordNavy, line width=0.85pt}
+  ]
+    % Layer 1
+    \node[layer] (L1) at (0,0) {};
+    \node[font=\fontsize{8.3}{10}\selectfont\bfseries\color{Burgundy}] at ([yshift=-0.28cm]L1.north) {1. Client Layer};
+    \node[font=\fontsize{7.1}{9}\selectfont\color{MutedSlate}] at ([yshift=-0.56cm]L1.north) {React Web / PWA};
+    \node[inner] at ([yshift=-1.28cm]L1.north) {\textbf{Field Capture UI}\\Guided photo, intake \& consent};
+    \node[inner] at ([yshift=-2.38cm]L1.north) {\textbf{Result \& PDF View}\\Hb range, visual cues \& advice};
+    \node[inner] at ([yshift=-3.48cm]L1.north) {\textbf{Supervisor Portal}\\Analytics, review \& regional map};
+
+    % Layer 2
+    \node[layer] (L2) at (3.55,0) {};
+    \node[font=\fontsize{8.3}{10}\selectfont\bfseries\color{Burgundy}] at ([yshift=-0.28cm]L2.north) {2. API Layer};
+    \node[font=\fontsize{7.1}{9}\selectfont\color{MutedSlate}] at ([yshift=-0.56cm]L2.north) {Python / FastAPI};
+    \node[inner] at ([yshift=-1.28cm]L2.north) {\textbf{Auth \& Access}\\Token auth \& role checks};
+    \node[inner] at ([yshift=-2.38cm]L2.north) {\textbf{Upload Validation}\\Type checks \& EXIF removal};
+    \node[inner] at ([yshift=-3.48cm]L2.north) {\textbf{Service Layer}\\Screening flow \& PDF builder};
+
+    % Layer 3
+    \node[layer, fill=SoftWarm, draw=Burgundy] (L3) at (7.10,0) {};
+    \node[font=\fontsize{8.3}{10}\selectfont\bfseries\color{Burgundy}] at ([yshift=-0.28cm]L3.north) {3. CV / ML Engine};
+    \node[font=\fontsize{7.1}{9}\selectfont\color{MutedSlate}] at ([yshift=-0.56cm]L3.north) {Shared Core Module};
+    \node[inner] at ([yshift=-1.28cm]L3.north) {\textbf{Quality \& ROI}\\Blur/light gate + eyelid crop};
+    \node[inner] at ([yshift=-2.38cm]L3.north) {\textbf{Normalisation}\\White balance \& colour cues};
+    \node[inner] at ([yshift=-3.48cm]L3.north) {\textbf{Inference \& XAI}\\Hb range, WHO risk \& overlay};
+
+    % Layer 4
+    \node[layer] (L4) at (10.65,0) {};
+    \node[font=\fontsize{8.3}{10}\selectfont\bfseries\color{Burgundy}] at ([yshift=-0.28cm]L4.north) {4. Data Layer};
+    \node[font=\fontsize{7.1}{9}\selectfont\color{MutedSlate}] at ([yshift=-0.56cm]L4.north) {DB \& File Storage};
+    \node[inner] at ([yshift=-1.28cm]L4.north) {\textbf{Relational DB}\\Patients, screenings \& reviews};
+    \node[inner] at ([yshift=-2.38cm]L4.north) {\textbf{Object Storage}\\Cropped ROIs, overlays \& PDFs};
+    \node[inner] at ([yshift=-3.48cm]L4.north) {\textbf{Model Registry}\\Saved versions \& config};
+
+    \draw[arr] (L1.east) -- (L2.west);
+    \draw[arr] (L2.east) -- (L3.west);
+    \draw[arr] (L3.east) -- (L4.west);
+  \end{tikzpicture}
+  \end{center}
+  \vspace{0.08cm}
+  {\fontsize{7.8}{10}\selectfont\color{MutedSlate}\textbf{Design Principle:} Image preprocessing and feature extraction share one common Python module between experiments and serving.}
+\end{frame}
+
+% =============================================================================
+% SLIDE 8: END-TO-END PROCESS FLOW
+% =============================================================================
+\setkicker{Section 04  •  Operational Workflow}
+\begin{frame}[t]{End-to-End Screening Process Flow}
+  \vspace{0.48cm}
+  \begin{center}
+  \begin{tikzpicture}[
+    stepbox/.style={
+      draw=OxfordNavy, line width=0.8pt, fill=CardBg, rounded corners=3pt,
+      text width=1.80cm, minimum height=1.38cm, align=center, font=\fontsize{7.6}{9.8}\selectfont
+    },
+    gatebox/.style={
+      draw=Burgundy, line width=0.9pt, fill=SoftWarm, rounded corners=3pt,
+      text width=1.80cm, minimum height=1.38cm, align=center, font=\fontsize{7.6}{9.8}\selectfont
+    },
+    desc/.style={
+      text width=1.92cm, align=center, font=\fontsize{7.0}{9.0}\selectfont, color=MutedSlate
+    },
+    arr/.style={-{Stealth[length=2mm]}, OxfordNavy, line width=0.85pt},
+    ret/.style={-{Stealth[length=2mm]}, Burgundy, dashed, line width=0.8pt}
+  ]
+    \node[stepbox] (S1) at (0,0) {\textbf{1. Intake \&}\\\textbf{Capture}\\{\scriptsize Photo + info}};
+    \node[gatebox] (S2) at (2.34,0) {\textbf{2. Quality}\\\textbf{Gate}\\{\scriptsize Blur, light, glare}};
+    \node[stepbox] (S3) at (4.68,0) {\textbf{3. ROI}\\\textbf{Isolation}\\{\scriptsize Lower eyelid}};
+    \node[stepbox] (S4) at (7.02,0) {\textbf{4. Colour}\\\textbf{Prep}\\{\scriptsize White balance}};
+    \node[stepbox] (S5) at (9.36,0) {\textbf{5. ML}\\\textbf{Analysis}\\{\scriptsize Hb + range}};
+    \node[gatebox] (S6) at (11.70,0) {\textbf{6. Result \&}\\\textbf{Report}\\{\scriptsize Risk + advice}};
+
+    \draw[arr] (S1) -- (S2);
+    \draw[arr] (S2) -- (S3);
+    \draw[arr] (S3) -- (S4);
+    \draw[arr] (S4) -- (S5);
+    \draw[arr] (S5) -- (S6);
+
+    % Retake loop cleanly above Steps 1-2
+    \draw[ret] (S2.north) -- ++(0,0.58) -| node[pos=0.25, above, font=\fontsize{7.1}{9}\selectfont\color{Burgundy}] {Fail: Prompt user to retake photo} (S1.north);
+
+    % Fallback note cleanly above Step 3 (zero collision with captions below)
+    \node[font=\fontsize{7.1}{9}\selectfont\color{Burgundy}, align=center] (FB) at ([yshift=0.68cm]S3.north) {Manual crop fallback\\if auto-ROI is unclear};
+    \draw[ret] (FB.south) -- (S3.north);
+
+    % Plain-English captions beneath steps
+    \node[desc] at (0,-1.45) {Consent logged; demographic group sets WHO cutoffs.};
+    \node[desc] at (2.34,-1.45) {Rejects unusable photos before inference.};
+    \node[desc] at (4.68,-1.45) {Excludes skin, sclera, and outer clutter.};
+    \node[desc] at (7.02,-1.45) {Reduces ambient lighting bias across scenes.};
+    \node[desc] at (9.36,-1.45) {Outputs estimate, confidence, and heatmap.};
+    \node[desc] at (11.70,-1.45) {Saves record, builds PDF, advises CBC test.};
+  \end{tikzpicture}
+  \end{center}
+\end{frame}
+
+% =============================================================================
+% SLIDE 9: CV PIPELINE - QUALITY GATE & ROI
+% =============================================================================
+\setkicker{Section 05  •  Computer Vision Pipeline}
+\begin{frame}[t]{Image Quality Assurance \& Conjunctiva ROI Isolation}
+  \vspace{0.08cm}
+  \begin{columns}[T, onlytextwidth]
+    \begin{column}{0.485\textwidth}
+      \begin{classiccard}
+        \cardhead{Stage A: Automated Quality Gate}
+        {\fontsize{8.5}{11.5}\selectfont
+        \begin{itemize}
+          \setlength{\itemsep}{0.38em}
+          \item \textbf{Resolution Check:} Verifies sufficient pixel detail before cropping.
+          \item \textbf{Sharpness Check:} Evaluates edge variance (e.g., Laplacian variance) to catch motion blur.
+          \item \textbf{Exposure \& Glare:} Flags overly dark, overexposed, or flash-glare photos.
+          \item \textbf{Retake Guidance:} Returns clear user hints instead of guessing on poor inputs.
+        \end{itemize}}
+      \end{classiccard}
+    \end{column}
+    \begin{column}{0.485\textwidth}
+      \begin{classiccard}
+        \cardhead{Stage B: ROI Extraction \& Colour Prep}
+        {\fontsize{8.5}{11.5}\selectfont
+        \begin{itemize}
+          \setlength{\itemsep}{0.38em}
+          \item \textbf{Classical Baseline:} Thresholding and morphology in redness-sensitive colour spaces (e.g., CIELAB $a^*$).
+          \item \textbf{Learned Segmentation:} Exploring encoder--decoder models (such as U-Net) on masked eye data.
+          \item \textbf{Manual Fallback:} Quick crop adjustment when automatic detection struggles.
+          \item \textbf{Colour Normalisation:} Evaluating white-balance methods to reduce ambient tint.
+        \end{itemize}}
+      \end{classiccard}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% =============================================================================
+% SLIDE 10: MACHINE LEARNING STRATEGY
+% =============================================================================
+\setkicker{Section 05  •  Predictive Modelling}
+\begin{frame}[t]{Machine Learning Strategy: Exploratory \& Comparative}
+  \vspace{0.08cm}
+  \begin{columns}[T, onlytextwidth]
+    \begin{column}{0.485\textwidth}
+      \begin{classiccard}
+        \cardhead{Feature Engineering \& Baselines}
+        {\fontsize{8.5}{11.4}\selectfont
+        \begin{itemize}
+          \setlength{\itemsep}{0.36em}
+          \item \textbf{Continuous Estimation:} Framed primarily as regression (Hb in g/dL) for flexible WHO risk mapping.
+          \item \textbf{Colour \& Pallor Cues:} Statistics across RGB, HSV, and CIELAB channels, erythema ratios, and sclera contrast.
+          \item \textbf{Texture Descriptors:} Gradient and surface texture cues inside the ROI.
+          \item \textbf{Classical Baselines:} Comparing linear models, Random Forest, and gradient-boosted trees.
+        \end{itemize}}
+      \end{classiccard}
+    \end{column}
+    \begin{column}{0.485\textwidth}
+      \begin{classiccard}
+        \cardhead{Deep Learning \& Hybrid Exploration}
+        {\fontsize{8.5}{11.4}\selectfont
+        \begin{itemize}
+          \setlength{\itemsep}{0.36em}
+          \item \textbf{Transfer Learning:} Exploring lightweight pretrained CNNs (e.g., MobileNet / EfficientNet) as data size permits.
+          \item \textbf{Hybrid Combination:} Testing whether combining CNN embeddings with colour features improves stability.
+          \item \textbf{Augmentation Care:} Using geometric transforms while avoiding heavy colour jitter that could distort true redness.
+        \end{itemize}}
+      \end{classiccard}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% =============================================================================
+% SLIDE 11: UNCERTAINTY, EXPLAINABILITY & SAFETY
+% =============================================================================
+\setkicker{Section 06  •  Responsible Design}
+\begin{frame}[t]{Uncertainty Awareness, Explainability \& Safety}
+  \vspace{0.08cm}
+  \begin{columns}[T, onlytextwidth]
+    \begin{column}{0.315\textwidth}
+      \begin{classiccard}
+        \subhead{1. Confidence \& Abstention}
+        {\fontsize{8.3}{11.2}\selectfont
+        \begin{itemize}
+          \setlength{\itemsep}{0.35em}
+          \item Reports an estimated range around the prediction rather than claiming an exact value.
+          \item Flags borderline cases or abstains when uncertainty is too wide.
+        \end{itemize}}
+      \end{classiccard}
+    \end{column}
+    \begin{column}{0.315\textwidth}
+      \begin{classiccard}
+        \subhead{2. Visual \& Feature Cues}
+        {\fontsize{8.3}{11.2}\selectfont
+        \begin{itemize}
+          \setlength{\itemsep}{0.35em}
+          \item Generates attention overlays (CAM / Grad-CAM style) as a visual sanity check.
+          \item Highlights top colour indicators in plain language for transparency.
+        \end{itemize}}
+      \end{classiccard}
+    \end{column}
+    \begin{column}{0.315\textwidth}
+      \begin{classiccard}[SoftWarm]
+        \subhead{3. Clinical Guardrails}
+        {\fontsize{8.3}{11.2}\selectfont
+        \begin{itemize}
+          \setlength{\itemsep}{0.35em}
+          \item Maps estimates using demographic WHO guidelines (age, sex, pregnancy).
+          \item Permanent disclaimer and confirmatory CBC advice on every screen and PDF.
+        \end{itemize}}
+      \end{classiccard}
+    \end{column}
+  \end{columns}
+  \vspace{0.22cm}
+  \begin{classiccard}
+    {\fontsize{8.5}{11.5}\selectfont
+    \textbf{\color{OxfordNavy}Why this matters:} Communicating confidence limits and image-quality status makes the screening prototype transparent and safer than a single black-box label.}
+  \end{classiccard}
+\end{frame}
+
+% =============================================================================
+% SLIDE 12: APPLICATION MODULES & TECH STACK
+% =============================================================================
+\setkicker{Section 06  •  Software Engineering}
+\begin{frame}[t]{Application Modules \& Indicative Technology Stack}
+  \vspace{0.06cm}
+  \begin{columns}[T, onlytextwidth]
+    \begin{column}{0.46\textwidth}
+      \begin{classiccard}
+        \cardhead{Key Application Modules}
+        {\fontsize{8.2}{11.1}\selectfont
+        \begin{itemize}
+          \setlength{\itemsep}{0.32em}
+          \item \textbf{Field Capture UI:} Mobile-friendly web app (PWA) with patient intake, consent check, eyelid guide, and results.
+          \item \textbf{Summary Report Module:} Downloadable PDF with estimated range, quality status, and standard dietary/referral advice.
+          \item \textbf{Supervisor Portal:} Screening log, optional lab Hb entry, trend charts, and regional risk overview.
+        \end{itemize}}
+      \end{classiccard}
+    \end{column}
+    \begin{column}{0.51\textwidth}
+      {\fontsize{8.2}{11}\selectfont
+      \setlength{\tabcolsep}{5pt}
+      \renewcommand{\arraystretch}{1.22}
+      \begin{tabularx}{\linewidth}{@{}l >{\raggedright\arraybackslash}X@{}}
+        \toprule
+        \textbf{Layer} & \textbf{Indicative Open-Source Stack} \\
+        \midrule
+        \textbf{Frontend} & React.js (TypeScript), UI components, charts \& map view \\
+        \textbf{Backend} & Python, FastAPI REST API, token-based role access \\
+        \textbf{CV / ML} & OpenCV, NumPy, Scikit-learn, PyTorch (cloud GPU training) \\
+        \textbf{Database} & PostgreSQL (relational records); SQLite for local dev \\
+        \textbf{DevOps} & Git/GitHub, Docker Compose, automated tests \\
+        \bottomrule
+      \end{tabularx}}
+      \vspace{0.14cm}
+      {\fontsize{7.8}{10}\selectfont\color{MutedSlate}All selected tools are open-source and deployable on zero-cost academic/cloud tiers.}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% =============================================================================
+% SLIDE 13: EVALUATION & VALIDATION PLAN
+% =============================================================================
+\setkicker{Section 07  •  Methodology Verification}
+\begin{frame}[t]{Evaluation, Validation \& Testing Strategy}
+  \vspace{0.04cm}
+  \begin{columns}[T, onlytextwidth]
+    \begin{column}{0.485\textwidth}
+      \begin{classiccard}
+        \cardhead{Model Evaluation Protocol}
+        {\fontsize{8.0}{10.6}\selectfont
+        \begin{itemize}
+          \setlength{\itemsep}{0.24em}
+          \item \textbf{Validation Hygiene:} Patient-grouped CV and a locked test split to avoid data leakage.
+          \item \textbf{ROI Segmentation:} Mask overlap metrics (Dice / IoU) against ground-truth masks.
+          \item \textbf{Hb Regression:} MAE, RMSE, correlation, and Bland--Altman agreement plots.
+          \item \textbf{Screening Behaviour:} Sensitivity, specificity, F1-score, and ROC-AUC at WHO cutoffs.
+          \item \textbf{Cross-Cohort Checks:} Testing across populations to report domain shift honestly.
+        \end{itemize}}
+      \end{classiccard}
+    \end{column}
+    \begin{column}{0.485\textwidth}
+      \begin{classiccard}
+        \cardhead{Software, Security \& Usability Checks}
+        {\fontsize{8.0}{10.6}\selectfont
+        \begin{itemize}
+          \setlength{\itemsep}{0.24em}
+          \item \textbf{Automated Tests:} Checking quality gate behaviour, WHO cutoff logic, auth flows, and PDF output.
+          \item \textbf{Privacy \& Access Control:} Role-based access, consent timestamps, EXIF removal, and aggregated geo views.
+          \item \textbf{Latency Check:} Keeping end-to-end CPU inference practical for standard hardware.
+          \item \textbf{Usability Walk-through:} Informal user feedback to refine capture guidance and readability.
+        \end{itemize}}
+      \end{classiccard}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% =============================================================================
+% SLIDE 14: 3-MONTH ROADMAP & 3-MEMBER TEAM SPLIT
+% =============================================================================
+\setkicker{Section 08  •  Execution Plan}
+\begin{frame}[t]{3-Month Phased Roadmap \& 3-Member Team Division}
+  \vspace{0.02cm}
+  \begin{center}
+  \begin{tikzpicture}[
+    phase/.style={
+      draw=OxfordNavy, line width=0.75pt, fill=CardBg, rounded corners=2.5pt,
+      text width=2.92cm, minimum height=1.12cm, align=center, font=\fontsize{7.3}{9.3}\selectfont
+    }
+  ]
+    \node[phase] (P1) at (0,0) {\textbf{\color{Burgundy}Weeks 1--3}\\Scope, data audit, quality gate \& API/UI skeleton};
+    \node[phase] (P2) at (3.45,0) {\textbf{\color{Burgundy}Weeks 4--6}\\ROI extraction, features, ML studies \& integration};
+    \node[phase] (P3) at (6.90,0) {\textbf{\color{Burgundy}Weeks 7--9}\\Confidence, visual cues, portal, PDF \& tests};
+    \node[phase] (P4) at (10.35,0) {\textbf{\color{Burgundy}Weeks 10--13}\\Deployment, final metrics, report, PPT \& viva};
+    \draw[-{Stealth[length=2mm]}, OxfordNavy, line width=0.8pt] (P1) -- (P2);
+    \draw[-{Stealth[length=2mm]}, OxfordNavy, line width=0.8pt] (P2) -- (P3);
+    \draw[-{Stealth[length=2mm]}, OxfordNavy, line width=0.8pt] (P3) -- (P4);
+  \end{tikzpicture}
+  \end{center}
+  \vspace{0.14cm}
+  {\fontsize{8.1}{10.8}\selectfont
+  \setlength{\tabcolsep}{5pt}
+  \renewcommand{\arraystretch}{1.18}
+  \begin{tabularx}{\textwidth}{@{}l l >{\raggedright\arraybackslash}X@{}}
+    \toprule
+    \textbf{Member} & \textbf{Primary Focus Area} & \textbf{Key Responsibilities} \\
+    \midrule
+    \textbf{Member 1} & Computer Vision \& ML & Dataset prep, ROI segmentation, feature analysis, ML/DL comparisons \& evaluation \\
+    \textbf{Member 2} & Backend \& Data Services & FastAPI endpoints, database schema, pipeline integration, PDF report \& security \\
+    \textbf{Member 3} & Frontend, UX \& Docs & Capture UI, supervisor dashboard, usability testing, SRS, final report \& slides \\
+    \bottomrule
+  \end{tabularx}}
+  \vspace{0.10cm}
+  {\fontsize{7.8}{10}\selectfont\color{MutedSlate}\emph{All three members review pull requests, track weekly milestones, and share end-to-end understanding for viva evaluation.}}
+\end{frame}
+
+% =============================================================================
+% SLIDE 15: LIMITATIONS, RISKS & FUTURE SCOPE
+% =============================================================================
+\setkicker{Section 08  •  Critical Reflection}
+\begin{frame}[t]{Known Limitations, Risks \& Future Scope}
+  \vspace{0.08cm}
+  \begin{columns}[T, onlytextwidth]
+    \begin{column}{0.485\textwidth}
+      \begin{classiccard}[SoftWarm]
+        \subhead{Limitations \& Technical Risks}
+        {\fontsize{8.3}{11.2}\selectfont
+        \begin{itemize}
+          \setlength{\itemsep}{0.32em}
+          \item \textbf{Lighting \& Device Variance:} Ambient light, camera white balance, and glare affect colour readings.
+          \item \textbf{Confounding Factors:} Eye irritation, jaundice, or cosmetics can alter conjunctival appearance.
+          \item \textbf{Domain Shift:} Controlled research images differ from casual handheld smartphone photos.
+          \item \textbf{Dataset Size:} Public paired datasets remain small, constraining deep-model generalisation.
+        \end{itemize}}
+      \end{classiccard}
+    \end{column}
+    \begin{column}{0.485\textwidth}
+      \begin{classiccard}
+        \cardhead{Future Scope}
+        {\fontsize{8.3}{11.2}\selectfont
+        \begin{itemize}
+          \setlength{\itemsep}{0.32em}
+          \item \textbf{Clinical Validation:} Multi-device prospective studies with ethics approval and paired lab CBC data.
+          \item \textbf{Colour Calibration Card:} Including a printed reference card in-frame to normalise lighting.
+          \item \textbf{Offline Edge Inference:} Exporting compact models to run offline on entry-level smartphones.
+          \item \textbf{Multi-Site Signals:} Combining conjunctiva cues with nail/palm images and health-ID systems.
+        \end{itemize}}
+      \end{classiccard}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% =============================================================================
+% SLIDE 16: REFERENCES & THANK YOU
+% =============================================================================
+\setkicker{Section 08  •  Citations}
+\begin{frame}[t]{References}
+  \vspace{0.02cm}
+  \begin{classiccard}
+    {\fontsize{8}{10.8}\selectfont
+    \begin{enumerate}
+      \setlength{\itemsep}{0.20em}
+      \item G. Dimauro et al., \emph{``Eyes-defy-anemia''} conjunctival dataset \& ocular anaemia studies, \emph{Scientific Reports}, 2025.
+      \item \emph{CP-AnemiC}: A conjunctival pallor dataset of paediatric patients with paired haemoglobin labels, Mendeley Data.
+      \item S. Collings et al., ``Non-invasive detection of anaemia using digital photographs of the conjunctiva,'' \emph{PLoS ONE}, 2016.
+      \item O. Ronneberger, P. Fischer, and T. Brox, ``U-Net: Convolutional Networks for Biomedical Image Segmentation,'' \emph{MICCAI}, 2015.
+      \item World Health Organization (WHO), \emph{Guideline on haemoglobin cutoffs to define anaemia in individuals and populations}, 2024.
+      \item Technical Documentation: OpenCV, Scikit-learn, PyTorch, FastAPI, PostgreSQL, and React.
+    \end{enumerate}}
+  \end{classiccard}
+
+  \vspace{0.26cm}
+  \begin{center}
+    {\rmfamily\fontsize{20}{24}\selectfont\bfseries\color{OxfordNavy}Thank You}\\[0.10cm]
+    {\fontsize{9.2}{12}\selectfont\color{MutedSlate}We welcome your guidance, feedback, and questions.}\\[0.18cm]
+    {\fontsize{8}{10.5}\selectfont\color{Burgundy}
+      Guide: \GuideName\enspace$\bullet$\enspace Team: \StudentOneName, \StudentTwoName, \StudentThreeName}
+  \end{center}
+\end{frame}
+
+\end{document}

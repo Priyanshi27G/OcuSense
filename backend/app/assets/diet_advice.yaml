@@ -1,0 +1,38 @@
+normal:
+  title: "Normal Screening Range — Preventive Nutrition"
+  summary: "Estimated haemoglobin is within the normal WHO threshold for this demographic group. Continue routine preventive nutrition."
+  foods:
+    - "Green leafy vegetables (palak, methi, bathua, amaranth) in daily meals."
+    - "Pulses, lentils, roasted chana, soybeans, and sprouts."
+    - "Pair plant-iron foods with Vitamin C (amla, lemon, orange, guava) to boost absorption."
+    - "Avoid tea or coffee for at least 1 hour before and after meals."
+  supplementation: "Follow routine Anaemia Mukt Bharat prophylactic Iron & Folic Acid (IFA) schedule if applicable for age/pregnancy."
+  referral: "No urgent referral indicated. Repeat screening at next scheduled ANC/AWC visit if symptoms develop."
+
+mild:
+  title: "Mild Anaemia Risk — Dietary Support & Confirmatory Check"
+  summary: "Estimated haemoglobin indicates mild anaemia risk. Dietary fortification and a confirmatory laboratory CBC test are recommended."
+  foods:
+    - "Increase iron-rich staples: drumstick leaves, spinach, bajra/ragi, jaggery (gur), black sesame, and soaked raisins/dates."
+    - "Include Vitamin C sources (lemon juice on dal/poha, amla, citrus fruits) with every iron-rich meal."
+    - "If non-vegetarian, include eggs, fish, or lean meat in moderation."
+    - "Avoid consuming tea, coffee, or calcium supplements alongside iron-rich meals."
+  supplementation: "Visit the nearest sub-centre/PHC health worker for confirmatory Hb testing and Anaemia Mukt Bharat IFA dosage guidance."
+  referral: "Schedule confirmatory CBC/digital hemoglobinometer test within 1-2 weeks and follow up after 30 days."
+
+moderate:
+  title: "Moderate Anaemia Risk — Prompt Medical Evaluation Advised"
+  summary: "Estimated haemoglobin suggests moderate anaemia risk. Prompt confirmatory blood testing and clinician evaluation are required."
+  foods:
+    - "Prioritise bioavailable iron-rich foods daily (greens, legumes, fortified atta, dates, sprouts) paired with Vitamin C."
+    - "Cook in cast-iron cookware where practical and avoid tea/coffee around meal times."
+  supplementation: "Therapeutic oral IFA supplementation and albendazole deworming should be initiated ONLY after medical verification at PHC/CHC."
+  referral: "Refer to PHC / CHC Medical Officer within 48-72 hours for confirmatory CBC test and supervised treatment."
+
+severe:
+  title: "Severe Anaemia Risk — Urgent Clinical Referral"
+  summary: "Estimated haemoglobin is in the severe risk zone. Immediate confirmatory blood testing and urgent physician attention are critical."
+  foods:
+    - "Maintain hydration and easily digestible iron- and protein-rich nutrition as tolerated while seeking care."
+  supplementation: "Do NOT rely on self-medication; parenteral iron (IV FCM/iron sucrose) or blood transfusion assessment may be needed."
+  referral: "URGENT REFERRAL: Refer immediately to CHC / District Hospital / FRU for emergency CBC and specialist management."

@@ -1,0 +1,26 @@
+{
+  "clinical_anemic": {
+    "filename": "clinical_anemic.png",
+    "title": "Real Clinical Case \u2014 Anemic (Lab Hb 8.3 g/dL)",
+    "source": "CP-AnemiC Held-Out Test (Image_044, Bolgatanga Regional Hospital)",
+    "ground_truth_hb": 8.3,
+    "age_years": 2.0,
+    "sex": "M"
+  },
+  "clinical_normal": {
+    "filename": "clinical_normal.png",
+    "title": "Real Clinical Case \u2014 Non-Anemic (Lab Hb 12.9 g/dL)",
+    "source": "CP-AnemiC Held-Out Test (Image_103, Ahmadiyya Muslim Hospital)",
+    "ground_truth_hb": 12.9,
+    "age_years": 5.0,
+    "sex": "M"
+  },
+  "clinical_fulleye": {
+    "filename": "clinical_fulleye.jpg",
+    "title": "Real Full-Eye Photo (U-Net ROI Segmentation Demo)",
+    "source": "Anemia-seg Held-Out Test (train_0026f46b-aug__44_9552939, Apache-2.0)",
+    "ground_truth_hb": null,
+    "age_years": 25.0,
+    "sex": "F"
+  }
+}

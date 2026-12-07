@@ -1,0 +1,653 @@
+% ==================================================================
+%  HemoLens -- Major Project Presentation (Beamer, 16:9)
+%  Build:  latexmk -pdf HemoLens_Presentation.tex
+% ==================================================================
+\documentclass[aspectratio=169,11pt]{beamer}
+\usetheme{hemolens}
+
+\usepackage{graphicx}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{multicol}
+
+\title{HemoLens}
+\subtitle{AI-Assisted Non-Invasive Anaemia Screening\\Using Conjunctival Image Analysis}
+\date{Academic Year 2026--27}
+
+% Common TikZ styles
+\tikzset{
+  box/.style={draw=hlNavy!70, line width=0.6pt, rounded corners=2pt, fill=white,
+              align=center, font=\small, minimum height=1.0cm, text width=2.2cm, inner sep=4pt},
+  softbox/.style={box, fill=hlPale, draw=hlLight},
+  layer/.style={draw=hlLight, fill=hlPale, rounded corners=2pt, minimum height=0.85cm,
+                text width=12.2cm, align=left, font=\small, inner sep=5pt},
+  arrow/.style={-{Stealth[length=2.2mm]}, line width=0.7pt, color=hlGray},
+}
+
+\begin{document}
+
+% ------------------------------------------------------------------
+% 1. Title
+% ------------------------------------------------------------------
+{\setbeamertemplate{footline}{}
+\begin{frame}[noframenumbering]
+  \vskip0.2cm
+  \begin{center}
+    {\color{hlGray}\small Indore Institute of Science \& Technology, Indore}\\[1pt]
+    {\color{hlGray}\small Department of Information Technology}\\[10pt]
+    {\color{hlAccent}\footnotesize\bfseries MAJOR PROJECT PRESENTATION}\\[8pt]
+    {\color{hlNavy}\fontsize{30}{34}\selectfont\bfseries HemoLens}\\[6pt]
+    {\color{hlText}\large AI-Assisted Non-Invasive Anaemia Screening}\\[1pt]
+    {\color{hlText}\large Using Conjunctival Image Analysis}\\[8pt]
+    {\color{hlLight}\rule{0.55\textwidth}{0.5pt}}
+  \end{center}
+  \vskip0.15cm
+  \begin{columns}[T]
+    \begin{column}{0.46\textwidth}
+      {\color{hlNavy}\small\bfseries Presented by}\\[3pt]
+      \small
+      \begin{tabular}{@{}l@{\hspace{1.2em}}l@{}}
+        1.\ \rule{3.4cm}{0.3pt} & \rule{2.3cm}{0.3pt}\\[5pt]
+        2.\ \rule{3.4cm}{0.3pt} & \rule{2.3cm}{0.3pt}\\[5pt]
+        3.\ \rule{3.4cm}{0.3pt} & \rule{2.3cm}{0.3pt}\\[1pt]
+        {\scriptsize\color{hlGray}\quad Name} & {\scriptsize\color{hlGray}Enrollment No.}
+      \end{tabular}
+    \end{column}
+    \begin{column}{0.40\textwidth}
+      {\color{hlNavy}\small\bfseries Under the guidance of}\\[3pt]
+      \small
+      \rule{4.6cm}{0.3pt}\\[1pt]
+      {\scriptsize\color{hlGray}Name of Guide}\\[5pt]
+      \rule{4.6cm}{0.3pt}\\[1pt]
+      {\scriptsize\color{hlGray}Designation, Department of IT}
+    \end{column}
+  \end{columns}
+  \vfill
+  \begin{center}\footnotesize\color{hlGray}Academic Year 2026--27\end{center}
+\end{frame}}
+
+% ------------------------------------------------------------------
+% 2. Outline
+% ------------------------------------------------------------------
+\begin{frame}{Outline}
+  \begin{columns}[T]
+    \begin{column}{0.45\textwidth}
+      \begin{enumerate}\setlength{\itemsep}{5pt}
+        \item Introduction
+        \item Problem Statement \& Motivation
+        \item Objectives and Scope
+        \item Literature Review
+        \item Proposed System \& Architecture
+      \end{enumerate}
+    \end{column}
+    \begin{column}{0.45\textwidth}
+      \begin{enumerate}\setcounter{enumi}{5}\setlength{\itemsep}{5pt}
+        \item Methodology
+        \item Technology Stack
+        \item Current Progress
+        \item Project Plan \& Team
+        \item Expected Outcomes, Limitations \& Future Scope
+      \end{enumerate}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ==================================================================
+\section{Introduction}
+% ==================================================================
+
+\begin{frame}{Background}
+  \begin{columns}[T]
+    \begin{column}{0.56\textwidth}
+      \small
+      \begin{itemize}\setlength{\itemsep}{3pt}
+        \item \kw{Anaemia} is a condition where the blood has lower than normal
+              haemoglobin (Hb), reducing its ability to carry oxygen.
+        \item It is reported as a significant public-health concern in India,
+              especially among women and children.
+        \item Confirming anaemia usually requires a \kw{blood test}, which needs
+              trained staff, consumables and laboratory access.
+        \item Clinicians often check the \kw{inner lower eyelid} (conjunctiva);
+              a pale eyelid may indicate low haemoglobin.
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.38\textwidth}
+      \begin{block}{Idea in one line}
+        Can a smartphone photo of the lower eyelid, analysed with computer vision
+        and machine learning, give a \emph{preliminary} screening signal for anaemia?
+      \end{block}
+      \vskip4pt
+      \smallnote{The output is intended as screening support, not a diagnosis.}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{What is HemoLens?}
+  HemoLens is a proposed software system that:
+  \vskip8pt
+  \begin{columns}[T]
+    \begin{column}{0.31\textwidth}
+      \begin{block}{Captures}
+        A photo of the lower eyelid taken by a health worker using a phone or laptop.
+      \end{block}
+    \end{column}
+    \begin{column}{0.31\textwidth}
+      \begin{block}{Analyses}
+        Checks image quality, finds the eyelid region and studies its colour
+        and texture using ML models.
+      \end{block}
+    \end{column}
+    \begin{column}{0.31\textwidth}
+      \begin{block}{Reports}
+        Shows an approximate Hb range, a risk category and advice to confirm
+        with a blood test.
+      \end{block}
+    \end{column}
+  \end{columns}
+  \vskip10pt
+  \begin{itemize}
+    \item Records are stored securely and summarised on a simple dashboard for supervisors.
+    \item Aligned with \kw{UN SDG 3} --- Good Health and Well-Being.
+  \end{itemize}
+\end{frame}
+
+% ==================================================================
+\section{Problem Statement \& Motivation}
+% ==================================================================
+
+\begin{frame}{Problem Statement}
+  \begin{block}{Problem}
+    Routine anaemia screening depends on invasive blood tests that are not always
+    convenient or available in community settings, while visual inspection of
+    eyelid pallor is subjective and varies from person to person.
+  \end{block}
+  \vskip6pt
+  \textbf{This project explores:}
+  \begin{itemize}\setlength{\itemsep}{2pt}
+    \item Whether colour and texture features of the conjunctiva can be measured
+          more \kw{objectively} from images.
+    \item How such an approach can be packaged into an \kw{easy-to-use application}
+          for health workers.
+    \item How results can be shown \kw{responsibly} --- with uncertainty and clear
+          limitations.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Motivation}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \textbf{Why this problem?}
+      \begin{itemize}\setlength{\itemsep}{4pt}
+        \item Large population affected; early identification helps timely care.
+        \item Smartphones are now common, even in rural areas.
+        \item A non-invasive first check could help decide \emph{who} should be
+              referred for a blood test.
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \textbf{Why it suits a CS/IT major project?}
+      \begin{itemize}\setlength{\itemsep}{4pt}
+        \item Combines \kw{computer vision}, \kw{machine learning} and
+              \kw{full-stack development}.
+        \item Involves real software-engineering practice: APIs, databases,
+              testing and deployment.
+        \item Has a clear social-impact angle.
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ==================================================================
+\section{Objectives and Scope}
+% ==================================================================
+
+\begin{frame}{Objectives}
+  \begin{enumerate}\setlength{\itemsep}{7pt}
+    \item \kw{Image input \& quality check} --- accept eyelid images and flag
+          blurry, dark or unusable photos before analysis.
+    \item \kw{Region of interest extraction} --- locate the lower eyelid
+          (conjunctiva) region for consistent analysis.
+    \item \kw{Feature analysis \& modelling} --- study colour/texture features and
+          compare a few ML approaches for estimating haemoglobin.
+    \item \kw{Responsible result display} --- present an approximate range, a
+          WHO-based risk category and a clear disclaimer.
+    \item \kw{Working application} --- build a simple web application with
+          patient records, reports and a summary dashboard.
+  \end{enumerate}
+\end{frame}
+
+\begin{frame}{Scope of the Project}
+  \small
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \begin{block}{In scope}
+        \begin{itemize}\setlength{\itemsep}{1pt}
+          \item Image quality checks and eyelid region detection
+          \item Training \& comparison of ML models on public datasets
+          \item Web application (field worker, supervisor, admin views)
+          \item Basic report generation and dashboard
+          \item Testing and documentation
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Out of scope}
+        \begin{itemize}\setlength{\itemsep}{1pt}
+          \item Clinical use or medical certification
+          \item Collecting our own patient blood data
+          \item Replacing laboratory blood tests
+          \item Native iOS application
+          \item Automated medical advice beyond basic guidance
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ==================================================================
+\section{Literature Review}
+% ==================================================================
+
+\begin{frame}{Literature Review}
+  \small
+  \renewcommand{\arraystretch}{1.35}
+  \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{3.6cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{3.8cm}@{}}
+    \toprule
+    \textbf{Study / Area} & \textbf{Approach} & \textbf{Observation}\\
+    \midrule
+    Collings et al. (2016) & Colour metrics from conjunctiva photos & Colour carries useful signal \\
+    Smartphone conjunctiva study (2021) & Phone images with ML models & Promising, sensitive to lighting \\
+    Eyes-defy-anemia (dataset \& studies) & Eyelid images with Hb values and region masks & Enables segmentation and regression work \\
+    U-Net (Ronneberger et al., 2015) & Encoder--decoder segmentation network & Standard for medical image segmentation \\
+    CNN transfer learning & Pretrained networks (e.g. MobileNet) & Works with smaller datasets \\
+    \bottomrule
+  \end{tabularx}
+\end{frame}
+
+\begin{frame}{Research Gap \& Our Approach}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \textbf{Gaps observed}
+      \begin{itemize}\setlength{\itemsep}{4pt}
+        \item Many works focus only on the model, not on a usable end-to-end system.
+        \item Image quality and lighting are often not checked before prediction.
+        \item Results are rarely shown with uncertainty or explanation.
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \textbf{What HemoLens tries to do}
+      \begin{itemize}\setlength{\itemsep}{4pt}
+        \item Combine quality check, region detection and modelling in one pipeline.
+        \item Show an approximate \emph{range} instead of a single exact number.
+        \item Provide simple visual explanations of the model's focus.
+        \item Wrap everything in a practical web application.
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ==================================================================
+\section{Proposed System \& Architecture}
+% ==================================================================
+
+\begin{frame}{Proposed Workflow}
+  \centering
+  \vskip0.4cm
+  \begin{tikzpicture}[node distance=0.45cm]
+    \node[box] (a) {Capture\\eyelid image};
+    \node[box, right=of a] (b) {Quality\\check};
+    \node[box, right=of b] (c) {Eyelid region\\detection};
+    \node[box, right=of c] (d) {Colour\\normalisation};
+    \node[box, right=of d] (e) {Feature extraction\\\& ML model};
+    \draw[arrow] (a) -- (b);
+    \draw[arrow] (b) -- (c);
+    \draw[arrow] (c) -- (d);
+    \draw[arrow] (d) -- (e);
+
+    \node[softbox, below=1.2cm of e, text width=2.6cm] (f) {Approx.\ Hb range\\+ risk category};
+    \node[softbox, left=0.8cm of f, text width=2.6cm] (g) {Explanation\\heatmap};
+    \node[softbox, left=0.8cm of g, text width=2.6cm] (h) {Report \&\\dashboard};
+    \draw[arrow] (e) -- (f);
+    \draw[arrow] (f) -- (g);
+    \draw[arrow] (g) -- (h);
+
+    \node[font=\footnotesize, text=hlAccent, below=0.35cm of b, align=center] (r) {Poor image $\rightarrow$\\ask to retake};
+    \draw[arrow, dashed, color=hlAccent] (b) -- (r);
+  \end{tikzpicture}
+  \vskip0.5cm
+  \smallnote{The system avoids giving a result when the image is unclear or the model is not confident.}
+\end{frame}
+
+\begin{frame}{System Architecture}
+  \centering
+  \vskip0.2cm
+  \begin{tikzpicture}[node distance=0.28cm]
+    \node[layer] (l1) {\makebox[3.3cm][l]{\textbf{Client layer}}Web app for health workers; dashboard for supervisors};
+    \node[layer, below=of l1] (l2) {\makebox[3.3cm][l]{\textbf{API layer}}REST API with login, roles and input validation};
+    \node[layer, below=of l2] (l3) {\makebox[3.3cm][l]{\textbf{Processing layer}}Quality check, region detection, features, ML model};
+    \node[layer, below=of l3] (l4) {\makebox[3.3cm][l]{\textbf{Data layer}}Database for records; file storage for images \& reports};
+    \draw[{Stealth[length=2mm]}-{Stealth[length=2mm]}, line width=0.7pt, color=hlGray] (l1.south) -- (l2.north);
+    \draw[{Stealth[length=2mm]}-{Stealth[length=2mm]}, line width=0.7pt, color=hlGray] (l2.south) -- (l3.north);
+    \draw[{Stealth[length=2mm]}-{Stealth[length=2mm]}, line width=0.7pt, color=hlGray] (l3.south) -- (l4.north);
+  \end{tikzpicture}
+  \vskip0.15cm
+  \smallnote{Layered design keeps the user interface, business logic and ML code separate and easier to maintain.}
+\end{frame}
+
+\begin{frame}{Users and Modules}
+  \begin{columns}[T]
+    \begin{column}{0.31\textwidth}
+      \begin{block}{Health Worker}
+        \begin{itemize}\setlength{\itemsep}{1pt}
+          \item Register patient (with consent)
+          \item Capture / upload image
+          \item View result \& download report
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.31\textwidth}
+      \begin{block}{Supervisor}
+        \begin{itemize}\setlength{\itemsep}{1pt}
+          \item View summary dashboard
+          \item Area-wise overview on a map
+          \item Review cases, add lab values
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.31\textwidth}
+      \begin{block}{Administrator}
+        \begin{itemize}\setlength{\itemsep}{1pt}
+          \item Manage users \& facilities
+          \item View model information
+          \item View activity logs
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ==================================================================
+\section{Methodology}
+% ==================================================================
+
+\begin{frame}{Image Processing Pipeline}
+  \begin{enumerate}\setlength{\itemsep}{6pt}
+    \item \kw{Quality check} --- simple measures for blur, brightness and glare;
+          unclear images are rejected with a helpful message.
+    \item \kw{Region detection} --- a classical colour-based method as a baseline,
+          followed by a \kw{U-Net} segmentation model trained on labelled masks.
+    \item \kw{Colour normalisation} --- reduce the effect of different lighting
+          and cameras before analysis.
+    \item \kw{Feature extraction} --- colour statistics (RGB, HSV, CIELAB), redness
+          indices and basic texture measures from the eyelid region.
+  \end{enumerate}
+\end{frame}
+
+\begin{frame}{Modelling Approach}
+  \begin{columns}[T]
+    \begin{column}{0.5\textwidth}
+      \textbf{Models to compare}
+      \begin{itemize}\setlength{\itemsep}{4pt}
+        \item Classical ML on extracted features\\
+              \smallnote{(e.g.\ Linear Regression, Random Forest, Gradient Boosting)}
+        \item CNN with transfer learning on eyelid crops\\
+              \smallnote{(e.g.\ MobileNet / EfficientNet)}
+        \item A simple combination of both, if useful
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.46\textwidth}
+      \textbf{From prediction to result}
+      \begin{itemize}\setlength{\itemsep}{4pt}
+        \item Model estimates Hb as a number (regression).
+        \item An approximate \kw{range} is reported around it.
+        \item Range is mapped to \kw{WHO} categories (normal / mild / moderate / severe)
+              considering age, sex and pregnancy.
+        \item A heatmap shows which region influenced the output.
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Datasets and Evaluation}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \textbf{Datasets (public, research use)}
+      \begin{itemize}\setlength{\itemsep}{4pt}
+        \item \kw{Eyes-defy-anemia} --- eyelid images with Hb values and region masks.
+        \item \kw{CP-AnemiC} --- conjunctiva images of children with Hb values.
+        \item No new patient data will be collected by the team.
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \textbf{How results will be checked}
+      \begin{itemize}\setlength{\itemsep}{4pt}
+        \item Patient-wise train/test split to avoid data leakage.
+        \item Error measures such as MAE and RMSE.
+        \item Screening measures such as sensitivity and specificity.
+        \item Comparison of models and honest discussion of limitations.
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ==================================================================
+\section{Technology Stack}
+% ==================================================================
+
+\begin{frame}{Technology Stack}
+  \centering
+  \renewcommand{\arraystretch}{1.3}
+  \begin{tabular}{@{}p{4.2cm}p{8.6cm}@{}}
+    \toprule
+    \textbf{Layer} & \textbf{Tools}\\
+    \midrule
+    Frontend            & React.js, Material UI, Progressive Web App\\
+    Backend / API       & Python, FastAPI\\
+    Image processing    & OpenCV, NumPy, Pillow, scikit-image\\
+    Machine learning    & scikit-learn, PyTorch, ONNX Runtime\\
+    Database \& storage & PostgreSQL (SQLite for prototype), file storage\\
+    Training platform   & Google Colab / Kaggle Notebooks\\
+    DevOps              & Git \& GitHub, Docker, GitHub Actions\\
+    \bottomrule
+  \end{tabular}
+  \vskip8pt
+  \smallnote{All tools are open-source or have free tiers.}
+\end{frame}
+
+% ==================================================================
+\section{Current Progress}
+% ==================================================================
+
+\begin{frame}{Prototype Status}
+  \begin{columns}[T]
+    \begin{column}{0.44\textwidth}
+      \small
+      \textbf{Completed (initial version)}
+      \begin{itemize}\setlength{\itemsep}{1pt}
+        \item Project structure and repository setup
+        \item Basic quality check and region detection
+        \item Feature extraction and WHO category logic
+        \item REST API with login and roles
+        \item Web interface for all three users
+        \item Simple PDF report and dashboard
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.52\textwidth}
+      \centering
+      \includegraphics[width=\linewidth,trim=0 330 0 0,clip]{figures/ui_asha-demo.png}\\[2pt]
+      \smallnote{Health-worker screen (prototype, synthetic demo image)}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Prototype Snapshot: Supervisor Dashboard}
+  \centering
+  \includegraphics[height=0.62\textheight,trim=0 290 0 0,clip]{figures/ui_supervisor.png}\\[3pt]
+  \smallnote{Summary indicators, area-wise overview and case list (demo data).}
+\end{frame}
+
+% ==================================================================
+\section{Project Plan \& Team}
+% ==================================================================
+
+\begin{frame}{Project Timeline (approx.\ 13 weeks)}
+  \centering
+  \vskip0.15cm
+  \begin{tikzpicture}[x=0.72cm, y=0.6cm]
+    % week grid
+    \foreach \w in {1,...,13} {
+      \node[font=\scriptsize, text=hlGray] at (\w+3.5, 0.6) {W\w};
+      \draw[hlLight, line width=0.3pt] (\w+3, 0.25) -- (\w+3, -7.3);
+    }
+    \draw[hlLight, line width=0.3pt] (17, 0.25) -- (17, -7.3);
+    % tasks: name, start, end
+    \foreach \name/\s/\e/\y in {
+      Research \& setup/1/1/1,
+      Data preparation/2/3/2,
+      Region detection/3/4/3,
+      Model training \& evaluation/4/7/4,
+      Application development/2/8/5,
+      Testing \& deployment/9/10/6,
+      Report \& presentation/11/13/7} {
+      \node[anchor=east, font=\small] at (3.8, -\y+0.5) {\name};
+      \fill[hlNavy!80, rounded corners=1pt] (\s+3.05, -\y+0.22) rectangle (\e+3.95, -\y+0.78);
+    }
+    % milestones
+    \fill[hlAccent] (6.95,-7.6) circle (2.5pt);
+    \node[font=\scriptsize, text=hlAccent, anchor=north] at (6.95,-7.7) {Review 1};
+    \fill[hlAccent] (10.95,-7.6) circle (2.5pt);
+    \node[font=\scriptsize, text=hlAccent, anchor=north] at (10.95,-7.7) {Review 2};
+    \fill[hlAccent] (16.95,-7.6) circle (2.5pt);
+    \node[font=\scriptsize, text=hlAccent, anchor=north] at (16.95,-7.7) {Final};
+  \end{tikzpicture}
+\end{frame}
+
+\begin{frame}{Team and Responsibilities}
+  \begin{columns}[T]
+    \begin{column}{0.31\textwidth}
+      \begin{block}{Member 1}
+        \vskip6pt\rule{3.4cm}{0.3pt}\\[-2pt]
+        {\scriptsize\color{hlGray}Name / Enrollment No.}\\[4pt]
+        \textbf{ML \& Computer Vision}\\[2pt]
+        \footnotesize Dataset preparation, region detection, model training and evaluation.
+      \end{block}
+    \end{column}
+    \begin{column}{0.31\textwidth}
+      \begin{block}{Member 2}
+        \vskip6pt\rule{3.4cm}{0.3pt}\\[-2pt]
+        {\scriptsize\color{hlGray}Name / Enrollment No.}\\[4pt]
+        \textbf{Backend \& DevOps}\\[2pt]
+        \footnotesize API, database, security, integration of the ML pipeline and deployment.
+      \end{block}
+    \end{column}
+    \begin{column}{0.31\textwidth}
+      \begin{block}{Member 3}
+        \vskip6pt\rule{3.4cm}{0.3pt}\\[-2pt]
+        {\scriptsize\color{hlGray}Name / Enrollment No.}\\[4pt]
+        \textbf{Frontend \& Documentation}\\[2pt]
+        \footnotesize User interface, dashboard, usability testing, report and presentation.
+      \end{block}
+    \end{column}
+  \end{columns}
+  \vskip4pt
+  \begin{center}
+    \small\textbf{Project Guide:}\ \rule{4.5cm}{0.3pt}
+    \quad {\footnotesize\color{hlGray}(Name, Designation)}
+  \end{center}
+  \vskip-4pt
+  \smallnote{All members share testing, code review and understanding of the complete system.}
+\end{frame}
+
+% ==================================================================
+\section{Expected Outcomes, Limitations \& Future Scope}
+% ==================================================================
+
+\begin{frame}{Expected Outcomes}
+  \begin{itemize}\setlength{\itemsep}{7pt}
+    \item A \kw{working prototype} that accepts an eyelid image, checks its quality
+          and produces a screening-support output.
+    \item A \kw{comparison of ML approaches} with a discussion of what works
+          better and why.
+    \item A \kw{web application} with patient records, reports and a basic
+          dashboard for supervisors.
+    \item \kw{Documentation} covering design, results, limitations and
+          learnings from the project.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Limitations and Ethical Considerations}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \textbf{Limitations}
+      \begin{itemize}\setlength{\itemsep}{4pt}
+        \item Public datasets are small and may not represent all populations.
+        \item Lighting and camera differences can affect image colour.
+        \item Results on real phone photos may differ from dataset images.
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \textbf{Ethics \& privacy}
+      \begin{itemize}\setlength{\itemsep}{4pt}
+        \item Clearly marked as \kw{not a diagnostic tool}.
+        \item Patient consent and minimal personal data.
+        \item Role-based access to records.
+        \item Datasets used as per their licences.
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Future Scope}
+  \begin{itemize}\setlength{\itemsep}{7pt}
+    \item Validation with larger and more diverse data in collaboration with
+          healthcare institutions.
+    \item Using a colour reference card in the photo for better colour consistency.
+    \item Running the model directly on the phone for offline use.
+    \item Support for regional languages in the application.
+    \item Integration with existing public-health record systems.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Conclusion}
+  \begin{itemize}\setlength{\itemsep}{8pt}
+    \item HemoLens explores a \kw{low-cost, non-invasive} way to support anaemia
+          screening using eyelid images.
+    \item It brings together \kw{image processing}, \kw{machine learning} and a
+          \kw{full-stack application} in a single project.
+    \item The focus is on a careful, honest prototype that communicates
+          uncertainty and encourages confirmatory blood testing.
+  \end{itemize}
+\end{frame}
+
+% ------------------------------------------------------------------
+% References
+% ------------------------------------------------------------------
+\begin{frame}{References}
+  \scriptsize
+  \begin{enumerate}\setlength{\itemsep}{2pt}
+    \item S.~Collings et~al., ``Non-invasive detection of anaemia using digital photographs of the conjunctiva,'' \emph{PLoS ONE}, 2016.
+    \item O.~Ronneberger, P.~Fischer, T.~Brox, ``U-Net: Convolutional networks for biomedical image segmentation,'' \emph{MICCAI}, 2015.
+    \item ``Eyes Defy Anemia,'' \emph{Scientific Reports}, 2025. \url{https://www.nature.com/articles/s41598-025-32343-w}
+    \item Smartphone-based conjunctiva study, 2021. \url{https://pmc.ncbi.nlm.nih.gov/articles/PMC8279386/}
+    \item CP-AnemiC: Conjunctival pallor dataset from Ghana, Mendeley Data.
+    \item World Health Organization, \emph{Guideline on haemoglobin cutoffs to define anaemia in individuals and populations}, 2024.
+    \item A.~Howard et~al., ``Searching for MobileNetV3,'' \emph{ICCV}, 2019.
+    \item Documentation: OpenCV, scikit-learn, PyTorch, FastAPI, React.
+  \end{enumerate}
+\end{frame}
+
+% ------------------------------------------------------------------
+% Thank you
+% ------------------------------------------------------------------
+{\setbeamertemplate{footline}{}
+\begin{frame}[noframenumbering]
+  \vfill
+  \begin{center}
+    {\color{hlNavy}\fontsize{28}{32}\selectfont\bfseries Thank You}\\[10pt]
+    {\color{hlLight}\rule{0.3\textwidth}{0.5pt}}\\[10pt]
+    {\color{hlGray}\large Questions and suggestions are welcome.}
+  \end{center}
+  \vfill
+\end{frame}}
+
+\end{document}

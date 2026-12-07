@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.coverage
+
+# Environment
+.env
+.env.local
+
+# ML raw downloads (keep *_manifest.csv and ml/artifacts/model_store/ tracked!)
+ml/data/raw/
+ml/data/processed/
+mlruns/
+
+# Backend local dev runtime files
+backend/data/*.db*
+backend/data/storage/
+
+# Frontend (keep frontend/dist/ and frontend/android/ tracked for out-of-the-box run & Android builds)
+frontend/node_modules/
+frontend/.vite/
+frontend/android/.gradle/
+frontend/android/build/
+frontend/android/app/build/

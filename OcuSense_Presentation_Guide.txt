@@ -1,0 +1,667 @@
+================================================================================
+OCUSENSE — PRESENTATION EXPLANATION & CROSS-QUESTION (VIVA / JURY) GUIDE
+================================================================================
+Project Title : OcuSense — AI-Assisted Non-Invasive Anaemia Screening Using
+                Conjunctival Image Analysis
+Institution   : Indore Institute of Science & Technology (Dept. of IT)
+Project Type  : B.Tech Major Project (Academic Year 2026-2027)
+Team Size     : 3 Students + 1 Faculty Guide
+Presentation  : OcuSense.pptx (10 Slides)
+================================================================================
+
+HOW TO USE THIS GUIDE
+---------------------
+1. Part 1 explains each of the 10 slides in OcuSense.pptx: what it shows, what
+   to speak out loud (suggested 8-10 minute flow split across 3 members), and
+   what phrases to emphasize or avoid.
+2. Part 2 covers 35+ cross-questions across 7 categories that internal guides,
+   HODs, and external examiners commonly ask during Major Project reviews.
+3. Part 3 gives a quick 1-page cheat sheet before you walk into the room.
+
+
+================================================================================
+PART 1: SLIDE-BY-SLIDE EXPLANATION & SPEAKER SCRIPT
+================================================================================
+Suggested Team Split for an 8-10 Minute Presentation:
+  * Member 3 (Frontend & Docs) : Slides 1, 2, 3, 4  (~2.5 mins)
+  * Member 1 (CV & ML)         : Slides 5, 6, 7     (~3.5 mins)
+  * Member 2 (Backend & Ops)   : Slides 8, 9, 10    (~2.5 mins)
+(All 3 members should still read and understand ALL 10 slides because examiners
+often ask any member about any part of the system.)
+
+
+--------------------------------------------------------------------------------
+SLIDE 1: TITLE SLIDE
+--------------------------------------------------------------------------------
+What is on the slide:
+  - College & Department header, Major Project tag, project name "OcuSense",
+    subtitle, Guide placeholder, and 3 team member slots.
+
+What to say (~20 seconds):
+  "Good morning respected faculty members and our project guide. We are from the
+  Department of Information Technology, and today we are presenting our Major
+  Project titled OcuSense: AI-Assisted Non-Invasive Anaemia Screening Using
+  Conjunctival Image Analysis. Our team consists of [Name 1], [Name 2], and
+  [Name 3], working under the guidance of [Guide Name]."
+
+Tip:
+  - Keep the intro crisp. Do not read the college name slowly word-by-word.
+
+
+--------------------------------------------------------------------------------
+SLIDE 2: OUTLINE
+--------------------------------------------------------------------------------
+What is on the slide:
+  - Seven structured sections matching the department format:
+    Proposed Area and Topic, Introduction, Objectives, Proposed Methodology,
+    Technical Details, Expected Outcome, and References.
+
+What to say (~15 seconds):
+  "Here is the outline of our presentation. We will start with the domain and
+  motivation, introduce the OcuSense concept and our five objectives, walk
+  through the proposed methodology and process flowchart, review the technical
+  stack and datasets, and conclude with expected outcomes, limitations, and
+  future scope."
+
+
+--------------------------------------------------------------------------------
+SLIDE 3: PROPOSED AREA AND TOPIC
+--------------------------------------------------------------------------------
+What is on the slide:
+  - Left card: Project Domain (Healthcare AI, CV, Full-Stack Web, UN SDG 3),
+    Proposed Topic (OcuSense), and Core Idea.
+  - Right card: Screening Gap, Clinical Cue (palpebral conjunctiva), and
+    Honest Scope (screening-support research prototype, not a CBC substitute).
+
+What to say (~50 seconds):
+  "Our project lies at the intersection of Healthcare AI, Computer Vision, and
+  Full-Stack Web Engineering, aligned with UN SDG 3 (Good Health and Well-Being).
+  Anaemia affects a large section of women and children, yet routine screening
+  still relies on invasive blood tests like CBC, which need lab infrastructure,
+  consumables, and trained technicians.
+  In routine clinical practice, doctors pull down the lower eyelid—called the
+  palpebral conjunctiva—to check for paleness or pallor. Because this tissue is
+  thin and rich in tiny blood vessels, its colour gives a visible clue about
+  haemoglobin. OcuSense explores whether digital image analysis of lower-eyelid
+  photos can provide an objective preliminary screening cue. We want to be very
+  clear up front: this is a screening-support research prototype, not a medical
+  diagnosis or a replacement for a laboratory blood test."
+
+Key phrase to highlight:
+  "Screening-support research prototype, not a CBC replacement."
+
+
+--------------------------------------------------------------------------------
+SLIDE 4: INTRODUCTION
+--------------------------------------------------------------------------------
+What is on the slide:
+  - Top research question quote, followed by three cards: What OcuSense Does,
+    How It Works, and Why It Matters.
+
+What to say (~50 seconds):
+  "Our guiding research question is: Can lower-eyelid photographs, paired with
+  automated quality checks and machine learning, support preliminary
+  non-invasive anaemia screening?
+  In short, OcuSense works in three stages: First, it takes an eye photo along
+  with basic patient metadata like age, sex, and consent, and checks whether the
+  photo is sharp and well-lit. Second, it isolates the inner lower eyelid,
+  applies colour normalisation to reduce lighting differences, and runs ML
+  models to produce an approximate haemoglobin range and risk level. Third, it
+  communicates confidence limits and always advises a confirmatory blood test
+  when risk is flagged."
+
+
+--------------------------------------------------------------------------------
+SLIDE 5: OBJECTIVES
+--------------------------------------------------------------------------------
+What is on the slide:
+  - Five numbered objectives:
+    1. Image Input & Quality Check
+    2. Conjunctiva ROI Extraction
+    3. Feature & Model Exploration
+    4. Cautious & Interpretable Output
+    5. End-to-End Application
+
+What to say (~50 seconds):
+  "We broke our Major Project into five clear objectives.
+  First, an image quality gate: instead of predicting on blurry, dark, or
+  glare-filled photos, the system detects poor quality early and asks for a
+  retake.
+  Second, ROI extraction: isolating just the lower conjunctiva so surrounding
+  skin and sclera do not confuse the model, with a manual crop fallback.
+  Third, feature and model study: extracting colour and texture descriptors and
+  comparing classical ML models against lightweight neural networks on open
+  labelled datasets.
+  Fourth, cautious and explainable results: showing an estimated Hb range, WHO
+  demographic risk level, visual attention cues, and a clear medical disclaimer.
+  Fifth, wrapping all of this into a full-stack application with a web/PWA UI,
+  REST APIs, database records, downloadable PDF reports, and a supervisor
+  dashboard."
+
+
+--------------------------------------------------------------------------------
+SLIDE 6: PROPOSED METHODOLOGY (ALGORITHM & ARCHITECTURE)
+--------------------------------------------------------------------------------
+What is on the slide:
+  - Left card: Proposed Algorithm / Method (Quality Gate, ROI & Colour Prep,
+    ML Exploration, Risk & Visual Cues).
+  - Right card: 4-Layer System Architecture (Client Layer, API Layer,
+    CV/ML Engine, Data Layer).
+
+What to say (~60 seconds):
+  "Slide 6 summarises both our algorithmic pipeline and our software
+  architecture.
+  On the algorithmic side: an input image first passes through a quality gate for
+  resolution, blur, exposure, and flash glare. Next, we extract the lower eyelid
+  ROI—comparing a classical colour-threshold baseline with a learned segmentation
+  model like U-Net—and apply white-balance normalisation. From the cleaned ROI,
+  we extract colour and texture cues and evaluate classical regressors like
+  Random Forest or Gradient Boosting alongside lightweight CNNs. Rather than a
+  single rigid number, we output an approximate Hb range, a WHO severity level,
+  and a visual attention overlay.
+  On the software side, we use a clean 4-layer architecture: a React PWA client
+  for health workers and supervisors, a Python FastAPI gateway for role-based
+  access and validation, a shared CV/ML core module so training and serving use
+  the exact same preprocessing, and a PostgreSQL database with file storage for
+  records, images, and PDF reports."
+
+
+--------------------------------------------------------------------------------
+SLIDE 7: PROPOSED METHODOLOGY (PROCESS FLOW CHART)
+--------------------------------------------------------------------------------
+What is on the slide:
+  - 6-step visual flowchart with two top feedback/fallback branches:
+    1. Input & Consent -> 2. Quality Check (Fail -> Retake loop) ->
+    3. Eyelid ROI Extraction (Manual crop fallback) -> 4. Colour & Feature Prep
+    -> 5. ML Model Inference -> 6. Result & Report.
+
+What to say (~55 seconds):
+  "This flowchart shows the step-by-step runtime journey of a single screening.
+  Step 1 captures the eye image, patient age, sex, and mandatory consent, which
+  determines the applicable WHO threshold. Step 2 runs the automated quality
+  check; if the photo is blurry or too dark, the flow loops back and prompts
+  the user to retake it instead of guessing. Step 3 isolates the lower eyelid
+  region, with a manual crop fallback if auto-detection is uncertain. Step 4
+  normalises lighting tint and computes colour features. Step 5 generates an
+  approximate Hb estimate with a confidence range, and Step 6 saves the record,
+  shows visual cues, builds a PDF summary report, and advises confirmatory CBC
+  testing."
+
+
+--------------------------------------------------------------------------------
+SLIDE 8: TECHNICAL DETAILS
+--------------------------------------------------------------------------------
+What is on the slide:
+  - Left card: Hardware & Software Stack (Min hardware + React, FastAPI,
+    PostgreSQL/SQLite, OpenCV, Scikit-learn, PyTorch, Git, Docker).
+  - Right card: Datasets & Composition (Eyes-defy-anemia ~218 images with masks,
+    CP-AnemiC ~710 images, split strictly by patient; plus CV/ML, Backend, and
+    Frontend/Docs work split).
+
+What to say (~50 seconds):
+  "For technical details, the system is designed to run on standard laptops with
+  8 GB RAM, using free cloud GPUs like Google Colab or Kaggle for model
+  training. Our full-stack setup uses React TypeScript for the frontend,
+  Python and FastAPI for the backend, PostgreSQL for persistent storage, and
+  OpenCV, Scikit-learn, and PyTorch for vision and ML, containerised with
+  Docker.
+  Since we cannot collect patient blood samples without hospital ethics
+  approval, we rely on published open research datasets: Eyes-defy-anemia
+  (around 218 eye images from Italy and India with expert eyelid masks and lab
+  Hb values) and CP-AnemiC (around 710 paediatric images from Ghana with Hb
+  labels). Importantly, train and test splits are separated strictly at the
+  patient level. Work is divided cleanly across CV/ML, Backend, and Frontend/Docs
+  while all team members review each other's code."
+
+
+--------------------------------------------------------------------------------
+SLIDE 9: EXPECTED OUTCOME
+--------------------------------------------------------------------------------
+What is on the slide:
+  - Four cards:
+    1. Working Screening Prototype
+    2. Honest Model Evaluation
+    3. Documented Limitations
+    4. Future Scope
+
+What to say (~50 seconds):
+  "By the end of the project, we expect four concrete outcomes. First, a working
+  end-to-end web/PWA prototype capable of quality checking, ROI isolation,
+  screening estimation, dashboard tracking, and PDF reporting. Second, an
+  honest comparative evaluation of classical and neural models using regression
+  metrics like MAE and RMSE alongside screening metrics like sensitivity,
+  specificity, and ROC-AUC. Third, clear documentation of real limitations such
+  as ambient lighting, camera differences, and limited dataset diversity. And
+  fourth, a roadmap for future clinical validation—such as adding a printed
+  colour-calibration card in the frame and running offline models on mobile
+  devices."
+
+
+--------------------------------------------------------------------------------
+SLIDE 10: REFERENCES & THANK YOU
+--------------------------------------------------------------------------------
+What is on the slide:
+  - 6 key academic & technical references + closing "Thank You!" with Guide and
+    team placeholders.
+
+What to say (~15 seconds):
+  "These are our primary research and technical references, including the
+  Eyes-defy-anemia and CP-AnemiC studies, U-Net, and the WHO 2024 haemoglobin
+  cutoff guidelines. Thank you for your time—we welcome your guidance,
+  questions, and feedback."
+
+
+================================================================================
+PART 2: CROSS-QUESTIONS & MODEL ANSWERS (BY CATEGORY)
+================================================================================
+
+--------------------------------------------------------------------------------
+CATEGORY A: DOMAIN, MEDICAL & PROBLEM STATEMENT QUESTIONS
+--------------------------------------------------------------------------------
+
+Q1. Why did you choose the lower eyelid (palpebral conjunctiva) instead of the
+    fingernail bed, palm, or face?
+Why asked: To check if you understand the physiological basis of your project.
+Answer:
+  "Doctors clinically inspect the inner lower eyelid because it is a thin,
+  non-pigmented mucous membrane with dense capillaries close to the surface.
+  Unlike skin on the palm or face, conjunctival colour is much less affected by
+  melanin or skin tone variations, making pallor easier to observe visually.
+  Combining conjunctiva with fingernail beds is a great idea we have noted under
+  future scope."
+
+Q2. Why are you NOT collecting your own hospital patient dataset with real blood
+    test reports?
+Why asked: Tests your awareness of research ethics and feasibility.
+Answer:
+  "Collecting paired eye photographs and invasive CBC blood results from real
+  patients requires formal Institutional Ethics Committee (IEC) approval, hospital
+  partnerships, and calibrated lab equipment, which is not feasible within a
+  3-month B.Tech timeline. Using published, peer-reviewed datasets like
+  Eyes-defy-anemia and CP-AnemiC gives us ethically approved, laboratory-verified
+  ground truth to build and validate the engineering and ML pipeline."
+
+Q3. What if a patient has eye redness from conjunctivitis (eye infection),
+    allergy, crying, or kajal/makeup? Won't that fool the model?
+Why asked: Tests critical thinking about confounding clinical factors.
+Answer:
+  "Yes, absolutely—that is a known limitation of visual conjunctival screening.
+  Inflammation or eye irritation increases redness even if haemoglobin is low,
+  which could cause a false normal reading, and heavy cosmetics can obscure the
+  eyelid margin. That is why we explicitly frame OcuSense as a preliminary
+  screening-support tool rather than a diagnosis, include a capture guide, and
+  advise clinical verification."
+
+Q4. Can this app replace a CBC blood test or a pathologist?
+Why asked: Examiners want to see if you over-claim medical validity.
+Answer:
+  "No, sir/ma'am, never. A CBC test measures exact blood cell counts and types
+  of anaemia (iron-deficiency, B12, etc.). OcuSense only studies visible pallor
+  cues as a low-cost pre-screening aid—it helps prioritise who might need a
+  confirmatory blood test, especially in field settings."
+
+Q5. What is the real-world user scenario? Who actually uses OcuSense?
+Why asked: Checks if the software design matches the real problem.
+Answer:
+  "We designed two main views: a mobile-friendly capture view for community
+  health workers (such as ASHA workers) to screen patients and generate a
+  summary PDF, and a supervisor/doctor dashboard to review flagged cases, record
+  actual lab Hb follow-ups, and track area-wise anaemia trends."
+
+
+--------------------------------------------------------------------------------
+CATEGORY B: COMPUTER VISION & IMAGE PROCESSING QUESTIONS
+--------------------------------------------------------------------------------
+
+Q6. How does your Quality Gate detect if an image is blurry, too dark, or has
+    flash glare?
+Why asked: Checks if "quality gate" is real math or just a buzzword.
+Answer:
+  "We use fast deterministic OpenCV/NumPy checks:
+  - For blur: we compute the variance of the 2D Laplacian filter on the
+    grayscale image; blurry images have smoothed edges and very low variance.
+  - For exposure/brightness: we check the mean luminance (brightness) to reject
+    very dark or overexposed images.
+  - For glare: we measure the fraction of pixels inside the region that have
+    very high brightness and very low colour saturation (white specular spots
+    from camera flash).
+  If any check fails, the API rejects the photo and tells the user why."
+
+Q7. Why do you convert images to CIELAB (L*a*b*) or HSV instead of using only
+    RGB?
+Why asked: Fundamental computer vision interview question!
+Answer:
+  "In RGB, brightness and colour are mixed across all three channels, so a
+  change in room lighting shifts R, G, and B together. CIELAB separates
+  lightness (L*) from colour opponents: the a* channel directly measures the
+  green-to-red axis, and b* measures blue-to-yellow. Since haemoglobin pallor
+  relates strongly to redness versus paleness, the a* channel and ratios like
+  the erythema index give a cleaner signal than raw RGB alone."
+
+Q8. What is ROI extraction, and why did you mention both colour thresholding
+    and U-Net?
+Why asked: Checks why you need segmentation and why two methods are compared.
+Answer:
+  "If we pass the entire eye photo to a classifier, background skin, eyelashes,
+  and white sclera dominate the average colour. ROI extraction isolates only
+  the lower palpebral conjunctiva. We start with a simple classical colour
+  thresholding method as a baseline, and compare it against a U-Net
+  segmentation model trained on the ground-truth masks in Eyes-defy-anemia.
+  Having both lets us quantify how much learned segmentation improves over
+  simple thresholding."
+
+Q9. Why not use MediaPipe Face Mesh or face landmark detection to crop the
+    eyelid?
+Why asked: Many students try Face Mesh; examiners ask if you thought about it.
+Answer:
+  "In conjunctiva screening datasets, photos are usually extreme close-ups of
+  a pulled-down single eye where the rest of the face (nose, mouth, forehead) is
+  not visible. Face landmark detectors often fail or lose accuracy on cropped
+  single-eye images, whereas direct pixel-level segmentation (like U-Net)
+  works directly on close-up eye photos. We also provide a manual crop fallback
+  if automatic segmentation is unsure."
+
+Q10. How do you handle different smartphone cameras and room lighting (yellow
+     bulb vs daylight)?
+Why asked: Touches the #1 technical bottleneck in this domain.
+Answer:
+  "This is our biggest technical challenge. First, our capture guide advises
+  natural daylight with flash turned off. Second, we test white-balance colour
+  normalisation algorithms (like Gray-World or Shades-of-Gray) before feature
+  extraction to reduce warm/cool lighting casts. Third, we test models across
+  different cohorts to measure how much accuracy drops under lighting/device
+  shift, and we note using a printed colour-reference card as future work."
+
+
+--------------------------------------------------------------------------------
+CATEGORY C: MACHINE LEARNING, REGRESSION & VALIDATION QUESTIONS
+--------------------------------------------------------------------------------
+
+Q11. Why did you frame this as Regression (Hb in g/dL) instead of simple Binary
+     Classification (Anaemic vs Not Anaemic)?
+Why asked: High-value ML design question!
+Answer:
+  "Two main reasons: First, haemoglobin is naturally a continuous number (g/dL),
+  and WHO anaemia thresholds change depending on age, sex, and pregnancy
+  trimester—for instance, 11.5 g/dL is normal for a pregnant woman in her 1st
+  trimester, mild anaemia for an adult woman, and moderate/mild for an adult man.
+  Predicting continuous Hb lets us apply the exact demographic WHO cutoff
+  afterwards, and we can still compute classification metrics like sensitivity
+  and ROC-AUC at those thresholds."
+
+Q12. Why compare Random Forest / Gradient Boosting with CNNs instead of just
+     training one deep neural network?
+Why asked: Tests ML maturity ("Occam's razor" & small-data awareness).
+Answer:
+  "Our public datasets have a few hundred images, not millions. On small tabular
+  datasets, classical models trained on domain-specific colour features—like
+  CIELAB redness, erythema index, and sclera contrast—often perform very
+  strongly and are easier to interpret and less prone to overfitting than deep
+  CNNs. Comparing classical baselines, transfer-learned CNNs (like MobileNet or
+  EfficientNet), and a hybrid combination gives an honest, scientific answer
+  about which works better on this data size."
+
+Q13. What is data leakage, and how do you prevent it when training on eye
+     images?
+Why asked: Classic B.Tech ML viva trap!
+Answer:
+  "Data leakage happens when information from the test set accidentally leaks
+  into training—for example, putting left-eye and right-eye photos of the same
+  person into train and test, or augmenting images before splitting, or fitting
+  feature scalers on the whole dataset. That causes artificially high accuracy
+  that fails in the real world. We prevent this by grouping splits strictly by
+  patient ID, keeping a locked test set untouched until final evaluation, and
+  fitting all scalers inside cross-validation folds."
+
+Q14. Why should you avoid random colour/hue jitter augmentation during Hb
+     prediction training?
+Why asked: Very smart ML insight that impresses examiners.
+Answer:
+  "Because colour IS the label signal in anaemia estimation. If we take an image
+  of a healthy person with Hb 14 g/dL and shift its hue or saturation to look
+  pale, the image now looks anaemic while the label still says 14 g/dL—which
+  corrupts the training signal. So for Hb regression, we use only geometric
+  augmentations like flips and small rotations, whereas colour augmentations are
+  okay for the segmentation task where the mask shape does not depend on Hb."
+
+Q15. Which evaluation metric is more important here: Accuracy, MAE, Sensitivity,
+     or Specificity?
+Why asked: Checks if you understand medical screening trade-offs.
+Answer:
+  "For continuous Hb prediction, MAE (Mean Absolute Error) and Bland-Altman
+  agreement tell us the average error in g/dL and whether there is bias. For
+  screening decisions, Accuracy alone can be misleading if classes are
+  imbalanced, so Sensitivity (recall for anaemic cases) and ROC-AUC are most
+  important—because in medical screening, missing a genuinely anaemic patient
+  (false negative) is much riskier than referring a healthy person for a
+  confirmatory blood test."
+
+Q16. What accuracy or MAE are you promising in this project?
+Why asked: Tests if you make unrealistic claims.
+Answer:
+  "We are not promising a fixed accuracy number before completing full training
+  and testing. Literature on smartphone conjunctiva datasets typically reports
+  MAEs around 1 to 1.5 g/dL under controlled capture, and lower performance
+  across unseen devices. Whatever metrics our models achieve on the locked
+  patient-grouped test split—including any drop across datasets—we will report
+  honestly and analyse why."
+
+
+--------------------------------------------------------------------------------
+CATEGORY D: UNCERTAINTY, WHO LOGIC & EXPLAINABILITY QUESTIONS
+--------------------------------------------------------------------------------
+
+Q17. Why display an "approximate Hb range" instead of a single exact number?
+Why asked: Checks understanding of uncertainty quantification.
+Answer:
+  "Because smartphone photos always carry measurement noise from lighting and
+  camera sensors, showing a single number like '11.4 g/dL' creates false
+  precision. Showing an approximate interval—and flagging or abstaining when
+  confidence is low or when the range straddles a WHO cutoff—helps the user
+  understand uncertainty and know when to retake the photo or get a blood test."
+
+Q18. How do the WHO anaemia cutoffs work in OcuSense?
+Why asked: Checks domain implementation details.
+Answer:
+  "Instead of using one fixed cutoff like 12.0 g/dL for everyone, we store WHO
+  2024 guidelines in a configuration file by demographic group: children (6-23m,
+  24-59m, 5-11y), adolescents (12-14y), non-pregnant women, pregnant women
+  (trimester-specific: 11.0 in T1/T3, 10.5 in T2), and adult men (13.0). Based
+  on the patient's age, sex, and pregnancy status, the system classifies the
+  estimate into Normal, Mild, Moderate, or Severe screening risk."
+
+Q19. What does your visual explanation / attention heatmap actually show?
+Why asked: Checks if you misunderstand Grad-CAM/CAM as "medical proof".
+Answer:
+  "The heatmap highlights which spatial regions of the image contributed most
+  strongly to the model's prediction. It acts as a sanity check—confirming that
+  the model is actually looking at the inner eyelid conjunctiva vessels rather
+  than eyelashes or skin corners. We treat it as an interpretability aid, not as
+  causal medical proof."
+
+Q20. Are the diet and referral tips in the PDF generated by an LLM/ChatGPT?
+Why asked: Checks medical safety of generated advice.
+Answer:
+  "No. Using generative AI for medical advice at runtime risks hallucinations.
+  Instead, we use static, pre-written, deterministic guidance aligned with
+  standard public-health material (such as Anaemia Mukt Bharat nutrition tips
+  and referral urgency levels) mapped directly to the WHO risk category, always
+  ending with a doctor-consultation disclaimer."
+
+
+--------------------------------------------------------------------------------
+CATEGORY E: SOFTWARE ARCHITECTURE, API, DATABASE & SECURITY QUESTIONS
+--------------------------------------------------------------------------------
+
+Q21. Walk us through your 4-layer architecture and why you chose FastAPI + React.
+Why asked: Standard software engineering design question.
+Answer:
+  "We separate concerns into four layers:
+  1. Client Layer: A React TypeScript web/PWA interface that runs smoothly on
+     both mobile phones (field capture) and laptops (supervisor dashboard).
+  2. API Layer: Python FastAPI, which gives high performance, automatic request
+     validation, and interactive Swagger API documentation, plus makes it
+     seamless to run Python CV/ML libraries directly in the backend.
+  3. CV/ML Engine: A shared Python core module imported by both our training
+     scripts and the API server, preventing train-serve preprocessing mismatch.
+  4. Data Layer: PostgreSQL for structured relational records (facilities, users,
+     patients, screenings, reviews, audit logs) and object/local storage for
+     cropped ROIs, overlays, and PDFs."
+
+Q22. Why build a React PWA instead of a native Android app in Flutter or Kotlin?
+Why asked: Directly relates to the Overview/Workflow diagrams vs final plan.
+Answer:
+  "Maintaining two separate frontends—one mobile app in Flutter and one web
+  dashboard in React—adds unnecessary complexity for a 3-member team in 3
+  months. A React Progressive Web App (PWA) can be installed on Android phones,
+  supports camera capture and GPS, and shares the exact same codebase, auth,
+  and components with the supervisor desktop dashboard."
+
+Q23. What is "train-serve skew", and how does your architecture avoid it?
+Why asked: Bonus software/ML engineering depth question!
+Answer:
+  "Train-serve skew happens when the preprocessing code used during model
+  training (e.g., resizing, RGB-to-LAB math, colour normalisation) differs
+  slightly from the code written in the backend API, silently degrading live
+  predictions. We avoid this by placing quality, segmentation, colour, feature,
+  and WHO rules inside one shared Python package used by both training notebooks
+  and the FastAPI backend."
+
+Q24. How do you protect patient privacy and secure the API?
+Why asked: Essential for any healthcare IT project.
+Answer:
+  "We follow data minimisation and standard web security practices:
+  - Mandatory patient consent timestamp before screening.
+  - Patient codes are used instead of requiring full personal IDs like Aadhaar.
+  - EXIF metadata (which can contain hidden device/location tags) is stripped
+    on upload, and images are validated by file type and size.
+  - Passwords are hashed securely, endpoints use JWT token authentication with
+    Role-Based Access Control (ASHA workers only access their own facility;
+    only supervisors can submit clinical reviews or view analytics), and key
+    actions are recorded in an audit log."
+
+Q25. Why is there a "Supervisor Lab Review" feature in the system?
+Why asked: Highlights a thoughtful MLOps / software feature.
+Answer:
+  "When a patient later gets a real laboratory CBC test, a supervisor can record
+  that lab Hb value against the screening. Over time, this lets the system track
+  real-world agreement (error and bias between OcuSense estimates and lab CBC)
+  and builds a verified feedback loop."
+
+
+--------------------------------------------------------------------------------
+CATEGORY F: TEAMWORK, PROCESS & PROJECT MANAGEMENT QUESTIONS
+--------------------------------------------------------------------------------
+
+Q26. How is the work divided among the 3 team members?
+Why asked: Checks if workload is fair and everyone actually contributes.
+Answer:
+  "Member 1 leads Computer Vision & ML (dataset curation, ROI segmentation,
+  feature studies, model experiments, and evaluation).
+  Member 2 leads Backend & Data Services (FastAPI endpoints, database schema,
+  ML pipeline integration, security, and PDF report generation).
+  Member 3 leads Frontend, UX & Documentation (mobile capture UI, supervisor
+  dashboard, usability testing, SRS, final report, and presentation).
+  However, all three of us review each other's pull requests on GitHub and
+  understand the full end-to-end flow."
+
+Q27. How is this a Major Project rather than a Minor Project?
+Why asked: Crucial because your earlier draft had "Minor Project" on Slide 1!
+Answer:
+  "A Minor Project scope typically stops at a basic single-screen script or
+  simple classifier on one small dataset. As a Major Project, OcuSense covers
+  the complete engineering and research lifecycle: automated image quality
+  gating, learned ROI segmentation compared against a classical baseline,
+  continuous Hb regression with comparative ML/DL models, uncertainty ranges and
+  visual cues, demographic WHO severity mapping, a multi-role full-stack app
+  with database persistence, PDF reporting, supervisor analytics, automated
+  testing, and containerised deployment."
+
+Q28. What has been the hardest technical challenge in this project so far?
+Why asked: Checks authenticity—have you really worked on it?
+Answer (pick whichever matches your current stage honestly):
+  "Two main challenges stood out: First, ensuring consistent colour and quality
+  handling across different image conditions—even small shifts in brightness or
+  white balance strongly affect conjunctival redness features. Second, bridging
+  the CV/ML pipeline cleanly into a responsive web backend while keeping
+  validation strict and inference fast on standard CPU hardware."
+
+Q29. Did you use AI coding assistants while building this? How much?
+Why asked: Very common in 2026 evaluations!
+Answer:
+  "Yes, we used AI tools moderately as a productivity aid—mainly for
+  boilerplate scaffolding, UI layout structuring, and debugging error messages—
+  while keeping the system architecture, data-splitting rules, feature logic,
+  evaluation methodology, and documentation owned and verified by our team. We
+  also maintain a team rule that any member committing code must be able to
+  explain every line of it."
+
+
+--------------------------------------------------------------------------------
+CATEGORY G: SKEPTICAL / STRESS-TEST QUESTIONS
+--------------------------------------------------------------------------------
+
+Q30. "Smartphone anaemia detection is noisy and unreliable in real lighting.
+     Why even build this?"
+Answer:
+  "We completely agree that smartphone lighting noise is a serious limitation—and
+  that is precisely why we do not claim diagnostic accuracy. Instead of ignoring
+  the problem, OcuSense investigates how far software guardrails—like automated
+  quality rejection, white-balance normalisation, confidence intervals, and
+  abstention on unclear images—can make preliminary screening safer and more
+  structured before referring a patient for a blood test."
+
+Q31. "There are already research papers on conjunctiva anaemia detection. What
+     is your contribution?"
+Answer:
+  "Most academic papers stop at training a model in a Jupyter notebook on
+  pre-cropped images. Our contribution as an IT Major Project is building and
+  evaluating the complete, responsible end-to-end software system: combining
+  automated quality gating, ROI segmentation, comparative regression with
+  uncertainty intervals and visual explanations, WHO demographic logic, PDF
+  reporting, and a multi-role dashboard in one deployable application."
+
+Q32. "What happens if your model predicts 'Normal' for a patient who actually
+     has Severe Anaemia?"
+Answer:
+  "That false-negative risk is why we take three precautions: First, we report an
+  uncertainty range and flag borderline cases near the WHO threshold. Second,
+  for screening evaluation we prioritise Sensitivity (recall) rather than just
+  overall accuracy. Third, every screen and PDF clearly states that OcuSense is
+  only a preliminary check—any symptomatic patient must still undergo a
+  clinical examination and CBC blood test."
+
+Q33. "Why not deploy PyTorch directly in the cloud backend? Isn't it too heavy?"
+Answer:
+  "Yes, full PyTorch installs can be over 1-2 GB and exceed free cloud RAM
+  limits. In our production architecture plan, trained deep models can be
+  exported to a lightweight format like ONNX Runtime for fast CPU inference,
+  while our classical feature pipeline runs purely on lightweight NumPy/OpenCV."
+
+
+================================================================================
+PART 3: 5-MINUTE PRE-PRESENTATION CHEAT SHEET
+================================================================================
+1. Golden Framing Rule:
+   Never say "detects exact Hb" or "replaces blood test".
+   Always say: "estimates an approximate Hb range as a preliminary screening-
+   support prototype, followed by confirmatory CBC testing."
+
+2. Never Guess Numbers You Haven't Measured Yet:
+   If asked "What is your final test accuracy?", say honestly:
+   "We are currently completing experiments under patient-grouped cross-
+   validation; our locked test set will only be evaluated once at model freeze
+   to prevent data leakage." (Examiners respect this!)
+
+3. Speak Clearly & Pace Yourself:
+   Aim for ~45-55 seconds per content slide. Spend the most time on Slides 3, 5,
+   6, and 7 (Problem, Objectives, Architecture, Flowchart), as that is where 80%
+   of jury questions come from.
+
+4. Before Entering the Room:
+   - Replace all [Bracketed Placeholders] on Slide 1 and Slide 10 of OcuSense.pptx.
+   - Keep both OcuSense.pptx and a PDF backup on a USB drive in case PowerPoint
+     formatting shifts on the lab projector.
+   - If doing a live software demo, test it 15 minutes beforehand on local
+     server/laptop so Wi-Fi issues cannot derail you.
+================================================================================

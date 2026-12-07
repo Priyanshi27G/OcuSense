@@ -1,0 +1,709 @@
+sample_id,patient_id,split,fold,image_path,hb,age_months,age_years,sex,clinical_severity,anemic_clinical,hospital,region,width,height
+Image_001,CP_Image_001,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_001.png,9.8,6.0,0.5,F,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,365,103
+Image_002,CP_Image_002,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_002.png,9.9,24.0,2.0,M,Moderate,1,Ejusu Government Hospital,Ashanti,430,225
+Image_003,CP_Image_003,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_003.png,11.1,24.0,2.0,F,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,226,190
+Image_004,CP_Image_004,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_004.png,12.5,12.0,1.0,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,271,214
+Image_005,CP_Image_005,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_005.png,9.9,24.0,2.0,M,Moderate,1,Sunyani Municipal Hospital,Bono,292,105
+Image_006,CP_Image_006,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_006.png,12.5,24.0,2.0,M,Non-Anemic,0,Sunyani Municipal Hospital,Bono,220,100
+Image_007,CP_Image_007,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_007.png,9.9,48.0,4.0,F,Moderate,1,SDA Hospital,Bono,318,232
+Image_008,CP_Image_008,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_008.png,12.5,48.0,4.0,M,Non-Anemic,0,Nkawie-Toase Government Hospital,Ashanti,141,112
+Image_009,CP_Image_009,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_009.png,9.9,36.0,3.0,F,Moderate,1,Kintampo Municipal Hospital,Bono-East,277,90
+Image_010,CP_Image_010,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_010.png,9.9,36.0,3.0,F,Moderate,1,Kintampo Municipal Hospital,Bono-East,309,151
+Image_011,CP_Image_011,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_011.png,12.4,60.0,5.0,M,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,174,42
+Image_012,CP_Image_012,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_012.png,12.5,36.0,3.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,157,106
+Image_013,CP_Image_013,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_013.png,9.9,24.0,2.0,M,Moderate,1,Ejusu Government Hospital,Ashanti,265,82
+Image_014,CP_Image_014,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_014.png,12.4,48.0,4.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,350,227
+Image_015,CP_Image_015,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_015.png,9.9,60.0,5.0,M,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,223,72
+Image_016,CP_Image_016,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_016.png,9.9,24.0,2.0,F,Moderate,1,Bolgatanga Regional Hospital,Upper East,202,79
+Image_017,CP_Image_017,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_017.png,9.9,24.0,2.0,F,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,279,111
+Image_018,CP_Image_018,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_018.png,10.93,48.0,4.0,M,Mild,1,Kintampo Municipal Hospital,Bono-East,301,109
+Image_019,CP_Image_019,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_019.png,10.9,48.0,4.0,M,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,230,94
+Image_020,CP_Image_020,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_020.png,11.3,48.0,4.0,M,Non-Anemic,0,Sunyani Municipal Hospital,Bono,298,97
+Image_021,CP_Image_021,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_021.png,10.9,36.0,3.0,F,Mild,1,Bolgatanga Regional Hospital,Upper East,220,67
+Image_022,CP_Image_022,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_022.png,10.74,48.0,4.0,F,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,306,139
+Image_023,CP_Image_023,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_023.png,12.9,60.0,5.0,F,Non-Anemic,0,Manhyia District Hospital,Ashanti,213,84
+Image_024,CP_Image_024,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_024.png,12.9,60.0,5.0,F,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,314,141
+Image_025,CP_Image_025,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_025.png,10.2,24.0,2.0,M,Mild,1,Bolgatanga Regional Hospital,Upper East,198,103
+Image_026,CP_Image_026,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_026.png,10.2,48.0,4.0,F,Mild,1,Nkawie-Toase Government Hospital,Ashanti,304,103
+Image_027,CP_Image_027,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_027.png,12.9,48.0,4.0,M,Non-Anemic,0,Sunyani Municipal Hospital,Bono,174,42
+Image_028,CP_Image_028,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_028.png,12.9,60.0,5.0,M,Non-Anemic,0,Manhyia District Hospital,Ashanti,169,49
+Image_029,CP_Image_029,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_029.png,10.2,12.0,1.0,M,Mild,1,Ahmadiyya Muslim Hospital,Bono-East,430,225
+Image_030,CP_Image_030,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_030.png,7.9,60.0,5.0,M,Moderate,1,Sunyani Municipal Hospital,Bono,135,85
+Image_031,CP_Image_031,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_031.png,6.9,48.0,4.0,F,Severe,1,Nkawie-Toase Government Hospital,Ashanti,462,115
+Image_032,CP_Image_032,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_032.png,8.1,12.0,1.0,F,Moderate,1,Ejusu Government Hospital,Ashanti,175,58
+Image_033,CP_Image_033,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_033.png,8.1,12.0,1.0,M,Moderate,1,Bolgatanga Regional Hospital,Upper East,216,87
+Image_034,CP_Image_034,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_034.png,8.2,12.0,1.0,M,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,204,100
+Image_035,CP_Image_035,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_035.png,8.2,12.0,1.0,M,Moderate,1,Kintampo Municipal Hospital,Bono-East,208,49
+Image_036,CP_Image_036,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_036.png,8.2,60.0,5.0,M,Moderate,1,Sunyani Municipal Hospital,Bono,273,106
+Image_037,CP_Image_037,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_037.png,8.2,48.0,4.0,M,Moderate,1,Sunyani Municipal Hospital,Bono,175,85
+Image_038,CP_Image_038,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_038.png,8.2,12.0,1.0,F,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,136,96
+Image_039,CP_Image_039,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_039.png,8.2,36.0,3.0,M,Moderate,1,SDA Hospital,Bono,184,123
+Image_040,CP_Image_040,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_040.png,8.3,12.0,1.0,F,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,270,69
+Image_041,CP_Image_041,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_041.png,8.3,12.0,1.0,M,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,205,100
+Image_042,CP_Image_042,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_042.png,8.3,24.0,2.0,F,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,138,48
+Image_043,CP_Image_043,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_043.png,8.3,12.0,1.0,M,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,121,91
+Image_044,CP_Image_044,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_044.png,8.3,24.0,2.0,M,Moderate,1,Bolgatanga Regional Hospital,Upper East,229,51
+Image_045,CP_Image_045,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_045.png,8.3,12.0,1.0,M,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,259,70
+Image_046,CP_Image_046,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_046.png,8.3,12.0,1.0,M,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,285,64
+Image_047,CP_Image_047,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_047.png,8.3,9.0,0.75,M,Moderate,1,Sunyani Municipal Hospital,Bono,270,69
+Image_048,CP_Image_048,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_048.png,8.3,12.0,1.0,M,Moderate,1,Sunyani Municipal Hospital,Bono,220,78
+Image_049,CP_Image_049,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_049.png,8.3,24.0,2.0,M,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,207,76
+Image_050,CP_Image_050,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_050.png,8.4,24.0,2.0,F,Moderate,1,Kintampo Municipal Hospital,Bono-East,293,94
+Image_051,CP_Image_051,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_051.png,8.5,48.0,4.0,F,Moderate,1,Bolgatanga Regional Hospital,Upper East,277,90
+Image_052,CP_Image_052,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_052.png,8.5,24.0,2.0,M,Moderate,1,Manhyia District Hospital,Ashanti,222,75
+Image_053,CP_Image_053,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_053.png,8.5,12.0,1.0,M,Moderate,1,Bolgatanga Regional Hospital,Upper East,311,232
+Image_054,CP_Image_054,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_054.png,8.5,12.0,1.0,M,Moderate,1,Ejusu Government Hospital,Ashanti,151,46
+Image_055,CP_Image_055,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_055.png,8.5,24.0,2.0,F,Moderate,1,Manhyia District Hospital,Ashanti,462,115
+Image_056,CP_Image_056,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_056.png,8.6,24.0,2.0,M,Moderate,1,Ejusu Government Hospital,Ashanti,334,220
+Image_057,CP_Image_057,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_057.png,8.6,24.0,2.0,M,Moderate,1,Bolgatanga Regional Hospital,Upper East,183,85
+Image_058,CP_Image_058,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_058.png,11.9,36.0,3.0,F,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,499,273
+Image_059,CP_Image_059,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_059.png,11.9,12.0,1.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,174,42
+Image_060,CP_Image_060,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_060.png,11.9,36.0,3.0,F,Non-Anemic,0,Nkawie-Toase Government Hospital,Ashanti,295,141
+Image_061,CP_Image_061,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_061.png,11.9,24.0,2.0,F,Non-Anemic,0,Kintampo Municipal Hospital,Bono-East,277,76
+Image_062,CP_Image_062,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_062.png,12.4,24.0,2.0,M,Non-Anemic,0,Nkawie-Toase Government Hospital,Ashanti,241,208
+Image_063,CP_Image_063,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_063.png,12.4,60.0,5.0,F,Non-Anemic,0,SDA Hospital,Bono,213,228
+Image_064,CP_Image_064,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_064.png,12.7,12.0,1.0,M,Non-Anemic,0,Manhyia District Hospital,Ashanti,135,100
+Image_065,CP_Image_065,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_065.png,12.7,12.0,1.0,M,Non-Anemic,0,Sunyani Municipal Hospital,Bono,220,88
+Image_066,CP_Image_066,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_066.png,10.1,48.0,4.0,F,Mild,1,Nkawie-Toase Government Hospital,Ashanti,322,234
+Image_067,CP_Image_067,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_067.png,12.4,12.0,1.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,261,85
+Image_068,CP_Image_068,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_068.png,7.1,36.0,3.0,F,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,237,117
+Image_069,CP_Image_069,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_069.png,8.0,24.0,2.0,M,Moderate,1,Sunyani Municipal Hospital,Bono,222,82
+Image_070,CP_Image_070,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_070.png,11.9,24.0,2.0,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,286,67
+Image_071,CP_Image_071,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_071.png,12.4,48.0,4.0,F,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,108,76
+Image_072,CP_Image_072,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_072.png,11.2,48.0,4.0,F,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,192,82
+Image_073,CP_Image_073,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_073.png,14.2,60.0,5.0,M,Non-Anemic,0,Manhyia District Hospital,Ashanti,185,54
+Image_074,CP_Image_074,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_074.png,9.7,60.0,5.0,F,Moderate,1,Komfo Anokye Teaching Hospital,Ashanti,305,100
+Image_075,CP_Image_075,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_075.png,11.1,60.0,5.0,F,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,185,49
+Image_076,CP_Image_076,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_076.png,9.7,24.0,2.0,F,Moderate,1,Bolgatanga Regional Hospital,Upper East,307,102
+Image_077,CP_Image_077,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_077.png,9.7,48.0,4.0,F,Moderate,1,Bolgatanga Regional Hospital,Upper East,195,108
+Image_078,CP_Image_078,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_078.png,9.7,12.0,1.0,F,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,249,61
+Image_079,CP_Image_079,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_079.png,9.7,24.0,2.0,M,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,365,103
+Image_080,CP_Image_080,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_080.png,10.1,36.0,3.0,M,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,237,70
+Image_081,CP_Image_081,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_081.png,11.0,36.0,3.0,F,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,196,91
+Image_082,CP_Image_082,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_082.png,10.1,48.0,4.0,F,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,220,67
+Image_083,CP_Image_083,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_083.png,10.1,36.0,3.0,M,Mild,1,Nkawie-Toase Government Hospital,Ashanti,289,69
+Image_084,CP_Image_084,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_084.png,10.3,48.0,4.0,F,Mild,1,Bolgatanga Regional Hospital,Upper East,198,103
+Image_085,CP_Image_085,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_085.png,10.1,12.0,1.0,F,Mild,1,Kintampo Municipal Hospital,Bono-East,265,82
+Image_086,CP_Image_086,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_086.png,10.9,24.0,2.0,F,Mild,1,Kintampo Municipal Hospital,Bono-East,265,82
+Image_087,CP_Image_087,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_087.png,10.7,60.0,5.0,M,Mild,1,Sunyani Municipal Hospital,Bono,265,82
+Image_088,CP_Image_088,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_088.png,13.0,24.0,2.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,105,71
+Image_089,CP_Image_089,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_089.png,10.7,24.0,2.0,M,Mild,1,Kintampo Municipal Hospital,Bono-East,379,202
+Image_090,CP_Image_090,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_090.png,13.0,24.0,2.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,196,109
+Image_091,CP_Image_091,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_091.png,10.7,24.0,2.0,F,Mild,1,Kintampo Municipal Hospital,Bono-East,301,165
+Image_092,CP_Image_092,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_092.png,10.7,60.0,5.0,M,Mild,1,Manhyia District Hospital,Ashanti,231,75
+Image_093,CP_Image_093,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_093.png,10.2,36.0,3.0,M,Mild,1,Sunyani Municipal Hospital,Bono,304,103
+Image_094,CP_Image_094,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_094.png,10.2,60.0,5.0,F,Mild,1,Manhyia District Hospital,Ashanti,177,67
+Image_095,CP_Image_095,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_095.png,12.9,36.0,3.0,F,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,220,88
+Image_096,CP_Image_096,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_096.png,12.9,12.0,1.0,F,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,271,205
+Image_097,CP_Image_097,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_097.png,12.9,24.0,2.0,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,234,69
+Image_098,CP_Image_098,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_098.png,12.9,12.0,1.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,314,122
+Image_099,CP_Image_099,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_099.png,10.2,24.0,2.0,M,Mild,1,Nkawie-Toase Government Hospital,Ashanti,168,67
+Image_100,CP_Image_100,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_100.png,12.9,36.0,3.0,M,Non-Anemic,0,Ejusu Government Hospital,Ashanti,148,54
+Image_101,CP_Image_101,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_101.png,10.2,24.0,2.0,M,Mild,1,Ahmadiyya Muslim Hospital,Bono-East,198,99
+Image_102,CP_Image_102,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_102.png,10.2,12.0,1.0,M,Mild,1,Kintampo Municipal Hospital,Bono-East,304,103
+Image_103,CP_Image_103,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_103.png,12.9,60.0,5.0,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,208,66
+Image_104,CP_Image_104,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_104.png,10.2,36.0,3.0,M,Mild,1,Bolgatanga Regional Hospital,Upper East,324,100
+Image_105,CP_Image_105,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_105.png,10.3,36.0,3.0,M,Mild,1,Nkawie-Toase Government Hospital,Ashanti,357,232
+Image_106,CP_Image_106,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_106.png,12.9,60.0,5.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,160,118
+Image_107,CP_Image_107,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_107.png,12.9,36.0,3.0,F,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,100,72
+Image_108,CP_Image_108,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_108.png,12.9,36.0,3.0,F,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,153,43
+Image_109,CP_Image_109,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_109.png,10.3,12.0,1.0,F,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,220,67
+Image_110,CP_Image_110,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_110.png,10.3,12.0,1.0,M,Mild,1,Ahmadiyya Muslim Hospital,Bono-East,237,88
+Image_111,CP_Image_111,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_111.png,10.3,36.0,3.0,F,Mild,1,Sunyani Municipal Hospital,Bono,210,103
+Image_112,CP_Image_112,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_112.png,10.3,24.0,2.0,F,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,265,85
+Image_113,CP_Image_113,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_113.png,12.9,24.0,2.0,F,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,271,69
+Image_114,CP_Image_114,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_114.png,12.9,24.0,2.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,195,109
+Image_115,CP_Image_115,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_115.png,10.3,48.0,4.0,M,Mild,1,Ahmadiyya Muslim Hospital,Bono-East,142,84
+Image_116,CP_Image_116,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_116.png,7.0,12.0,1.0,M,Moderate,1,SDA Hospital,Bono,390,192
+Image_117,CP_Image_117,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_117.png,12.4,48.0,4.0,F,Non-Anemic,0,Ejusu Government Hospital,Ashanti,157,42
+Image_118,CP_Image_118,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_118.png,7.09,24.0,2.0,M,Moderate,1,Sunyani Municipal Hospital,Bono,304,103
+Image_119,CP_Image_119,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_119.png,9.6,24.0,2.0,M,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,157,63
+Image_120,CP_Image_120,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_120.png,7.3,12.0,1.0,M,Moderate,1,Bolgatanga Regional Hospital,Upper East,189,60
+Image_121,CP_Image_121,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_121.png,9.6,36.0,3.0,M,Moderate,1,Bolgatanga Regional Hospital,Upper East,292,123
+Image_122,CP_Image_122,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_122.png,9.6,12.0,1.0,F,Moderate,1,Kintampo Municipal Hospital,Bono-East,142,84
+Image_123,CP_Image_123,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_123.png,8.1,24.0,2.0,M,Moderate,1,SDA Hospital,Bono,243,114
+Image_124,CP_Image_124,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_124.png,12.4,48.0,4.0,F,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,238,91
+Image_125,CP_Image_125,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_125.png,8.4,12.0,1.0,F,Moderate,1,Bolgatanga Regional Hospital,Upper East,220,67
+Image_126,CP_Image_126,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_126.png,8.5,12.0,1.0,M,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,322,234
+Image_127,CP_Image_127,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_127.png,8.9,36.0,3.0,M,Moderate,1,Komfo Anokye Teaching Hospital,Ashanti,228,135
+Image_128,CP_Image_128,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_128.png,8.9,24.0,2.0,M,Moderate,1,Bolgatanga Regional Hospital,Upper East,289,69
+Image_129,CP_Image_129,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_129.png,12.0,60.0,5.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,247,94
+Image_130,CP_Image_130,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_130.png,12.0,48.0,4.0,F,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,79,61
+Image_131,CP_Image_131,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_131.png,12.0,48.0,4.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,137,54
+Image_132,CP_Image_132,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_132.png,9.9,60.0,5.0,M,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,147,66
+Image_133,CP_Image_133,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_133.png,12.0,12.0,1.0,F,Non-Anemic,0,Kintampo Municipal Hospital,Bono-East,217,82
+Image_134,CP_Image_134,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_134.png,12.0,12.0,1.0,M,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,195,112
+Image_135,CP_Image_135,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_135.png,12.5,36.0,3.0,F,Non-Anemic,0,Kintampo Municipal Hospital,Bono-East,199,97
+Image_136,CP_Image_136,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_136.png,9.9,48.0,4.0,M,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,430,225
+Image_137,CP_Image_137,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_137.png,12.0,24.0,2.0,F,Non-Anemic,0,Ejusu Government Hospital,Ashanti,211,118
+Image_138,CP_Image_138,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_138.png,8.9,48.0,4.0,M,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,141,94
+Image_139,CP_Image_139,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_139.png,9.9,36.0,3.0,F,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,211,121
+Image_140,CP_Image_140,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_140.png,8.9,24.0,2.0,F,Moderate,1,Komfo Anokye Teaching Hospital,Ashanti,301,165
+Image_141,CP_Image_141,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_141.png,8.95,24.0,2.0,M,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,358,151
+Image_142,CP_Image_142,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_142.png,12.0,24.0,2.0,F,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,201,73
+Image_143,CP_Image_143,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_143.png,12.5,60.0,5.0,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,249,103
+Image_144,CP_Image_144,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_144.png,9.0,12.0,1.0,M,Moderate,1,Sunyani Municipal Hospital,Bono,159,57
+Image_145,CP_Image_145,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_145.png,12.5,60.0,5.0,M,Non-Anemic,0,Sunyani Municipal Hospital,Bono,184,79
+Image_146,CP_Image_146,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_146.png,9.9,12.0,1.0,M,Moderate,1,Manhyia District Hospital,Ashanti,175,69
+Image_147,CP_Image_147,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_147.png,12.1,60.0,5.0,F,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,163,88
+Image_148,CP_Image_148,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_148.png,9.7,48.0,4.0,F,Moderate,1,Manhyia District Hospital,Ashanti,333,103
+Image_149,CP_Image_149,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_149.png,9.9,12.0,1.0,M,Moderate,1,Sunyani Municipal Hospital,Bono,379,202
+Image_150,CP_Image_150,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_150.png,9.98,48.0,4.0,F,Moderate,1,Manhyia District Hospital,Ashanti,273,111
+Image_151,CP_Image_151,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_151.png,12.7,24.0,2.0,F,Non-Anemic,0,Nkawie-Toase Government Hospital,Ashanti,184,76
+Image_152,CP_Image_152,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_152.png,10.0,60.0,5.0,F,Mild,1,Ahmadiyya Muslim Hospital,Bono-East,99,94
+Image_153,CP_Image_153,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_153.png,10.1,36.0,3.0,M,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,292,105
+Image_154,CP_Image_154,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_154.png,10.0,12.0,1.0,M,Mild,1,Nkawie-Toase Government Hospital,Ashanti,156,61
+Image_155,CP_Image_155,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_155.png,10.1,60.0,5.0,M,Mild,1,Ejusu Government Hospital,Ashanti,301,165
+Image_156,CP_Image_156,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_156.png,12.6,24.0,2.0,M,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,190,55
+Image_157,CP_Image_157,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_157.png,12.8,48.0,4.0,M,Non-Anemic,0,Ejusu Government Hospital,Ashanti,210,46
+Image_158,CP_Image_158,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_158.png,10.0,24.0,2.0,M,Mild,1,Ahmadiyya Muslim Hospital,Bono-East,304,103
+Image_159,CP_Image_159,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_159.png,10.1,12.0,1.0,F,Mild,1,Manhyia District Hospital,Ashanti,309,151
+Image_160,CP_Image_160,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_160.png,12.6,60.0,5.0,F,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,220,88
+Image_161,CP_Image_161,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_161.png,10.2,12.0,1.0,M,Mild,1,Ahmadiyya Muslim Hospital,Bono-East,169,58
+Image_162,CP_Image_162,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_162.png,10.0,36.0,3.0,M,Mild,1,Manhyia District Hospital,Ashanti,292,105
+Image_163,CP_Image_163,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_163.png,10.2,12.0,1.0,F,Mild,1,Manhyia District Hospital,Ashanti,357,232
+Image_164,CP_Image_164,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_164.png,10.0,60.0,5.0,F,Mild,1,Bolgatanga Regional Hospital,Upper East,220,72
+Image_165,CP_Image_165,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_165.png,12.8,24.0,2.0,M,Non-Anemic,0,Nkawie-Toase Government Hospital,Ashanti,249,106
+Image_166,CP_Image_166,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_166.png,10.0,24.0,2.0,F,Mild,1,Ahmadiyya Muslim Hospital,Bono-East,182,49
+Image_167,CP_Image_167,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_167.png,10.2,12.0,1.0,F,Mild,1,Sunyani Municipal Hospital,Bono,210,103
+Image_168,CP_Image_168,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_168.png,5.0,24.0,2.0,F,Severe,1,Nkawie-Toase Government Hospital,Ashanti,111,42
+Image_169,CP_Image_169,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_169.png,11.1,12.0,1.0,F,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,216,58
+Image_170,CP_Image_170,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_170.png,5.0,36.0,3.0,M,Severe,1,Komfo Anokye Teaching Hospital,Ashanti,299,93
+Image_171,CP_Image_171,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_171.png,7.1,36.0,3.0,M,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,210,103
+Image_172,CP_Image_172,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_172.png,7.2,48.0,4.0,M,Moderate,1,Komfo Anokye Teaching Hospital,Ashanti,220,67
+Image_173,CP_Image_173,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_173.png,11.4,12.0,1.0,M,Non-Anemic,0,Kintampo Municipal Hospital,Bono-East,220,66
+Image_174,CP_Image_174,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_174.png,11.46,48.0,4.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,208,69
+Image_175,CP_Image_175,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_175.png,11.05,48.0,4.0,F,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,186,67
+Image_176,CP_Image_176,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_176.png,13.1,36.0,3.0,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,258,222
+Image_177,CP_Image_177,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_177.png,10.4,48.0,4.0,M,Mild,1,Ejusu Government Hospital,Ashanti,183,88
+Image_178,CP_Image_178,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_178.png,11.1,60.0,5.0,F,Non-Anemic,0,Sunyani Municipal Hospital,Bono,158,39
+Image_179,CP_Image_179,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_179.png,3.4,24.0,2.0,M,Severe,1,Sunyani Municipal Hospital,Bono,198,103
+Image_180,CP_Image_180,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_180.png,10.4,24.0,2.0,F,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,279,111
+Image_181,CP_Image_181,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_181.png,4.0,12.0,1.0,M,Severe,1,Ahmadiyya Muslim Hospital,Bono-East,210,103
+Image_182,CP_Image_182,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_182.png,10.4,36.0,3.0,M,Mild,1,Nkawie-Toase Government Hospital,Ashanti,265,91
+Image_183,CP_Image_183,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_183.png,4.2,24.0,2.0,F,Severe,1,Nkawie-Toase Government Hospital,Ashanti,462,115
+Image_184,CP_Image_184,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_184.png,13.1,36.0,3.0,M,Non-Anemic,0,Manhyia District Hospital,Ashanti,137,49
+Image_185,CP_Image_185,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_185.png,13.1,11.0,0.917,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,151,43
+Image_186,CP_Image_186,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_186.png,4.6,36.0,3.0,F,Severe,1,Sunyani Municipal Hospital,Bono,430,225
+Image_187,CP_Image_187,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_187.png,10.4,12.0,1.0,F,Mild,1,Kintampo Municipal Hospital,Bono-East,171,34
+Image_189,CP_Image_189,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_189.png,13.2,12.0,1.0,F,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,205,72
+Image_190,CP_Image_190,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_190.png,4.8,24.0,2.0,M,Severe,1,Kintampo Municipal Hospital,Bono-East,198,103
+Image_191,CP_Image_191,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_191.png,13.2,60.0,5.0,F,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,198,49
+Image_192,CP_Image_192,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_192.png,13.2,36.0,3.0,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,199,49
+Image_193,CP_Image_193,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_193.png,10.4,48.0,4.0,F,Mild,1,Bolgatanga Regional Hospital,Upper East,301,165
+Image_194,CP_Image_194,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_194.png,10.74,48.0,4.0,F,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,183,103
+Image_195,CP_Image_195,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_195.png,13.1,24.0,2.0,M,Non-Anemic,0,Sunyani Municipal Hospital,Bono,177,61
+Image_196,CP_Image_196,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_196.png,10.8,12.0,1.0,M,Mild,1,Sunyani Municipal Hospital,Bono,198,58
+Image_197,CP_Image_197,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_197.png,13.1,36.0,3.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,164,52
+Image_198,CP_Image_198,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_198.png,10.4,48.0,4.0,M,Mild,1,Sunyani Municipal Hospital,Bono,175,49
+Image_199,CP_Image_199,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_199.png,10.4,24.0,2.0,M,Mild,1,Ahmadiyya Muslim Hospital,Bono-East,183,88
+Image_200,CP_Image_200,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_200.png,10.8,12.0,1.0,F,Mild,1,Ahmadiyya Muslim Hospital,Bono-East,277,90
+Image_201,CP_Image_201,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_201.png,10.4,48.0,4.0,M,Mild,1,Kintampo Municipal Hospital,Bono-East,265,82
+Image_202,CP_Image_202,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_202.png,10.9,48.0,4.0,M,Mild,1,Ejusu Government Hospital,Ashanti,292,105
+Image_203,CP_Image_203,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_203.png,10.8,12.0,1.0,M,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,357,232
+Image_204,CP_Image_204,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_204.png,13.1,36.0,3.0,F,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,213,67
+Image_205,CP_Image_205,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_205.png,13.2,12.0,1.0,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,183,45
+Image_206,CP_Image_206,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_206.png,10.9,24.0,2.0,M,Mild,1,Nkawie-Toase Government Hospital,Ashanti,301,165
+Image_207,CP_Image_207,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_207.png,13.2,24.0,2.0,F,Non-Anemic,0,Nkawie-Toase Government Hospital,Ashanti,149,43
+Image_208,CP_Image_208,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_208.png,13.2,24.0,2.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,238,102
+Image_209,CP_Image_209,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_209.png,10.9,36.0,3.0,F,Mild,1,Bolgatanga Regional Hospital,Upper East,322,234
+Image_210,CP_Image_210,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_210.png,11.0,36.0,3.0,F,Non-Anemic,0,Manhyia District Hospital,Ashanti,238,91
+Image_211,CP_Image_211,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_211.png,13.2,60.0,5.0,M,Non-Anemic,0,Holy Family Hospital,Bono,253,84
+Image_212,CP_Image_212,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_212.png,11.0,60.0,5.0,M,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,236,130
+Image_213,CP_Image_213,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_213.png,13.2,12.0,1.0,F,Non-Anemic,0,Kintampo Municipal Hospital,Bono-East,171,48
+Image_214,CP_Image_214,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_214.png,10.4,60.0,5.0,F,Mild,1,Nkawie-Toase Government Hospital,Ashanti,210,103
+Image_215,CP_Image_215,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_215.png,11.0,36.0,3.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,174,55
+Image_216,CP_Image_216,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_216.png,10.4,60.0,5.0,M,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,430,225
+Image_217,CP_Image_217,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_217.png,11.0,48.0,4.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,164,46
+Image_218,CP_Image_218,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_218.png,13.2,36.0,3.0,M,Non-Anemic,0,Sunyani Municipal Hospital,Bono,169,63
+Image_219,CP_Image_219,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_219.png,10.4,12.0,1.0,M,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,222,103
+Image_220,CP_Image_220,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_220.png,10.41,24.0,2.0,M,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,306,139
+Image_221,CP_Image_221,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_221.png,10.5,36.0,3.0,F,Mild,1,Ahmadiyya Muslim Hospital,Bono-East,279,111
+Image_222,CP_Image_222,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_222.png,13.2,36.0,3.0,F,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,190,79
+Image_223,CP_Image_223,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_223.png,10.5,48.0,4.0,F,Mild,1,Sunyani Municipal Hospital,Bono,210,79
+Image_224,CP_Image_224,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_224.png,13.2,48.0,4.0,F,Non-Anemic,0,Nkawie-Toase Government Hospital,Ashanti,154,43
+Image_225,CP_Image_225,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_225.png,13.2,36.0,3.0,M,Non-Anemic,0,Sunyani Municipal Hospital,Bono,238,91
+Image_226,CP_Image_226,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_226.png,10.5,48.0,4.0,M,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,301,165
+Image_227,CP_Image_227,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_227.png,4.2,12.0,1.0,M,Severe,1,Ejusu Government Hospital,Ashanti,220,67
+Image_228,CP_Image_228,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_228.png,6.1,36.0,3.0,F,Severe,1,Ahmadiyya Muslim Hospital,Bono-East,292,123
+Image_229,CP_Image_229,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_229.png,6.5,48.0,4.0,M,Severe,1,Nkawie-Toase Government Hospital,Ashanti,198,103
+Image_230,CP_Image_230,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_230.png,4.4,24.0,2.0,M,Severe,1,Sunyani Municipal Hospital,Bono,430,225
+Image_231,CP_Image_231,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_231.png,6.6,12.0,1.0,M,Severe,1,Ahmadiyya Muslim Hospital,Bono-East,129,64
+Image_232,CP_Image_232,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_232.png,6.9,24.0,2.0,M,Severe,1,Bolgatanga Regional Hospital,Upper East,191,93
+Image_233,CP_Image_233,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_233.png,7.0,36.0,3.0,F,Moderate,1,Holy Family Hospital,Bono,237,70
+Image_234,CP_Image_234,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_234.png,5.1,48.0,4.0,F,Severe,1,Ahmadiyya Muslim Hospital,Bono-East,301,109
+Image_235,CP_Image_235,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_235.png,7.9,12.0,1.0,F,Moderate,1,Bolgatanga Regional Hospital,Upper East,184,81
+Image_236,CP_Image_236,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_236.png,5.4,12.0,1.0,F,Severe,1,Komfo Anokye Teaching Hospital,Ashanti,196,91
+Image_237,CP_Image_237,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_237.png,8.0,12.0,1.0,F,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,210,129
+Image_238,CP_Image_238,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_238.png,5.4,24.0,2.0,M,Severe,1,Kintampo Municipal Hospital,Bono-East,160,88
+Image_239,CP_Image_239,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_239.png,8.4,12.0,1.0,M,Moderate,1,Komfo Anokye Teaching Hospital,Ashanti,136,129
+Image_240,CP_Image_240,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_240.png,5.5,24.0,2.0,F,Severe,1,Ahmadiyya Muslim Hospital,Bono-East,183,88
+Image_241,CP_Image_241,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_241.png,8.4,24.0,2.0,F,Moderate,1,Ejusu Government Hospital,Ashanti,111,42
+Image_242,CP_Image_242,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_242.png,5.9,12.0,1.0,M,Severe,1,Nkawie-Toase Government Hospital,Ashanti,139,106
+Image_243,CP_Image_243,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_243.png,8.4,48.0,4.0,M,Moderate,1,Ejusu Government Hospital,Ashanti,142,97
+Image_244,CP_Image_244,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_244.png,6.0,12.0,1.0,F,Severe,1,Komfo Anokye Teaching Hospital,Ashanti,189,109
+Image_245,CP_Image_245,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_245.png,8.6,36.0,3.0,F,Moderate,1,Kintampo Municipal Hospital,Bono-East,157,48
+Image_246,CP_Image_246,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_246.png,6.5,12.0,1.0,M,Severe,1,Ahmadiyya Muslim Hospital,Bono-East,191,60
+Image_247,CP_Image_247,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_247.png,8.9,24.0,2.0,F,Moderate,1,SDA Hospital,Bono,156,40
+Image_248,CP_Image_248,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_248.png,11.3,24.0,2.0,F,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,155,33
+Image_249,CP_Image_249,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_249.png,12.0,48.0,4.0,F,Non-Anemic,0,Sunyani Municipal Hospital,Bono,280,96
+Image_250,CP_Image_250,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_250.png,6.7,12.0,1.0,M,Severe,1,Manhyia District Hospital,Ashanti,160,88
+Image_251,CP_Image_251,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_251.png,9.1,24.0,2.0,F,Moderate,1,Bolgatanga Regional Hospital,Upper East,265,85
+Image_252,CP_Image_252,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_252.png,9.1,24.0,2.0,M,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,268,115
+Image_253,CP_Image_253,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_253.png,11.3,60.0,5.0,M,Non-Anemic,0,Nkawie-Toase Government Hospital,Ashanti,217,58
+Image_254,CP_Image_254,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_254.png,6.9,12.0,1.0,M,Severe,1,Sunyani Municipal Hospital,Bono,220,79
+Image_255,CP_Image_255,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_255.png,9.1,48.0,4.0,F,Moderate,1,Sunyani Municipal Hospital,Bono,284,102
+Image_256,CP_Image_256,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_256.png,6.9,24.0,2.0,F,Severe,1,Nkawie-Toase Government Hospital,Ashanti,292,105
+Image_257,CP_Image_257,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_257.png,7.0,48.0,4.0,F,Moderate,1,Bolgatanga Regional Hospital,Upper East,220,61
+Image_258,CP_Image_258,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_258.png,9.1,6.0,0.5,M,Moderate,1,Manhyia District Hospital,Ashanti,168,63
+Image_259,CP_Image_259,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_259.png,10.1,36.0,3.0,F,Mild,1,Ahmadiyya Muslim Hospital,Bono-East,358,151
+Image_260,CP_Image_260,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_260.png,7.0,12.0,1.0,M,Moderate,1,Kintampo Municipal Hospital,Bono-East,169,94
+Image_261,CP_Image_261,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_261.png,10.1,24.0,2.0,F,Mild,1,Holy Family Hospital,Bono,322,234
+Image_262,CP_Image_262,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_262.png,10.5,48.0,4.0,F,Mild,1,SDA Hospital,Bono,165,75
+Image_263,CP_Image_263,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_263.png,11.3,36.0,3.0,F,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,217,67
+Image_264,CP_Image_264,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_264.png,7.0,12.0,1.0,M,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,165,73
+Image_265,CP_Image_265,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_265.png,10.5,60.0,5.0,F,Mild,1,Bolgatanga Regional Hospital,Upper East,187,58
+Image_266,CP_Image_266,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_266.png,7.0,24.0,2.0,M,Moderate,1,Komfo Anokye Teaching Hospital,Ashanti,301,165
+Image_267,CP_Image_267,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_267.png,10.52,48.0,4.0,M,Mild,1,Ahmadiyya Muslim Hospital,Bono-East,250,93
+Image_268,CP_Image_268,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_268.png,7.0,36.0,3.0,F,Moderate,1,SDA Hospital,Bono,196,67
+Image_269,CP_Image_269,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_269.png,7.1,36.0,3.0,M,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,292,165
+Image_270,CP_Image_270,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_270.png,7.1,36.0,3.0,F,Moderate,1,Ejusu Government Hospital,Ashanti,430,225
+Image_271,CP_Image_271,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_271.png,9.0,36.0,3.0,M,Moderate,1,Manhyia District Hospital,Ashanti,193,79
+Image_272,CP_Image_272,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_272.png,9.0,48.0,4.0,M,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,317,96
+Image_273,CP_Image_273,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_273.png,12.1,36.0,3.0,F,Non-Anemic,0,Sunyani Municipal Hospital,Bono,163,64
+Image_274,CP_Image_274,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_274.png,9.5,24.0,2.0,M,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,280,118
+Image_275,CP_Image_275,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_275.png,10.54,24.0,2.0,M,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,358,151
+Image_276,CP_Image_276,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_276.png,12.02,48.0,4.0,F,Non-Anemic,0,Sunyani Municipal Hospital,Bono,202,180
+Image_277,CP_Image_277,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_277.png,5.2,36.0,3.0,F,Severe,1,Nkawie-Toase Government Hospital,Ashanti,327,219
+Image_278,CP_Image_278,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_278.png,7.1,60.0,5.0,M,Moderate,1,Kintampo Municipal Hospital,Bono-East,91,121
+Image_279,CP_Image_279,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_279.png,7.2,60.0,5.0,M,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,462,115
+Image_280,CP_Image_280,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_280.png,11.0,24.0,2.0,F,Non-Anemic,0,Nkawie-Toase Government Hospital,Ashanti,193,157
+Image_281,CP_Image_281,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_281.png,11.1,36.0,3.0,F,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,298,124
+Image_282,CP_Image_282,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_282.png,11.0,48.0,4.0,F,Non-Anemic,0,Ejusu Government Hospital,Ashanti,264,85
+Image_283,CP_Image_283,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_283.png,11.1,12.0,1.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,261,78
+Image_284,CP_Image_284,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_284.png,3.1,36.0,3.0,M,Severe,1,Bolgatanga Regional Hospital,Upper East,181,154
+Image_285,CP_Image_285,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_285.png,5.2,12.0,1.0,F,Severe,1,Bolgatanga Regional Hospital,Upper East,295,82
+Image_286,CP_Image_286,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_286.png,11.4,36.0,3.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,273,66
+Image_287,CP_Image_287,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_287.png,5.3,36.0,3.0,M,Severe,1,Nkawie-Toase Government Hospital,Ashanti,277,90
+Image_288,CP_Image_288,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_288.png,11.0,48.0,4.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,277,81
+Image_289,CP_Image_289,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_289.png,3.3,24.0,2.0,M,Severe,1,Manhyia District Hospital,Ashanti,265,82
+Image_290,CP_Image_290,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_290.png,5.7,36.0,3.0,F,Severe,1,Ahmadiyya Muslim Hospital,Bono-East,292,165
+Image_291,CP_Image_291,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_291.png,5.8,36.0,3.0,M,Severe,1,Ejusu Government Hospital,Ashanti,304,103
+Image_292,CP_Image_292,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_292.png,11.0,48.0,4.0,F,Non-Anemic,0,Manhyia District Hospital,Ashanti,262,64
+Image_293,CP_Image_293,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_293.png,3.1,36.0,3.0,M,Severe,1,Bolgatanga Regional Hospital,Upper East,214,73
+Image_294,CP_Image_294,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_294.png,5.9,12.0,1.0,M,Severe,1,Manhyia District Hospital,Ashanti,184,100
+Image_295,CP_Image_295,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_295.png,6.8,60.0,5.0,M,Severe,1,Bolgatanga Regional Hospital,Upper East,246,166
+Image_296,CP_Image_296,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_296.png,7.1,36.0,3.0,M,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,323,85
+Image_297,CP_Image_297,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_297.png,11.8,12.0,1.0,F,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,214,112
+Image_298,CP_Image_298,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_298.png,11.4,12.0,1.0,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,220,118
+Image_299,CP_Image_299,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_299.png,11.8,12.0,1.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,195,76
+Image_300,CP_Image_300,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_300.png,8.0,24.0,2.0,M,Moderate,1,Komfo Anokye Teaching Hospital,Ashanti,134,76
+Image_301,CP_Image_301,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_301.png,8.0,60.0,5.0,F,Moderate,1,Komfo Anokye Teaching Hospital,Ashanti,358,151
+Image_302,CP_Image_302,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_302.png,11.8,36.0,3.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,156,64
+Image_303,CP_Image_303,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_303.png,11.8,12.0,1.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,178,72
+Image_304,CP_Image_304,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_304.png,8.0,12.0,1.0,M,Moderate,1,Komfo Anokye Teaching Hospital,Ashanti,172,51
+Image_305,CP_Image_305,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_305.png,11.9,12.0,1.0,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,217,58
+Image_306,CP_Image_306,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_306.png,8.1,24.0,2.0,F,Moderate,1,Sunyani Municipal Hospital,Bono,298,142
+Image_307,CP_Image_307,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_307.png,11.9,12.0,1.0,F,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,153,60
+Image_308,CP_Image_308,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_308.png,8.0,24.0,2.0,F,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,112,42
+Image_309,CP_Image_309,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_309.png,8.1,24.0,2.0,F,Moderate,1,Bolgatanga Regional Hospital,Upper East,175,85
+Image_311,CP_Image_311,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_311.png,11.9,36.0,3.0,M,Non-Anemic,0,Sunyani Municipal Hospital,Bono,232,259
+Image_312,CP_Image_312,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_312.png,11.9,60.0,5.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,258,240
+Image_313,CP_Image_313,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_313.png,11.9,48.0,4.0,F,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,258,222
+Image_314,CP_Image_314,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_314.png,9.9,12.0,1.0,F,Moderate,1,Komfo Anokye Teaching Hospital,Ashanti,172,51
+Image_315,CP_Image_315,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_315.png,9.9,48.0,4.0,M,Moderate,1,Sunyani Municipal Hospital,Bono,193,79
+Image_316,CP_Image_316,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_316.png,6.1,24.0,2.0,F,Severe,1,Ahmadiyya Muslim Hospital,Bono-East,298,142
+Image_317,CP_Image_317,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_317.png,11.16,12.0,1.0,F,Non-Anemic,0,Kintampo Municipal Hospital,Bono-East,274,82
+Image_318,CP_Image_318,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_318.png,6.8,12.0,1.0,F,Severe,1,Komfo Anokye Teaching Hospital,Ashanti,295,82
+Image_319,CP_Image_319,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_319.png,11.2,12.0,1.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,241,61
+Image_320,CP_Image_320,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_320.png,8.6,12.0,1.0,F,Moderate,1,Sunyani Municipal Hospital,Bono,163,85
+Image_321,CP_Image_321,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_321.png,11.2,24.0,2.0,F,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,304,105
+Image_322,CP_Image_322,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_322.png,8.7,60.0,5.0,F,Moderate,1,Holy Family Hospital,Bono,162,49
+Image_323,CP_Image_323,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_323.png,11.2,48.0,4.0,F,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,180,202
+Image_324,CP_Image_324,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_324.png,8.7,60.0,5.0,M,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,430,225
+Image_325,CP_Image_325,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_325.png,11.3,24.0,2.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,162,52
+Image_326,CP_Image_326,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_326.png,8.7,60.0,5.0,F,Moderate,1,Sunyani Municipal Hospital,Bono,171,34
+Image_327,CP_Image_327,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_327.png,8.7,24.0,2.0,F,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,193,79
+Image_328,CP_Image_328,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_328.png,10.2,48.0,4.0,M,Mild,1,Sunyani Municipal Hospital,Bono,292,165
+Image_329,CP_Image_329,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_329.png,10.2,60.0,5.0,F,Mild,1,Ejusu Government Hospital,Ashanti,430,225
+Image_330,CP_Image_330,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_330.png,10.5,60.0,5.0,M,Mild,1,Ejusu Government Hospital,Ashanti,160,88
+Image_331,CP_Image_331,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_331.png,10.5,60.0,5.0,F,Mild,1,Bolgatanga Regional Hospital,Upper East,228,87
+Image_332,CP_Image_332,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_332.png,10.6,10.0,0.833,M,Mild,1,SDA Hospital,Bono,233,91
+Image_333,CP_Image_333,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_333.png,10.7,12.0,1.0,M,Mild,1,Ahmadiyya Muslim Hospital,Bono-East,358,151
+Image_334,CP_Image_334,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_334.png,10.8,24.0,2.0,M,Mild,1,Manhyia District Hospital,Ashanti,111,42
+Image_335,CP_Image_335,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_335.png,3.3,12.0,1.0,M,Severe,1,Ahmadiyya Muslim Hospital,Bono-East,183,88
+Image_336,CP_Image_336,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_336.png,10.5,60.0,5.0,M,Mild,1,Bolgatanga Regional Hospital,Upper East,160,88
+Image_337,CP_Image_337,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_337.png,12.4,60.0,5.0,F,Non-Anemic,0,Ejusu Government Hospital,Ashanti,295,124
+Image_338,CP_Image_338,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_338.png,10.5,12.0,1.0,M,Mild,1,Nkawie-Toase Government Hospital,Ashanti,196,67
+Image_339,CP_Image_339,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_339.png,12.1,12.0,1.0,M,Non-Anemic,0,Nkawie-Toase Government Hospital,Ashanti,169,56
+Image_340,CP_Image_340,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_340.png,12.5,48.0,4.0,F,Non-Anemic,0,Ejusu Government Hospital,Ashanti,262,64
+Image_341,CP_Image_341,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_341.png,12.2,60.0,5.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,213,84
+Image_342,CP_Image_342,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_342.png,12.5,24.0,2.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,247,150
+Image_343,CP_Image_343,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_343.png,13.6,12.0,1.0,F,Non-Anemic,0,Manhyia District Hospital,Ashanti,201,129
+Image_344,CP_Image_344,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_344.png,12.3,12.0,1.0,F,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,205,130
+Image_345,CP_Image_345,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_345.png,13.3,48.0,4.0,F,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,217,58
+Image_346,CP_Image_346,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_346.png,12.3,24.0,2.0,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,231,141
+Image_347,CP_Image_347,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_347.png,13.3,60.0,5.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,244,90
+Image_348,CP_Image_348,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_348.png,12.3,24.0,2.0,F,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,310,184
+Image_349,CP_Image_349,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_349.png,13.3,48.0,4.0,F,Non-Anemic,0,Nkawie-Toase Government Hospital,Ashanti,301,223
+Image_350,CP_Image_350,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_350.png,9.2,36.0,3.0,F,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,181,57
+Image_351,CP_Image_351,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_351.png,13.3,48.0,4.0,M,Non-Anemic,0,Kintampo Municipal Hospital,Bono-East,217,73
+Image_352,CP_Image_352,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_352.png,12.3,24.0,2.0,M,Non-Anemic,0,Sunyani Municipal Hospital,Bono,184,52
+Image_353,CP_Image_353,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_353.png,13.3,36.0,3.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,162,73
+Image_354,CP_Image_354,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_354.png,12.3,24.0,2.0,F,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,238,106
+Image_355,CP_Image_355,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_355.png,13.4,12.0,1.0,F,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,168,69
+Image_356,CP_Image_356,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_356.png,12.3,12.0,1.0,F,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,282,88
+Image_357,CP_Image_357,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_357.png,13.4,36.0,3.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,264,129
+Image_358,CP_Image_358,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_358.png,10.5,36.0,3.0,M,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,173,52
+Image_359,CP_Image_359,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_359.png,12.3,12.0,1.0,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,288,111
+Image_360,CP_Image_360,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_360.png,12.3,24.0,2.0,F,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,214,54
+Image_361,CP_Image_361,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_361.png,13.4,60.0,5.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,166,72
+Image_362,CP_Image_362,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_362.png,12.3,60.0,5.0,F,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,292,97
+Image_363,CP_Image_363,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_363.png,13.5,6.0,0.5,M,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,163,46
+Image_364,CP_Image_364,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_364.png,12.3,60.0,5.0,M,Non-Anemic,0,Manhyia District Hospital,Ashanti,249,82
+Image_365,CP_Image_365,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_365.png,13.6,36.0,3.0,F,Non-Anemic,0,Sunyani Municipal Hospital,Bono,172,145
+Image_366,CP_Image_366,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_366.png,12.5,48.0,4.0,F,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,171,119
+Image_367,CP_Image_367,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_367.png,13.5,60.0,5.0,F,Non-Anemic,0,Ejusu Government Hospital,Ashanti,243,78
+Image_368,CP_Image_368,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_368.png,10.5,36.0,3.0,F,Mild,1,Bolgatanga Regional Hospital,Upper East,169,81
+Image_369,CP_Image_369,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_369.png,10.5,48.0,4.0,F,Mild,1,Manhyia District Hospital,Ashanti,301,109
+Image_370,CP_Image_370,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_370.png,13.5,48.0,4.0,M,Non-Anemic,0,Kintampo Municipal Hospital,Bono-East,115,147
+Image_371,CP_Image_371,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_371.png,13.5,60.0,5.0,M,Non-Anemic,0,Sunyani Municipal Hospital,Bono,127,103
+Image_372,CP_Image_372,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_372.png,10.5,12.0,1.0,M,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,322,234
+Image_373,CP_Image_373,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_373.png,13.5,36.0,3.0,F,Non-Anemic,0,Manhyia District Hospital,Ashanti,243,127
+Image_374,CP_Image_374,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_374.png,13.5,48.0,4.0,M,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,228,135
+Image_375,CP_Image_375,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_375.png,13.5,24.0,2.0,F,Non-Anemic,0,Sunyani Municipal Hospital,Bono,228,118
+Image_376,CP_Image_376,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_376.png,13.5,60.0,5.0,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,223,96
+Image_377,CP_Image_377,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_377.png,10.5,12.0,1.0,F,Mild,1,Kintampo Municipal Hospital,Bono-East,305,100
+Image_378,CP_Image_378,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_378.png,13.5,36.0,3.0,M,Non-Anemic,0,Ejusu Government Hospital,Ashanti,213,228
+Image_379,CP_Image_379,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_379.png,13.6,60.0,5.0,F,Non-Anemic,0,SDA Hospital,Bono,223,120
+Image_380,CP_Image_380,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_380.png,13.6,36.0,3.0,F,Non-Anemic,0,Kintampo Municipal Hospital,Bono-East,204,96
+Image_381,CP_Image_381,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_381.png,13.6,24.0,2.0,F,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,357,124
+Image_382,CP_Image_382,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_382.png,13.6,48.0,4.0,F,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,304,76
+Image_383,CP_Image_383,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_383.png,7.2,48.0,4.0,M,Moderate,1,Sunyani Municipal Hospital,Bono,279,91
+Image_384,CP_Image_384,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_384.png,9.0,60.0,5.0,M,Moderate,1,Komfo Anokye Teaching Hospital,Ashanti,327,219
+Image_385,CP_Image_385,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_385.png,9.6,12.0,1.0,M,Moderate,1,Sunyani Municipal Hospital,Bono,298,118
+Image_386,CP_Image_386,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_386.png,9.6,12.0,1.0,M,Moderate,1,Manhyia District Hospital,Ashanti,246,70
+Image_387,CP_Image_387,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_387.png,9.6,12.0,1.0,M,Moderate,1,Sunyani Municipal Hospital,Bono,91,121
+Image_388,CP_Image_388,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_388.png,9.6,48.0,4.0,M,Moderate,1,Sunyani Municipal Hospital,Bono,334,220
+Image_389,CP_Image_389,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_389.png,9.6,9.0,0.75,M,Moderate,1,Sunyani Municipal Hospital,Bono,225,112
+Image_390,CP_Image_390,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_390.png,9.6,24.0,2.0,F,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,121,91
+Image_391,CP_Image_391,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_391.png,10.1,24.0,2.0,M,Mild,1,Manhyia District Hospital,Ashanti,292,105
+Image_392,CP_Image_392,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_392.png,10.1,24.0,2.0,M,Mild,1,Sunyani Municipal Hospital,Bono,267,172
+Image_393,CP_Image_393,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_393.png,10.1,12.0,1.0,F,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,346,87
+Image_394,CP_Image_394,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_394.png,12.8,24.0,2.0,F,Non-Anemic,0,Manhyia District Hospital,Ashanti,241,82
+Image_395,CP_Image_395,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_395.png,12.8,60.0,5.0,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,238,57
+Image_396,CP_Image_396,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_396.png,10.1,24.0,2.0,M,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,235,160
+Image_397,CP_Image_397,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_397.png,10.1,48.0,4.0,F,Mild,1,Ahmadiyya Muslim Hospital,Bono-East,262,88
+Image_398,CP_Image_398,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_398.png,10.2,36.0,3.0,M,Mild,1,Sunyani Municipal Hospital,Bono,181,121
+Image_399,CP_Image_399,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_399.png,8.9,36.0,3.0,F,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,246,70
+Image_400,CP_Image_400,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_400.png,8.9,60.0,5.0,M,Moderate,1,Kintampo Municipal Hospital,Bono-East,346,87
+Image_401,CP_Image_401,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_401.png,8.9,12.0,1.0,M,Moderate,1,Sunyani Municipal Hospital,Bono,175,139
+Image_402,CP_Image_402,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_402.png,8.9,12.0,1.0,M,Moderate,1,Holy Family Hospital,Bono,292,165
+Image_403,CP_Image_403,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_403.png,10.2,24.0,2.0,F,Mild,1,Nkawie-Toase Government Hospital,Ashanti,246,70
+Image_404,CP_Image_404,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_404.png,12.8,60.0,5.0,F,Non-Anemic,0,Sunyani Municipal Hospital,Bono,229,63
+Image_405,CP_Image_405,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_405.png,10.3,24.0,2.0,F,Mild,1,Ahmadiyya Muslim Hospital,Bono-East,365,159
+Image_406,CP_Image_406,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_406.png,10.3,12.0,1.0,F,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,210,103
+Image_407,CP_Image_407,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_407.png,10.3,24.0,2.0,M,Mild,1,Ahmadiyya Muslim Hospital,Bono-East,279,111
+Image_408,CP_Image_408,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_408.png,10.3,24.0,2.0,M,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,271,73
+Image_409,CP_Image_409,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_409.png,11.7,48.0,4.0,F,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,247,57
+Image_410,CP_Image_410,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_410.png,11.7,36.0,3.0,F,Non-Anemic,0,Sunyani Municipal Hospital,Bono,231,49
+Image_411,CP_Image_411,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_411.png,8.0,12.0,1.0,M,Moderate,1,Sunyani Municipal Hospital,Bono,301,109
+Image_412,CP_Image_412,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_412.png,8.0,12.0,1.0,M,Moderate,1,Ejusu Government Hospital,Ashanti,130,57
+Image_413,CP_Image_413,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_413.png,11.7,48.0,4.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,265,103
+Image_414,CP_Image_414,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_414.png,11.7,12.0,1.0,F,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,238,40
+Image_415,CP_Image_415,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_415.png,11.7,24.0,2.0,F,Non-Anemic,0,Sunyani Municipal Hospital,Bono,250,69
+Image_416,CP_Image_416,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_416.png,11.7,12.0,1.0,F,Non-Anemic,0,Ejusu Government Hospital,Ashanti,390,105
+Image_417,CP_Image_417,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_417.png,11.7,36.0,3.0,F,Non-Anemic,0,Nkawie-Toase Government Hospital,Ashanti,224,58
+Image_418,CP_Image_418,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_418.png,11.7,12.0,1.0,M,Non-Anemic,0,Nkawie-Toase Government Hospital,Ashanti,189,69
+Image_419,CP_Image_419,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_419.png,11.72,48.0,4.0,F,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,168,40
+Image_420,CP_Image_420,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_420.png,11.8,12.0,1.0,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,243,111
+Image_421,CP_Image_421,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_421.png,11.8,36.0,3.0,F,Non-Anemic,0,Kintampo Municipal Hospital,Bono-East,214,82
+Image_422,CP_Image_422,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_422.png,11.8,24.0,2.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,177,75
+Image_423,CP_Image_423,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_423.png,11.8,36.0,3.0,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,165,58
+Image_424,CP_Image_424,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_424.png,11.8,24.0,2.0,M,Non-Anemic,0,Kintampo Municipal Hospital,Bono-East,258,85
+Image_425,CP_Image_425,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_425.png,8.0,24.0,2.0,F,Moderate,1,Sunyani Municipal Hospital,Bono,144,141
+Image_426,CP_Image_426,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_426.png,11.8,48.0,4.0,M,Non-Anemic,0,Manhyia District Hospital,Ashanti,240,55
+Image_427,CP_Image_427,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_427.png,9.3,48.0,4.0,F,Moderate,1,Bolgatanga Regional Hospital,Upper East,316,94
+Image_428,CP_Image_428,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_428.png,10.6,36.0,3.0,M,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,151,85
+Image_429,CP_Image_429,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_429.png,10.6,36.0,3.0,F,Mild,1,Nkawie-Toase Government Hospital,Ashanti,208,97
+Image_430,CP_Image_430,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_430.png,13.6,48.0,4.0,M,Non-Anemic,0,Kintampo Municipal Hospital,Bono-East,187,76
+Image_431,CP_Image_431,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_431.png,13.6,24.0,2.0,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,184,67
+Image_432,CP_Image_432,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_432.png,13.6,12.0,1.0,F,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,171,55
+Image_433,CP_Image_433,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_433.png,13.7,48.0,4.0,F,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,238,91
+Image_434,CP_Image_434,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_434.png,13.7,60.0,5.0,M,Non-Anemic,0,Kintampo Municipal Hospital,Bono-East,355,97
+Image_435,CP_Image_435,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_435.png,13.7,60.0,5.0,M,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,213,228
+Image_436,CP_Image_436,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_436.png,13.8,24.0,2.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,306,96
+Image_437,CP_Image_437,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_437.png,13.8,36.0,3.0,M,Non-Anemic,0,Sunyani Municipal Hospital,Bono,370,139
+Image_438,CP_Image_438,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_438.png,10.6,36.0,3.0,M,Mild,1,Sunyani Municipal Hospital,Bono,179,79
+Image_439,CP_Image_439,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_439.png,10.6,48.0,4.0,M,Mild,1,Ahmadiyya Muslim Hospital,Bono-East,178,57
+Image_440,CP_Image_440,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_440.png,13.8,36.0,3.0,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,190,112
+Image_441,CP_Image_441,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_441.png,13.8,48.0,4.0,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,220,88
+Image_442,CP_Image_442,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_442.png,10.6,11.0,0.917,F,Mild,1,Kintampo Municipal Hospital,Bono-East,265,112
+Image_443,CP_Image_443,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_443.png,10.6,36.0,3.0,M,Mild,1,Nkawie-Toase Government Hospital,Ashanti,246,70
+Image_444,CP_Image_444,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_444.png,10.64,48.0,4.0,F,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,327,219
+Image_445,CP_Image_445,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_445.png,10.8,60.0,5.0,F,Mild,1,Ahmadiyya Muslim Hospital,Bono-East,222,75
+Image_446,CP_Image_446,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_446.png,10.8,12.0,1.0,M,Mild,1,Sunyani Municipal Hospital,Bono,430,225
+Image_447,CP_Image_447,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_447.png,14.1,24.0,2.0,F,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,184,108
+Image_448,CP_Image_448,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_448.png,10.8,36.0,3.0,M,Mild,1,Bolgatanga Regional Hospital,Upper East,160,64
+Image_449,CP_Image_449,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_449.png,14.1,48.0,4.0,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,217,58
+Image_450,CP_Image_450,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_450.png,14.2,12.0,1.0,M,Non-Anemic,0,Sunyani Municipal Hospital,Bono,157,90
+Image_451,CP_Image_451,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_451.png,11.1,12.0,1.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,157,94
+Image_452,CP_Image_452,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_452.png,12.1,12.0,1.0,M,Non-Anemic,0,Sunyani Municipal Hospital,Bono,210,103
+Image_453,CP_Image_453,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_453.png,11.2,48.0,4.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,202,111
+Image_454,CP_Image_454,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_454.png,12.1,36.0,3.0,M,Non-Anemic,0,Sunyani Municipal Hospital,Bono,264,78
+Image_455,CP_Image_455,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_455.png,11.2,24.0,2.0,F,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,217,73
+Image_456,CP_Image_456,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_456.png,12.1,12.0,1.0,M,Non-Anemic,0,Sunyani Municipal Hospital,Bono,321,106
+Image_457,CP_Image_457,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_457.png,12.1,24.0,2.0,M,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,306,112
+Image_458,CP_Image_458,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_458.png,12.15,48.0,4.0,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,328,115
+Image_459,CP_Image_459,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_459.png,12.2,48.0,4.0,F,Non-Anemic,0,Sunyani Municipal Hospital,Bono,342,106
+Image_460,CP_Image_460,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_460.png,9.2,12.0,1.0,M,Moderate,1,Kintampo Municipal Hospital,Bono-East,174,66
+Image_461,CP_Image_461,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_461.png,9.2,12.0,1.0,M,Moderate,1,Sunyani Municipal Hospital,Bono,157,66
+Image_462,CP_Image_462,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_462.png,12.5,48.0,4.0,F,Non-Anemic,0,Sunyani Municipal Hospital,Bono,369,112
+Image_463,CP_Image_463,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_463.png,12.5,48.0,4.0,M,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,382,114
+Image_464,CP_Image_464,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_464.png,12.5,48.0,4.0,M,Non-Anemic,0,Nkawie-Toase Government Hospital,Ashanti,169,72
+Image_465,CP_Image_465,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_465.png,12.5,36.0,3.0,F,Non-Anemic,0,Nkawie-Toase Government Hospital,Ashanti,322,103
+Image_466,CP_Image_466,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_466.png,12.6,36.0,3.0,F,Non-Anemic,0,Nkawie-Toase Government Hospital,Ashanti,265,115
+Image_467,CP_Image_467,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_467.png,12.6,60.0,5.0,M,Non-Anemic,0,Sunyani Municipal Hospital,Bono,262,96
+Image_468,CP_Image_468,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_468.png,12.7,24.0,2.0,F,Non-Anemic,0,Sunyani Municipal Hospital,Bono,183,46
+Image_469,CP_Image_469,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_469.png,12.6,24.0,2.0,M,Non-Anemic,0,Sunyani Municipal Hospital,Bono,187,61
+Image_470,CP_Image_470,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_470.png,12.6,48.0,4.0,M,Non-Anemic,0,Sunyani Municipal Hospital,Bono,311,100
+Image_471,CP_Image_471,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_471.png,10.1,24.0,2.0,M,Mild,1,Nkawie-Toase Government Hospital,Ashanti,148,46
+Image_472,CP_Image_472,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_472.png,12.7,24.0,2.0,F,Non-Anemic,0,Sunyani Municipal Hospital,Bono,278,52
+Image_473,CP_Image_473,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_473.png,10.1,24.0,2.0,M,Mild,1,Holy Family Hospital,Bono,237,70
+Image_474,CP_Image_474,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_474.png,12.7,60.0,5.0,F,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,300,106
+Image_475,CP_Image_475,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_475.png,12.8,60.0,5.0,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,301,87
+Image_476,CP_Image_476,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_476.png,4.6,12.0,1.0,F,Severe,1,SDA Hospital,Bono,301,109
+Image_477,CP_Image_477,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_477.png,6.1,24.0,2.0,F,Severe,1,Nkawie-Toase Government Hospital,Ashanti,172,51
+Image_478,CP_Image_478,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_478.png,6.1,12.0,1.0,M,Severe,1,Ahmadiyya Muslim Hospital,Bono-East,171,45
+Image_479,CP_Image_479,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_479.png,11.1,24.0,2.0,M,Non-Anemic,0,Sunyani Municipal Hospital,Bono,226,106
+Image_480,CP_Image_480,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_480.png,5.0,12.0,1.0,F,Severe,1,Komfo Anokye Teaching Hospital,Ashanti,462,115
+Image_481,CP_Image_481,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_481.png,11.2,48.0,4.0,M,Non-Anemic,0,Sunyani Municipal Hospital,Bono,208,123
+Image_482,CP_Image_482,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_482.png,6.3,60.0,5.0,F,Severe,1,Kintampo Municipal Hospital,Bono-East,163,40
+Image_483,CP_Image_483,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_483.png,11.2,6.0,0.5,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,161,129
+Image_484,CP_Image_484,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_484.png,6.3,12.0,1.0,M,Severe,1,Kintampo Municipal Hospital,Bono-East,136,87
+Image_485,CP_Image_485,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_485.png,6.3,12.0,1.0,M,Severe,1,Holy Family Hospital,Bono,246,70
+Image_486,CP_Image_486,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_486.png,11.2,24.0,2.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,282,76
+Image_487,CP_Image_487,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_487.png,6.4,24.0,2.0,M,Severe,1,Kintampo Municipal Hospital,Bono-East,317,96
+Image_488,CP_Image_488,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_488.png,6.4,12.0,1.0,M,Severe,1,Komfo Anokye Teaching Hospital,Ashanti,274,49
+Image_489,CP_Image_489,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_489.png,8.9,12.0,1.0,M,Moderate,1,Bolgatanga Regional Hospital,Upper East,160,88
+Image_490,CP_Image_490,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_490.png,8.9,8.0,0.667,M,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,252,64
+Image_491,CP_Image_491,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_491.png,12.0,36.0,3.0,F,Non-Anemic,0,Nkawie-Toase Government Hospital,Ashanti,184,85
+Image_492,CP_Image_492,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_492.png,8.9,36.0,3.0,F,Moderate,1,Sunyani Municipal Hospital,Bono,301,109
+Image_493,CP_Image_493,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_493.png,12.1,24.0,2.0,F,Non-Anemic,0,Manhyia District Hospital,Ashanti,325,106
+Image_494,CP_Image_494,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_494.png,9.0,60.0,5.0,M,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,228,87
+Image_495,CP_Image_495,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_495.png,9.1,12.0,1.0,F,Moderate,1,Komfo Anokye Teaching Hospital,Ashanti,163,85
+Image_496,CP_Image_496,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_496.png,9.1,48.0,4.0,F,Moderate,1,Kintampo Municipal Hospital,Bono-East,357,232
+Image_497,CP_Image_497,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_497.png,9.1,24.0,2.0,M,Moderate,1,Ejusu Government Hospital,Ashanti,235,84
+Image_498,CP_Image_498,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_498.png,12.1,36.0,3.0,M,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,291,129
+Image_499,CP_Image_499,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_499.png,9.1,12.0,1.0,F,Moderate,1,Sunyani Municipal Hospital,Bono,292,105
+Image_500,CP_Image_500,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_500.png,9.1,12.0,1.0,M,Moderate,1,Komfo Anokye Teaching Hospital,Ashanti,228,87
+Image_501,CP_Image_501,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_501.png,9.1,48.0,4.0,M,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,391,118
+Image_502,CP_Image_502,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_502.png,10.1,24.0,2.0,M,Mild,1,Bolgatanga Regional Hospital,Upper East,365,159
+Image_503,CP_Image_503,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_503.png,10.2,12.0,1.0,M,Mild,1,Manhyia District Hospital,Ashanti,128,61
+Image_504,CP_Image_504,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_504.png,10.2,12.0,1.0,F,Mild,1,Sunyani Municipal Hospital,Bono,153,65
+Image_505,CP_Image_505,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_505.png,10.3,36.0,3.0,M,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,292,165
+Image_506,CP_Image_506,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_506.png,13.0,48.0,4.0,M,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,211,97
+Image_507,CP_Image_507,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_507.png,13.0,60.0,5.0,M,Non-Anemic,0,Nkawie-Toase Government Hospital,Ashanti,302,81
+Image_508,CP_Image_508,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_508.png,13.0,24.0,2.0,F,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,274,73
+Image_509,CP_Image_509,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_509.png,10.3,36.0,3.0,F,Mild,1,Ahmadiyya Muslim Hospital,Bono-East,198,103
+Image_510,CP_Image_510,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_510.png,9.5,60.0,5.0,F,Moderate,1,SDA Hospital,Bono,205,79
+Image_511,CP_Image_511,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_511.png,9.6,12.0,1.0,F,Moderate,1,Kintampo Municipal Hospital,Bono-East,265,85
+Image_512,CP_Image_512,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_512.png,9.5,24.0,2.0,M,Moderate,1,Komfo Anokye Teaching Hospital,Ashanti,199,72
+Image_513,CP_Image_513,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_513.png,9.6,48.0,4.0,M,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,289,81
+Image_514,CP_Image_514,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_514.png,9.6,36.0,3.0,M,Moderate,1,Manhyia District Hospital,Ashanti,298,142
+Image_515,CP_Image_515,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_515.png,9.6,48.0,4.0,M,Moderate,1,Kintampo Municipal Hospital,Bono-East,256,70
+Image_516,CP_Image_516,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_516.png,9.6,12.0,1.0,F,Moderate,1,Bolgatanga Regional Hospital,Upper East,320,172
+Image_517,CP_Image_517,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_517.png,12.3,12.0,1.0,F,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,331,114
+Image_518,CP_Image_518,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_518.png,9.6,36.0,3.0,M,Moderate,1,Manhyia District Hospital,Ashanti,279,111
+Image_519,CP_Image_519,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_519.png,9.5,36.0,3.0,F,Moderate,1,Ejusu Government Hospital,Ashanti,315,141
+Image_520,CP_Image_520,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_520.png,9.7,12.0,1.0,F,Moderate,1,Bolgatanga Regional Hospital,Upper East,301,109
+Image_521,CP_Image_521,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_521.png,9.5,60.0,5.0,F,Moderate,1,Komfo Anokye Teaching Hospital,Ashanti,462,115
+Image_522,CP_Image_522,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_522.png,12.4,24.0,2.0,F,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,448,166
+Image_523,CP_Image_523,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_523.png,9.5,24.0,2.0,F,Moderate,1,Kintampo Municipal Hospital,Bono-East,168,91
+Image_524,CP_Image_524,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_524.png,9.7,24.0,2.0,M,Moderate,1,Bolgatanga Regional Hospital,Upper East,295,88
+Image_525,CP_Image_525,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_525.png,9.5,12.0,1.0,F,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,301,109
+Image_526,CP_Image_526,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_526.png,9.7,24.0,2.0,F,Moderate,1,Sunyani Municipal Hospital,Bono,327,219
+Image_527,CP_Image_527,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_527.png,9.7,24.0,2.0,M,Moderate,1,Komfo Anokye Teaching Hospital,Ashanti,292,100
+Image_528,CP_Image_528,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_528.png,9.7,36.0,3.0,F,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,301,109
+Image_529,CP_Image_529,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_529.png,12.4,24.0,2.0,F,Non-Anemic,0,Kintampo Municipal Hospital,Bono-East,436,159
+Image_530,CP_Image_530,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_530.png,9.7,24.0,2.0,F,Moderate,1,Komfo Anokye Teaching Hospital,Ashanti,222,64
+Image_531,CP_Image_531,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_531.png,12.3,48.0,4.0,F,Non-Anemic,0,Sunyani Municipal Hospital,Bono,334,106
+Image_532,CP_Image_532,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_532.png,9.5,60.0,5.0,F,Moderate,1,Kintampo Municipal Hospital,Bono-East,219,73
+Image_533,CP_Image_533,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_533.png,9.6,12.0,1.0,F,Moderate,1,Bolgatanga Regional Hospital,Upper East,111,42
+Image_534,CP_Image_534,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_534.png,9.5,48.0,4.0,M,Moderate,1,Manhyia District Hospital,Ashanti,292,105
+Image_535,CP_Image_535,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_535.png,9.7,60.0,5.0,F,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,177,55
+Image_536,CP_Image_536,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_536.png,9.5,12.0,1.0,M,Moderate,1,Bolgatanga Regional Hospital,Upper East,273,79
+Image_537,CP_Image_537,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_537.png,9.7,12.0,1.0,M,Moderate,1,Sunyani Municipal Hospital,Bono,153,65
+Image_538,CP_Image_538,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_538.png,12.3,12.0,1.0,F,Non-Anemic,0,Nkawie-Toase Government Hospital,Ashanti,507,160
+Image_539,CP_Image_539,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_539.png,9.6,24.0,2.0,M,Moderate,1,Bolgatanga Regional Hospital,Upper East,289,79
+Image_540,CP_Image_540,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_540.png,10.0,36.0,3.0,F,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,237,70
+Image_541,CP_Image_541,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_541.png,10.0,36.0,3.0,M,Mild,1,Ahmadiyya Muslim Hospital,Bono-East,162,49
+Image_542,CP_Image_542,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_542.png,10.0,48.0,4.0,M,Mild,1,Ejusu Government Hospital,Ashanti,223,58
+Image_543,CP_Image_543,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_543.png,12.6,48.0,4.0,M,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,151,75
+Image_544,CP_Image_544,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_544.png,10.0,36.0,3.0,M,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,244,70
+Image_545,CP_Image_545,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_545.png,10.0,12.0,1.0,F,Mild,1,Manhyia District Hospital,Ashanti,250,54
+Image_546,CP_Image_546,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_546.png,10.0,36.0,3.0,M,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,244,144
+Image_547,CP_Image_547,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_547.png,10.0,24.0,2.0,F,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,334,220
+Image_548,CP_Image_548,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_548.png,10.0,60.0,5.0,F,Mild,1,Nkawie-Toase Government Hospital,Ashanti,279,111
+Image_549,CP_Image_549,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_549.png,12.6,12.0,1.0,F,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,178,69
+Image_550,CP_Image_550,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_550.png,12.6,12.0,1.0,F,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,166,46
+Image_551,CP_Image_551,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_551.png,12.6,24.0,2.0,M,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,364,91
+Image_552,CP_Image_552,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_552.png,10.0,36.0,3.0,F,Mild,1,Bolgatanga Regional Hospital,Upper East,162,49
+Image_553,CP_Image_553,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_553.png,12.6,60.0,5.0,F,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,354,78
+Image_554,CP_Image_554,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_554.png,10.0,12.0,1.0,M,Mild,1,Ahmadiyya Muslim Hospital,Bono-East,229,48
+Image_555,CP_Image_555,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_555.png,10.0,12.0,1.0,M,Mild,1,Nkawie-Toase Government Hospital,Ashanti,246,70
+Image_556,CP_Image_556,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_556.png,10.0,36.0,3.0,F,Mild,1,Nkawie-Toase Government Hospital,Ashanti,228,87
+Image_557,CP_Image_557,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_557.png,10.0,12.0,1.0,F,Mild,1,Bolgatanga Regional Hospital,Upper East,238,72
+Image_558,CP_Image_558,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_558.png,12.6,36.0,3.0,F,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,252,154
+Image_559,CP_Image_559,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_559.png,12.6,36.0,3.0,M,Non-Anemic,0,Kintampo Municipal Hospital,Bono-East,241,148
+Image_560,CP_Image_560,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_560.png,10.01,36.0,3.0,F,Mild,1,Ahmadiyya Muslim Hospital,Bono-East,462,115
+Image_561,CP_Image_561,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_561.png,12.6,36.0,3.0,F,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,190,156
+Image_562,CP_Image_562,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_562.png,10.05,48.0,4.0,M,Mild,1,Nkawie-Toase Government Hospital,Ashanti,178,79
+Image_563,CP_Image_563,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_563.png,10.06,36.0,3.0,M,Mild,1,Ahmadiyya Muslim Hospital,Bono-East,222,75
+Image_564,CP_Image_564,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_564.png,10.1,24.0,2.0,M,Mild,1,Sunyani Municipal Hospital,Bono,228,79
+Image_565,CP_Image_565,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_565.png,10.1,12.0,1.0,F,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,301,109
+Image_566,CP_Image_566,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_566.png,12.8,12.0,1.0,F,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,513,160
+Image_567,CP_Image_567,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_567.png,10.2,12.0,1.0,F,Mild,1,Ejusu Government Hospital,Ashanti,211,66
+Image_568,CP_Image_568,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_568.png,10.2,48.0,4.0,F,Mild,1,Manhyia District Hospital,Ashanti,202,52
+Image_569,CP_Image_569,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_569.png,10.3,48.0,4.0,F,Mild,1,SDA Hospital,Bono,153,65
+Image_570,CP_Image_570,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_570.png,12.1,24.0,2.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,471,157
+Image_571,CP_Image_571,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_571.png,12.0,36.0,3.0,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,373,247
+Image_572,CP_Image_572,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_572.png,9.0,36.0,3.0,M,Moderate,1,Sunyani Municipal Hospital,Bono,262,130
+Image_573,CP_Image_573,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_573.png,9.0,48.0,4.0,F,Moderate,1,Kintampo Municipal Hospital,Bono-East,192,73
+Image_574,CP_Image_574,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_574.png,9.1,48.0,4.0,M,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,175,52
+Image_575,CP_Image_575,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_575.png,7.9,36.0,3.0,M,Moderate,1,Sunyani Municipal Hospital,Bono,267,79
+Image_576,CP_Image_576,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_576.png,11.6,60.0,5.0,M,Non-Anemic,0,Sunyani Municipal Hospital,Bono,355,69
+Image_577,CP_Image_577,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_577.png,8.0,36.0,3.0,M,Moderate,1,Sunyani Municipal Hospital,Bono,237,117
+Image_578,CP_Image_578,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_578.png,11.9,48.0,4.0,F,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,174,42
+Image_579,CP_Image_579,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_579.png,8.1,36.0,3.0,M,Moderate,1,Kintampo Municipal Hospital,Bono-East,217,60
+Image_580,CP_Image_580,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_580.png,8.9,36.0,3.0,M,Moderate,1,Sunyani Municipal Hospital,Bono,222,64
+Image_581,CP_Image_581,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_581.png,9.0,36.0,3.0,F,Moderate,1,Ejusu Government Hospital,Ashanti,322,234
+Image_582,CP_Image_582,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_582.png,9.2,36.0,3.0,F,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,151,103
+Image_583,CP_Image_583,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_583.png,10.2,48.0,4.0,F,Mild,1,Sunyani Municipal Hospital,Bono,244,87
+Image_584,CP_Image_584,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_584.png,10.2,12.0,1.0,F,Mild,1,Bolgatanga Regional Hospital,Upper East,195,63
+Image_585,CP_Image_585,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_585.png,13.9,60.0,5.0,M,Non-Anemic,0,Sunyani Municipal Hospital,Bono,172,37
+Image_586,CP_Image_586,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_586.png,9.6,36.0,3.0,F,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,112,42
+Image_587,CP_Image_587,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_587.png,11.5,24.0,2.0,F,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,172,37
+Image_588,CP_Image_588,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_588.png,11.5,24.0,2.0,M,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,220,88
+Image_589,CP_Image_589,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_589.png,7.3,36.0,3.0,F,Moderate,1,Manhyia District Hospital,Ashanti,237,70
+Image_590,CP_Image_590,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_590.png,11.5,60.0,5.0,F,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,213,84
+Image_591,CP_Image_591,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_591.png,11.5,60.0,5.0,M,Non-Anemic,0,Nkawie-Toase Government Hospital,Ashanti,286,157
+Image_592,CP_Image_592,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_592.png,11.52,36.0,3.0,M,Non-Anemic,0,Sunyani Municipal Hospital,Bono,263,133
+Image_593,CP_Image_593,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_593.png,7.3,48.0,4.0,M,Moderate,1,Ejusu Government Hospital,Ashanti,391,118
+Image_594,CP_Image_594,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_594.png,7.4,24.0,2.0,M,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,166,48
+Image_595,CP_Image_595,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_595.png,11.6,24.0,2.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,263,133
+Image_596,CP_Image_596,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_596.png,7.5,60.0,5.0,M,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,172,51
+Image_597,CP_Image_597,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_597.png,7.5,48.0,4.0,M,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,289,141
+Image_598,CP_Image_598,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_598.png,7.5,36.0,3.0,M,Moderate,1,Kintampo Municipal Hospital,Bono-East,121,91
+Image_599,CP_Image_599,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_599.png,7.5,12.0,1.0,M,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,262,141
+Image_600,CP_Image_600,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_600.png,11.6,48.0,4.0,F,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,217,58
+Image_601,CP_Image_601,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_601.png,11.6,12.0,1.0,M,Non-Anemic,0,Sunyani Municipal Hospital,Bono,211,46
+Image_602,CP_Image_602,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_602.png,7.6,36.0,3.0,M,Moderate,1,Bolgatanga Regional Hospital,Upper East,111,42
+Image_603,CP_Image_603,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_603.png,7.7,12.0,1.0,F,Moderate,1,Komfo Anokye Teaching Hospital,Ashanti,277,90
+Image_604,CP_Image_604,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_604.png,11.6,60.0,5.0,F,Non-Anemic,0,Kintampo Municipal Hospital,Bono-East,211,46
+Image_605,CP_Image_605,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_605.png,7.7,48.0,4.0,M,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,111,42
+Image_606,CP_Image_606,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_606.png,7.7,48.0,4.0,M,Moderate,1,Sunyani Municipal Hospital,Bono,295,82
+Image_607,CP_Image_607,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_607.png,7.8,60.0,5.0,F,Moderate,1,Komfo Anokye Teaching Hospital,Ashanti,193,79
+Image_608,CP_Image_608,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_608.png,7.8,12.0,1.0,M,Moderate,1,Manhyia District Hospital,Ashanti,175,85
+Image_609,CP_Image_609,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_609.png,7.8,12.0,1.0,F,Moderate,1,Kintampo Municipal Hospital,Bono-East,305,100
+Image_610,CP_Image_610,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_610.png,7.8,12.0,1.0,F,Moderate,1,Kintampo Municipal Hospital,Bono-East,153,65
+Image_611,CP_Image_611,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_611.png,7.8,12.0,1.0,M,Moderate,1,Komfo Anokye Teaching Hospital,Ashanti,307,102
+Image_612,CP_Image_612,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_612.png,7.8,12.0,1.0,F,Moderate,1,Komfo Anokye Teaching Hospital,Ashanti,199,70
+Image_613,CP_Image_613,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_613.png,7.8,36.0,3.0,M,Moderate,1,Manhyia District Hospital,Ashanti,111,42
+Image_614,CP_Image_614,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_614.png,7.89,24.0,2.0,M,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,391,118
+Image_615,CP_Image_615,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_615.png,7.9,36.0,3.0,F,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,292,105
+Image_616,CP_Image_616,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_616.png,7.9,24.0,2.0,M,Moderate,1,Ejusu Government Hospital,Ashanti,172,51
+Image_617,CP_Image_617,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_617.png,7.9,36.0,3.0,M,Moderate,1,Manhyia District Hospital,Ashanti,237,70
+Image_618,CP_Image_618,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_618.png,7.9,60.0,5.0,M,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,246,70
+Image_619,CP_Image_619,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_619.png,6.9,7.0,0.583,M,Severe,1,Ahmadiyya Muslim Hospital,Bono-East,357,99
+Image_620,CP_Image_620,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_620.png,6.9,24.0,2.0,M,Severe,1,Nkawie-Toase Government Hospital,Ashanti,222,75
+Image_621,CP_Image_621,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_621.png,7.1,12.0,1.0,M,Moderate,1,Sunyani Municipal Hospital,Bono,184,60
+Image_622,CP_Image_622,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_622.png,8.6,36.0,3.0,M,Moderate,1,Bolgatanga Regional Hospital,Upper East,301,84
+Image_623,CP_Image_623,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_623.png,8.6,36.0,3.0,F,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,277,90
+Image_624,CP_Image_624,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_624.png,11.9,36.0,3.0,F,Non-Anemic,0,Kintampo Municipal Hospital,Bono-East,211,46
+Image_625,CP_Image_625,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_625.png,8.8,12.0,1.0,F,Moderate,1,Ejusu Government Hospital,Ashanti,346,87
+Image_626,CP_Image_626,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_626.png,8.7,12.0,1.0,M,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,301,109
+Image_627,CP_Image_627,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_627.png,8.7,36.0,3.0,M,Moderate,1,Sunyani Municipal Hospital,Bono,292,105
+Image_628,CP_Image_628,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_628.png,8.7,24.0,2.0,M,Moderate,1,SDA Hospital,Bono,217,60
+Image_629,CP_Image_629,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_629.png,8.8,12.0,1.0,M,Moderate,1,SDA Hospital,Bono,298,118
+Image_630,CP_Image_630,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_630.png,8.8,12.0,1.0,F,Moderate,1,Ejusu Government Hospital,Ashanti,301,109
+Image_631,CP_Image_631,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_631.png,9.0,36.0,3.0,F,Moderate,1,Sunyani Municipal Hospital,Bono,230,94
+Image_632,CP_Image_632,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_632.png,12.1,60.0,5.0,M,Non-Anemic,0,Kintampo Municipal Hospital,Bono-East,207,121
+Image_633,CP_Image_633,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_633.png,9.2,12.0,1.0,F,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,289,69
+Image_634,CP_Image_634,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_634.png,9.2,48.0,4.0,M,Moderate,1,Komfo Anokye Teaching Hospital,Ashanti,306,139
+Image_635,CP_Image_635,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_635.png,9.2,12.0,1.0,M,Moderate,1,Komfo Anokye Teaching Hospital,Ashanti,299,93
+Image_636,CP_Image_636,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_636.png,9.2,24.0,2.0,F,Moderate,1,Bolgatanga Regional Hospital,Upper East,193,79
+Image_637,CP_Image_637,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_637.png,9.2,24.0,2.0,F,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,183,88
+Image_638,CP_Image_638,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_638.png,9.2,9.0,0.75,M,Moderate,1,Ejusu Government Hospital,Ashanti,337,85
+Image_639,CP_Image_639,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_639.png,9.2,24.0,2.0,M,Moderate,1,Sunyani Municipal Hospital,Bono,181,154
+Image_640,CP_Image_640,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_640.png,8.0,12.0,1.0,M,Moderate,1,Sunyani Municipal Hospital,Bono,111,42
+Image_641,CP_Image_641,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_641.png,8.0,24.0,2.0,M,Moderate,1,Ejusu Government Hospital,Ashanti,270,69
+Image_642,CP_Image_642,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_642.png,8.4,12.0,1.0,M,Moderate,1,Bolgatanga Regional Hospital,Upper East,112,42
+Image_643,CP_Image_643,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_643.png,8.4,48.0,4.0,M,Moderate,1,Kintampo Municipal Hospital,Bono-East,273,79
+Image_644,CP_Image_644,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_644.png,8.5,36.0,3.0,M,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,301,84
+Image_645,CP_Image_645,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_645.png,8.7,12.0,1.0,M,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,246,70
+Image_646,CP_Image_646,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_646.png,9.0,60.0,5.0,M,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,193,79
+Image_647,CP_Image_647,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_647.png,9.0,24.0,2.0,F,Moderate,1,Sunyani Municipal Hospital,Bono,178,79
+Image_648,CP_Image_648,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_648.png,7.0,48.0,4.0,M,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,237,70
+Image_649,CP_Image_649,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_649.png,7.0,24.0,2.0,M,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,199,70
+Image_650,CP_Image_650,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_650.png,7.98,48.0,4.0,F,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,237,88
+Image_651,CP_Image_651,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_651.png,11.9,36.0,3.0,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,195,139
+Image_652,CP_Image_652,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_652.png,8.7,60.0,5.0,M,Moderate,1,Ahmadiyya Muslim Hospital,Bono-East,141,94
+Image_653,CP_Image_653,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_653.png,12.0,12.0,1.0,F,Non-Anemic,0,Ejusu Government Hospital,Ashanti,195,139
+Image_654,CP_Image_654,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_654.png,12.0,24.0,2.0,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,283,106
+Image_655,CP_Image_655,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_655.png,12.01,48.0,4.0,F,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,279,90
+Image_656,CP_Image_656,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_656.png,9.0,12.0,1.0,M,Moderate,1,Komfo Anokye Teaching Hospital,Ashanti,213,70
+Image_657,CP_Image_657,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_657.png,9.2,36.0,3.0,M,Moderate,1,Ejusu Government Hospital,Ashanti,198,103
+Image_658,CP_Image_658,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_658.png,9.5,8.0,0.667,M,Moderate,1,Holy Family Hospital,Bono,274,91
+Image_659,CP_Image_659,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_659.png,10.1,36.0,3.0,F,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,214,70
+Image_660,CP_Image_660,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_660.png,10.2,36.0,3.0,M,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,111,42
+Image_661,CP_Image_661,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_661.png,12.9,60.0,5.0,M,Non-Anemic,0,Nkawie-Toase Government Hospital,Ashanti,258,222
+Image_662,CP_Image_662,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_662.png,10.3,12.0,1.0,M,Mild,1,Kintampo Municipal Hospital,Bono-East,205,76
+Image_663,CP_Image_663,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_663.png,13.1,36.0,3.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,228,213
+Image_664,CP_Image_664,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_664.png,13.1,48.0,4.0,F,Non-Anemic,0,Sunyani Municipal Hospital,Bono,238,91
+Image_665,CP_Image_665,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_665.png,10.6,12.0,1.0,M,Mild,1,Komfo Anokye Teaching Hospital,Ashanti,286,69
+Image_666,CP_Image_666,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_666.png,10.6,12.0,1.0,F,Mild,1,Nkawie-Toase Government Hospital,Ashanti,246,70
+Image_667,CP_Image_667,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_667.png,10.6,36.0,3.0,M,Mild,1,Kintampo Municipal Hospital,Bono-East,172,51
+Image_668,CP_Image_668,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_668.png,10.6,24.0,2.0,M,Mild,1,Kintampo Municipal Hospital,Bono-East,193,79
+Image_669,CP_Image_669,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_669.png,10.7,60.0,5.0,M,Mild,1,Nkawie-Toase Government Hospital,Ashanti,181,70
+Image_670,CP_Image_670,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_670.png,10.7,12.0,1.0,F,Mild,1,Ahmadiyya Muslim Hospital,Bono-East,136,100
+Image_671,CP_Image_671,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_671.png,12.1,48.0,4.0,F,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,220,88
+Image_672,CP_Image_672,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_672.png,12.1,24.0,2.0,F,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,220,88
+Image_673,CP_Image_673,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_673.png,12.1,48.0,4.0,F,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,163,213
+Image_674,CP_Image_674,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_674.png,12.1,24.0,2.0,F,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,258,222
+Image_675,CP_Image_675,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_675.png,9.7,12.0,1.0,M,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,365,103
+Image_676,CP_Image_676,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_676.png,9.7,12.0,1.0,M,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,228,87
+Image_677,CP_Image_677,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_677.png,11.9,36.0,3.0,F,Non-Anemic,0,Kintampo Municipal Hospital,Bono-East,192,82
+Image_678,CP_Image_678,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_678.png,8.6,8.0,0.667,M,Moderate,1,Nkawie-Toase Government Hospital,Ashanti,304,103
+Image_679,CP_Image_679,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_679.png,12.0,12.0,1.0,F,Non-Anemic,0,Ejusu Government Hospital,Ashanti,192,82
+Image_680,CP_Image_680,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_680.png,8.7,12.0,1.0,F,Moderate,1,Komfo Anokye Teaching Hospital,Ashanti,292,165
+Image_681,CP_Image_681,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_681.png,8.7,12.0,1.0,F,Moderate,1,Bolgatanga Regional Hospital,Upper East,184,67
+Image_682,CP_Image_682,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_682.png,12.0,48.0,4.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,192,82
+Image_683,CP_Image_683,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Anemic/Image_683.png,8.7,12.0,1.0,F,Moderate,1,Komfo Anokye Teaching Hospital,Ashanti,163,85
+Image_684,CP_Image_684,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_684.png,13.9,60.0,5.0,M,Non-Anemic,0,Kintampo Municipal Hospital,Bono-East,192,82
+Image_685,CP_Image_685,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_685.png,13.9,11.0,0.917,M,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,192,82
+Image_686,CP_Image_686,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_686.png,13.9,48.0,4.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,172,37
+Image_687,CP_Image_687,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_687.png,13.9,8.0,0.667,F,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,258,222
+Image_688,CP_Image_688,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_688.png,13.9,48.0,4.0,F,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,145,40
+Image_689,CP_Image_689,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_689.png,14.6,6.0,0.5,F,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,217,58
+Image_690,CP_Image_690,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_690.png,14.6,12.0,1.0,M,Non-Anemic,0,Ejusu Government Hospital,Ashanti,238,91
+Image_691,CP_Image_691,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_691.png,14.6,10.0,0.833,M,Non-Anemic,0,Sunyani Municipal Hospital,Bono,228,213
+Image_692,CP_Image_692,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_692.png,14.6,36.0,3.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,238,91
+Image_693,CP_Image_693,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_693.png,14.8,24.0,2.0,F,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,238,91
+Image_694,CP_Image_694,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_694.png,14.7,9.0,0.75,F,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,213,228
+Image_695,CP_Image_695,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_695.png,14.8,9.0,0.75,M,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,228,213
+Image_696,CP_Image_696,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_696.png,14.8,12.0,1.0,F,Non-Anemic,0,Nkawie-Toase Government Hospital,Ashanti,226,190
+Image_697,CP_Image_697,test,-1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_697.png,14.8,12.0,1.0,M,Non-Anemic,0,Kintampo Municipal Hospital,Bono-East,279,85
+Image_698,CP_Image_698,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_698.png,14.9,12.0,1.0,M,Non-Anemic,0,Nkawie-Toase Government Hospital,Ashanti,337,106
+Image_699,CP_Image_699,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_699.png,14.9,48.0,4.0,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,283,100
+Image_700,CP_Image_700,train,1,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_700.png,15.0,12.0,1.0,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,262,63
+Image_701,CP_Image_701,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_701.png,15.0,48.0,4.0,M,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,268,63
+Image_702,CP_Image_702,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_702.png,14.5,60.0,5.0,F,Non-Anemic,0,Sunyani Municipal Hospital,Bono,189,132
+Image_703,CP_Image_703,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_703.png,14.7,10.0,0.833,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,190,67
+Image_704,CP_Image_704,train,3,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_704.png,14.3,12.0,1.0,M,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,220,88
+Image_705,CP_Image_705,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_705.png,14.7,7.0,0.583,M,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,220,88
+Image_706,CP_Image_706,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_706.png,12.8,48.0,4.0,M,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,258,222
+Image_707,CP_Image_707,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_707.png,11.47,48.0,4.0,F,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,139,195
+Image_708,CP_Image_708,train,0,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_708.png,11.6,60.0,5.0,M,Non-Anemic,0,Komfo Anokye Teaching Hospital,Ashanti,180,63
+Image_709,CP_Image_709,train,4,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_709.png,12.1,48.0,4.0,M,Non-Anemic,0,Bolgatanga Regional Hospital,Upper East,166,42
+Image_710,CP_Image_710,train,2,ml/data/raw/cp_anemic/data/CP-AnemiC dataset/Non-anemic/Image_710.png,11.7,24.0,2.0,M,Non-Anemic,0,Ahmadiyya Muslim Hospital,Bono-East,204,69

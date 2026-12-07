@@ -1,0 +1,196 @@
+{
+  "dataset": "Anemia-seg (full-eye polygon masks, patient/augmentation-group isolated)",
+  "splits": {
+    "train": 287,
+    "val": 62,
+    "test": 62
+  },
+  "train_seconds_cpu": 760.5,
+  "best_val_dice": 0.7729,
+  "unet_test_latency_ms": 25.3,
+  "param_count": 1812017,
+  "classical_opencv_test": {
+    "dice_mean": 0.5305,
+    "dice_std": 0.2056,
+    "iou_mean": 0.3845,
+    "precision_mean": 0.5559,
+    "recall_mean": 0.5481
+  },
+  "compact_unet_test": {
+    "dice_mean": 0.7672,
+    "dice_std": 0.0903,
+    "iou_mean": 0.6305,
+    "precision_mean": 0.778,
+    "recall_mean": 0.7966
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.576,
+      "val_dice": 0.2065,
+      "val_iou": 0.1177
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.5074,
+      "val_dice": 0.3918,
+      "val_iou": 0.2736
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.4664,
+      "val_dice": 0.577,
+      "val_iou": 0.4224
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.4239,
+      "val_dice": 0.6674,
+      "val_iou": 0.5238
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.3953,
+      "val_dice": 0.6433,
+      "val_iou": 0.495
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.3681,
+      "val_dice": 0.7195,
+      "val_iou": 0.5807
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.3428,
+      "val_dice": 0.6761,
+      "val_iou": 0.5247
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.323,
+      "val_dice": 0.6993,
+      "val_iou": 0.5625
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.2984,
+      "val_dice": 0.6879,
+      "val_iou": 0.5379
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.2861,
+      "val_dice": 0.7282,
+      "val_iou": 0.5911
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.273,
+      "val_dice": 0.7424,
+      "val_iou": 0.6079
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.258,
+      "val_dice": 0.7361,
+      "val_iou": 0.5985
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.2503,
+      "val_dice": 0.6406,
+      "val_iou": 0.4932
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.2457,
+      "val_dice": 0.7228,
+      "val_iou": 0.5847
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.2354,
+      "val_dice": 0.7519,
+      "val_iou": 0.6186
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.229,
+      "val_dice": 0.7381,
+      "val_iou": 0.5998
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.2246,
+      "val_dice": 0.7607,
+      "val_iou": 0.6281
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.2179,
+      "val_dice": 0.7637,
+      "val_iou": 0.6306
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.2146,
+      "val_dice": 0.77,
+      "val_iou": 0.6386
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.2091,
+      "val_dice": 0.7643,
+      "val_iou": 0.6312
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.2045,
+      "val_dice": 0.771,
+      "val_iou": 0.638
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.1998,
+      "val_dice": 0.7668,
+      "val_iou": 0.634
+    },
+    {
+      "epoch": 23,
+      "train_loss": 0.201,
+      "val_dice": 0.7701,
+      "val_iou": 0.638
+    },
+    {
+      "epoch": 24,
+      "train_loss": 0.1989,
+      "val_dice": 0.7677,
+      "val_iou": 0.6352
+    },
+    {
+      "epoch": 25,
+      "train_loss": 0.1977,
+      "val_dice": 0.7729,
+      "val_iou": 0.6417
+    },
+    {
+      "epoch": 26,
+      "train_loss": 0.1953,
+      "val_dice": 0.7696,
+      "val_iou": 0.6378
+    },
+    {
+      "epoch": 27,
+      "train_loss": 0.193,
+      "val_dice": 0.7693,
+      "val_iou": 0.6374
+    },
+    {
+      "epoch": 28,
+      "train_loss": 0.1945,
+      "val_dice": 0.7694,
+      "val_iou": 0.6375
+    }
+  ]
+}

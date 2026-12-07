@@ -1,0 +1,581 @@
+{
+  "version": "ocusense-v1.0.0",
+  "project_name": "OcuSense (formerly HemoLens)",
+  "color_normalization": "Shades-of-Gray (Minkowski p=6)",
+  "who_guideline": "WHO 2024 Haemoglobin Cutoffs",
+  "abstain_max_interval_g_dl": 4.0,
+  "ensemble": {
+    "w_tab": 0.6,
+    "w_cnn": 0.4,
+    "cnn_input_size": 96,
+    "unet_input_size": 160
+  },
+  "conformal": {
+    "target_confidence": 0.9,
+    "q90_half_width": 3.101,
+    "calibration_n": 601,
+    "locked_test_empirical_coverage": 0.8598
+  },
+  "dataset": {
+    "hb_dataset": "CP-AnemiC (dawahealth/anaemia-conjunctival)",
+    "seg_dataset": "Anemia-seg (bharath56858/Anemia-seg, Apache-2.0)",
+    "total_hb_samples": 708,
+    "train_cv_samples": 601,
+    "locked_test_samples": 107,
+    "hb_range_g_dl": [
+      3.1,
+      15.0
+    ]
+  },
+  "cv_benchmark": {
+    "DummyMean": {
+      "mae": 1.7776,
+      "rmse": 2.2358,
+      "r2": -0.0007,
+      "pearson_r": -0.0354,
+      "within_1_g_dl": 0.3444,
+      "within_1_5_g_dl": 0.4659
+    },
+    "Ridge": {
+      "mae": 1.7097,
+      "rmse": 2.1784,
+      "r2": 0.0501,
+      "pearson_r": 0.2281,
+      "within_1_g_dl": 0.3611,
+      "within_1_5_g_dl": 0.5225
+    },
+    "ElasticNet": {
+      "mae": 1.7351,
+      "rmse": 2.2069,
+      "r2": 0.025,
+      "pearson_r": 0.1631,
+      "within_1_g_dl": 0.3561,
+      "within_1_5_g_dl": 0.5042
+    },
+    "SVR_RBF": {
+      "mae": 1.5566,
+      "rmse": 2.0565,
+      "r2": 0.1534,
+      "pearson_r": 0.402,
+      "within_1_g_dl": 0.4293,
+      "within_1_5_g_dl": 0.5907
+    },
+    "RandomForest": {
+      "mae": 1.5157,
+      "rmse": 1.9398,
+      "r2": 0.2467,
+      "pearson_r": 0.4976,
+      "within_1_g_dl": 0.421,
+      "within_1_5_g_dl": 0.5857
+    },
+    "ExtraTrees": {
+      "mae": 1.5213,
+      "rmse": 1.9397,
+      "r2": 0.2469,
+      "pearson_r": 0.4971,
+      "within_1_g_dl": 0.406,
+      "within_1_5_g_dl": 0.589
+    },
+    "HistGradientBoosting": {
+      "mae": 1.5503,
+      "rmse": 1.9854,
+      "r2": 0.2109,
+      "pearson_r": 0.4723,
+      "within_1_g_dl": 0.4143,
+      "within_1_5_g_dl": 0.5757
+    },
+    "ConjunctivaCNN": {
+      "mae": 1.6159,
+      "rmse": 2.0872,
+      "r2": 0.1279,
+      "pearson_r": 0.3604,
+      "within_1_g_dl": 0.396,
+      "within_1_5_g_dl": 0.5491
+    },
+    "HybridEnsemble": {
+      "mae": 1.5045,
+      "rmse": 1.9406,
+      "r2": 0.2461,
+      "pearson_r": 0.4996,
+      "within_1_g_dl": 0.4359,
+      "within_1_5_g_dl": 0.5923,
+      "weight_hgb": 0.6,
+      "weight_cnn": 0.4
+    }
+  },
+  "ablations": {
+    "normalization": {
+      "raw_rgb_no_wb": {
+        "mae": 1.4766,
+        "rmse": 1.8734,
+        "r2": 0.2974,
+        "pearson_r": 0.5471,
+        "within_1_g_dl": 0.4143,
+        "within_1_5_g_dl": 0.584
+      },
+      "shades_of_gray_p6": {
+        "mae": 1.5503,
+        "rmse": 1.9854,
+        "r2": 0.2109,
+        "pearson_r": 0.4723,
+        "within_1_g_dl": 0.4143,
+        "within_1_5_g_dl": 0.5757
+      }
+    },
+    "feature_groups": {
+      "color_pallor_only": {
+        "mae": 1.5289,
+        "rmse": 1.9677,
+        "r2": 0.2249,
+        "pearson_r": 0.4861,
+        "within_1_g_dl": 0.4043,
+        "within_1_5_g_dl": 0.5757
+      },
+      "color_plus_texture": {
+        "mae": 1.5442,
+        "rmse": 1.9763,
+        "r2": 0.2182,
+        "pearson_r": 0.4799,
+        "within_1_g_dl": 0.416,
+        "within_1_5_g_dl": 0.5824
+      },
+      "full_multimodal_features": {
+        "mae": 1.5503,
+        "rmse": 1.9854,
+        "r2": 0.2109,
+        "pearson_r": 0.4723,
+        "within_1_g_dl": 0.4143,
+        "within_1_5_g_dl": 0.5757
+      }
+    },
+    "cross_region_loro": {
+      "Ashanti": {
+        "mae": 1.5369,
+        "rmse": 1.9801,
+        "r2": 0.1644,
+        "pearson_r": 0.4314,
+        "within_1_g_dl": 0.3946,
+        "within_1_5_g_dl": 0.5939,
+        "n_samples": 261
+      },
+      "Bono": {
+        "mae": 1.4238,
+        "rmse": 1.8836,
+        "r2": 0.2042,
+        "pearson_r": 0.4917,
+        "within_1_g_dl": 0.4673,
+        "within_1_5_g_dl": 0.6355,
+        "n_samples": 107
+      },
+      "Bono-East": {
+        "mae": 1.6672,
+        "rmse": 2.1247,
+        "r2": 0.1035,
+        "pearson_r": 0.3551,
+        "within_1_g_dl": 0.3791,
+        "within_1_5_g_dl": 0.5425,
+        "n_samples": 153
+      },
+      "Upper East": {
+        "mae": 1.5713,
+        "rmse": 2.0332,
+        "r2": 0.3364,
+        "pearson_r": 0.5931,
+        "within_1_g_dl": 0.4125,
+        "within_1_5_g_dl": 0.5375,
+        "n_samples": 80
+      }
+    }
+  },
+  "locked_test_metrics": {
+    "tabular_hgb": {
+      "mae": 1.5433,
+      "rmse": 1.9934,
+      "r2": 0.3015,
+      "pearson_r": 0.5618,
+      "within_1_g_dl": 0.3832,
+      "within_1_5_g_dl": 0.5888
+    },
+    "cnn_regressor": {
+      "mae": 1.742,
+      "rmse": 2.3159,
+      "r2": 0.0572,
+      "pearson_r": 0.2847,
+      "within_1_g_dl": 0.4019,
+      "within_1_5_g_dl": 0.5607
+    },
+    "hybrid_ensemble": {
+      "mae": 1.5312,
+      "rmse": 2.048,
+      "r2": 0.2627,
+      "pearson_r": 0.537,
+      "within_1_g_dl": 0.4579,
+      "within_1_5_g_dl": 0.6075
+    },
+    "anemia_screening": {
+      "roc_auc": 0.8694,
+      "pr_auc": 0.8654,
+      "sensitivity_at_11_g_dl": 1.0,
+      "specificity_at_11_g_dl": 0.4773,
+      "optimal_youden_hb_cutoff": 10.46,
+      "sensitivity_at_youden": 0.873,
+      "specificity_at_youden": 0.75
+    }
+  },
+  "segmentation_metrics": {
+    "dataset": "Anemia-seg (full-eye polygon masks, patient/augmentation-group isolated)",
+    "splits": {
+      "train": 287,
+      "val": 62,
+      "test": 62
+    },
+    "train_seconds_cpu": 760.5,
+    "best_val_dice": 0.7729,
+    "unet_test_latency_ms": 25.3,
+    "param_count": 1812017,
+    "classical_opencv_test": {
+      "dice_mean": 0.5305,
+      "dice_std": 0.2056,
+      "iou_mean": 0.3845,
+      "precision_mean": 0.5559,
+      "recall_mean": 0.5481
+    },
+    "compact_unet_test": {
+      "dice_mean": 0.7672,
+      "dice_std": 0.0903,
+      "iou_mean": 0.6305,
+      "precision_mean": 0.778,
+      "recall_mean": 0.7966
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.576,
+        "val_dice": 0.2065,
+        "val_iou": 0.1177
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.5074,
+        "val_dice": 0.3918,
+        "val_iou": 0.2736
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.4664,
+        "val_dice": 0.577,
+        "val_iou": 0.4224
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.4239,
+        "val_dice": 0.6674,
+        "val_iou": 0.5238
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.3953,
+        "val_dice": 0.6433,
+        "val_iou": 0.495
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.3681,
+        "val_dice": 0.7195,
+        "val_iou": 0.5807
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.3428,
+        "val_dice": 0.6761,
+        "val_iou": 0.5247
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.323,
+        "val_dice": 0.6993,
+        "val_iou": 0.5625
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.2984,
+        "val_dice": 0.6879,
+        "val_iou": 0.5379
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.2861,
+        "val_dice": 0.7282,
+        "val_iou": 0.5911
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.273,
+        "val_dice": 0.7424,
+        "val_iou": 0.6079
+      },
+      {
+        "epoch": 12,
+        "train_loss": 0.258,
+        "val_dice": 0.7361,
+        "val_iou": 0.5985
+      },
+      {
+        "epoch": 13,
+        "train_loss": 0.2503,
+        "val_dice": 0.6406,
+        "val_iou": 0.4932
+      },
+      {
+        "epoch": 14,
+        "train_loss": 0.2457,
+        "val_dice": 0.7228,
+        "val_iou": 0.5847
+      },
+      {
+        "epoch": 15,
+        "train_loss": 0.2354,
+        "val_dice": 0.7519,
+        "val_iou": 0.6186
+      },
+      {
+        "epoch": 16,
+        "train_loss": 0.229,
+        "val_dice": 0.7381,
+        "val_iou": 0.5998
+      },
+      {
+        "epoch": 17,
+        "train_loss": 0.2246,
+        "val_dice": 0.7607,
+        "val_iou": 0.6281
+      },
+      {
+        "epoch": 18,
+        "train_loss": 0.2179,
+        "val_dice": 0.7637,
+        "val_iou": 0.6306
+      },
+      {
+        "epoch": 19,
+        "train_loss": 0.2146,
+        "val_dice": 0.77,
+        "val_iou": 0.6386
+      },
+      {
+        "epoch": 20,
+        "train_loss": 0.2091,
+        "val_dice": 0.7643,
+        "val_iou": 0.6312
+      },
+      {
+        "epoch": 21,
+        "train_loss": 0.2045,
+        "val_dice": 0.771,
+        "val_iou": 0.638
+      },
+      {
+        "epoch": 22,
+        "train_loss": 0.1998,
+        "val_dice": 0.7668,
+        "val_iou": 0.634
+      },
+      {
+        "epoch": 23,
+        "train_loss": 0.201,
+        "val_dice": 0.7701,
+        "val_iou": 0.638
+      },
+      {
+        "epoch": 24,
+        "train_loss": 0.1989,
+        "val_dice": 0.7677,
+        "val_iou": 0.6352
+      },
+      {
+        "epoch": 25,
+        "train_loss": 0.1977,
+        "val_dice": 0.7729,
+        "val_iou": 0.6417
+      },
+      {
+        "epoch": 26,
+        "train_loss": 0.1953,
+        "val_dice": 0.7696,
+        "val_iou": 0.6378
+      },
+      {
+        "epoch": 27,
+        "train_loss": 0.193,
+        "val_dice": 0.7693,
+        "val_iou": 0.6374
+      },
+      {
+        "epoch": 28,
+        "train_loss": 0.1945,
+        "val_dice": 0.7694,
+        "val_iou": 0.6375
+      }
+    ]
+  },
+  "top_permutation_features": [
+    {
+      "feature": "hsv_v_mean",
+      "importance_mae_drop": 0.0914,
+      "std": 0.032
+    },
+    {
+      "feature": "color_entropy_a",
+      "importance_mae_drop": 0.0658,
+      "std": 0.0148
+    },
+    {
+      "feature": "high_hue_ratio",
+      "importance_mae_drop": 0.0306,
+      "std": 0.0137
+    },
+    {
+      "feature": "rgb_r_std",
+      "importance_mae_drop": 0.0301,
+      "std": 0.0148
+    },
+    {
+      "feature": "lab_l_mean",
+      "importance_mae_drop": 0.0301,
+      "std": 0.0096
+    },
+    {
+      "feature": "lab_a_p90",
+      "importance_mae_drop": 0.0292,
+      "std": 0.0136
+    },
+    {
+      "feature": "rgb_g_mean",
+      "importance_mae_drop": 0.0252,
+      "std": 0.0066
+    },
+    {
+      "feature": "lab_a_p10",
+      "importance_mae_drop": 0.0209,
+      "std": 0.0089
+    },
+    {
+      "feature": "erythema_std",
+      "importance_mae_drop": 0.0203,
+      "std": 0.0138
+    },
+    {
+      "feature": "meta_age_years",
+      "importance_mae_drop": 0.0202,
+      "std": 0.0153
+    },
+    {
+      "feature": "rgb_b_mean",
+      "importance_mae_drop": 0.0196,
+      "std": 0.0278
+    },
+    {
+      "feature": "lab_b_std",
+      "importance_mae_drop": 0.0192,
+      "std": 0.0304
+    },
+    {
+      "feature": "lab_a_std",
+      "importance_mae_drop": 0.0184,
+      "std": 0.0064
+    },
+    {
+      "feature": "erythema_index",
+      "importance_mae_drop": 0.0163,
+      "std": 0.0178
+    },
+    {
+      "feature": "lab_a_median",
+      "importance_mae_drop": 0.0162,
+      "std": 0.0094
+    }
+  ],
+  "feature_columns": [
+    "rgb_r_mean",
+    "rgb_g_mean",
+    "rgb_b_mean",
+    "rgb_r_std",
+    "rgb_g_std",
+    "rgb_b_std",
+    "rg_ratio",
+    "rb_ratio",
+    "r_chromaticity",
+    "g_chromaticity",
+    "erythema_index",
+    "erythema_std",
+    "lab_l_mean",
+    "lab_l_std",
+    "lab_a_mean",
+    "lab_a_median",
+    "lab_a_std",
+    "lab_a_p10",
+    "lab_a_p25",
+    "lab_a_p75",
+    "lab_a_p90",
+    "lab_b_mean",
+    "lab_b_std",
+    "a_over_l",
+    "ycrcb_cr_mean",
+    "ycrcb_cr_std",
+    "ycrcb_cb_mean",
+    "hsv_s_mean",
+    "hsv_s_std",
+    "hsv_v_mean",
+    "hhr_hsv",
+    "high_hue_ratio",
+    "sclera_contrast_a",
+    "color_entropy_a",
+    "vessel_gradient_mean",
+    "vessel_gradient_p90",
+    "laplacian_energy_g",
+    "meta_age_years",
+    "meta_is_male"
+  ],
+  "feature_baselines": {
+    "rgb_r_mean": 149.3465,
+    "rgb_g_mean": 140.4499,
+    "rgb_b_mean": 139.2744,
+    "rgb_r_std": 10.2427,
+    "rgb_g_std": 20.939,
+    "rgb_b_std": 22.4482,
+    "rg_ratio": 1.0286,
+    "rb_ratio": 1.0444,
+    "r_chromaticity": 0.3432,
+    "g_chromaticity": 0.3306,
+    "erythema_index": 0.0193,
+    "erythema_std": 0.045,
+    "lab_l_mean": 59.2354,
+    "lab_l_std": 6.9046,
+    "lab_a_mean": 1.8002,
+    "lab_a_median": 1.503,
+    "lab_a_std": 5.1382,
+    "lab_a_p10": -4.1255,
+    "lab_a_p25": -1.4302,
+    "lab_a_p75": 5.2976,
+    "lab_a_p90": 8.5018,
+    "lab_b_mean": 1.5456,
+    "lab_b_std": 3.8905,
+    "a_over_l": 0.0298,
+    "ycrcb_cr_mean": 130.7923,
+    "ycrcb_cr_std": 6.7666,
+    "ycrcb_cb_mean": 126.4771,
+    "hsv_s_mean": 0.1081,
+    "hsv_s_std": 0.0681,
+    "hsv_v_mean": 0.6002,
+    "hhr_hsv": 0.0843,
+    "high_hue_ratio": 0.1048,
+    "sclera_contrast_a": 1.7809,
+    "color_entropy_a": 2.0537,
+    "vessel_gradient_mean": 7.9659,
+    "vessel_gradient_p90": 7.7782,
+    "laplacian_energy_g": 14.968,
+    "meta_age_years": 2.0,
+    "meta_is_male": 1.0
+  },
+  "training_seconds_total": 323.9
+}

@@ -1,0 +1,43 @@
+# WHO 2024 Guideline on Haemoglobin Cutoffs to Define Anaemia (g/dL)
+# Mild lower bound is inclusive, normal lower bound is inclusive.
+groups:
+  children_6_23m:
+    label: "Children (6–23 months)"
+    normal_min: 10.5
+    mild_min: 9.5
+    moderate_min: 7.0
+  children_24_59m:
+    label: "Children (24–59 months)"
+    normal_min: 11.0
+    mild_min: 10.0
+    moderate_min: 7.0
+  children_5_11y:
+    label: "Children (5–11 years)"
+    normal_min: 11.5
+    mild_min: 11.0
+    moderate_min: 8.0
+  adolescents_12_14y:
+    label: "Adolescents (12–14 years)"
+    normal_min: 12.0
+    mild_min: 11.0
+    moderate_min: 8.0
+  non_pregnant_women:
+    label: "Non-pregnant women (≥15 years)"
+    normal_min: 12.0
+    mild_min: 11.0
+    moderate_min: 8.0
+  pregnant_t1_t3:
+    label: "Pregnant women (1st & 3rd trimester)"
+    normal_min: 11.0
+    mild_min: 10.0
+    moderate_min: 7.0
+  pregnant_t2:
+    label: "Pregnant women (2nd trimester)"
+    normal_min: 10.5
+    mild_min: 9.5
+    moderate_min: 7.0
+  men_15_plus:
+    label: "Men (≥15 years)"
+    normal_min: 13.0
+    mild_min: 11.0
+    moderate_min: 8.0

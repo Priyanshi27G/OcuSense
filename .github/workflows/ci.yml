@@ -1,0 +1,40 @@
+name: OcuSense CI
+
+on:
+  push:
+    branches: [main, master, dev]
+  pull_request:
+    branches: [main, master, dev]
+
+jobs:
+  test-ml-and-backend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install --index-url https://download.pytorch.org/whl/cpu torch
+          pip install fastapi uvicorn[standard] pydantic pydantic-settings sqlalchemy alembic opencv-python-headless scikit-learn scipy matplotlib reportlab pyjwt pytest httpx python-multipart openpyxl pyyaml pillow numpy pypdf joblib
+      - name: Run full pytest suite
+        env:
+          PYTHONPATH: ml/src:backend
+        run: pytest tests/ -v
+
+  build-frontend-pwa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: frontend/package-lock.json
+      - name: Build Vite + React PWA
+        working-directory: frontend
+        run: |
+          npm ci
+          npm run build

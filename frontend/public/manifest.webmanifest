@@ -1,0 +1,10 @@
+{
+  "name": "HemoLens — AI Anaemia Screening",
+  "short_name": "HemoLens",
+  "description": "AI-assisted non-invasive haemoglobin estimation & anaemia screening (SDG 3)",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f8fb",
+  "theme_color": "#0e4e71",
+  "icons": []
+}

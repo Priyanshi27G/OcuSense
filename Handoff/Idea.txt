@@ -1,0 +1,292 @@
+For your project, I recommend a Python-based AI/ML backend with a React frontend. Since this is a third-year Software Engineering project, the technology stack should be modern, relatively easy to implement, cost-effective, and capable of demonstrating real AI/ML functionality.
+
+Your project combines three major technologies:
+
+* Computer Vision – To identify and extract the inner lower eyelid (conjunctiva) region.
+
+* Machine Learning / Deep Learning – To estimate hemoglobin levels from image features.
+
+* Full-Stack Development – To provide an interface where users upload images and view predictions.
+
+### 1\. Recommended Technology Stack
+
+Frontend
+
+Recommended
+
+![File:React.svg - Wikimedia Commons](https://images.openai.com/static-rsc-4/IU-HyKQDUCi2bpvgbmHBYiHM0rn5IJP0KU_I0bsEm4DOsS2TJJMk6jA7lKv9vh6WmB2lUuO9RI1a3DsUhxNxGlhTR8BDlemRHWWoRvy_EffjRxzQQT1Z7yYJ-L1wit6OBeigIa3kdq28C2PVP83oBPzdaBb4whwkZZZ7BwIb5GDvhgreoh4fEvo22IoBUp_4?purpose=fullsize)
+
+React.js
+
+User interface and image upload
+
+* React.js – Frontend development
+
+* Material UI (MUI) – UI components
+
+* Recharts – Prediction charts and visualizations
+
+* Axios – API communication
+
+    Backend
+
+    ![Python logo Icons, Logos, Symbols – Free Download PNG, SVG](https://images.openai.com/static-rsc-4/yOqAAz4CE4Y7drQkvKEZteLjjYQt1Px1fctGg8uLWsAUnKnKDLboHUa_w150M0_NBErXTvPCwVVS9slJ4AicoxhZCVn8YcL_jKXyhRB8Fw8uJBE50fJI4v1Oc-0Nb-cdhPu4mysXW7MIjIJOV_6_4XafX8ikG0FDMj8040fdJ-b178rYp12cdl_YeLkrJTtP?purpose=fullsize)
+
+    Python + FastAPI
+
+    Backend APIs and AI/ML integration
+
+* Python – Main programming language
+
+* FastAPI – REST API development
+
+* Pydantic – Request validation
+
+* Uvicorn – API server
+
+    Computer Vision
+
+    ![Multi-GPU Deep Learning Workstations – ANT PC](https://images.openai.com/static-rsc-4/k0NBBbv6KWHr7pkKbSo0QS14Dfhjaewrxuql_RvyfM6fuz8CRaDkwRP29Ggrws2rjqOjk8VzvtHYNE0Yt27AsrOd5lq_cweKjzOyeAMtWFNWvS09lmDjjKzf6UVUeNX0P86okB54K9MKzKHS68lIVsY9BvJyWSx0OTg1XTzXP7gDRM8T1aVk5uLI0exsrQPZ?purpose=fullsize)
+
+    OpenCV
+
+    Image processing and feature extraction
+
+* OpenCV – Noise removal, brightness adjustment, color normalization
+
+* NumPy – Image array operations
+
+* Pillow – Image handling
+
+* Scikit-image – Image segmentation and analysis
+
+    AI / Machine Learning
+
+    ![Pytorch Logo PNG Vector (SVG) Free Download](https://images.openai.com/static-rsc-4/EaBvi4W6TQzFXnOehP3BF_lIwHA7AuZvi11bh0pOVzSVXoKB-4pzK0i8f5h8vRWsXdzI7d_d5MmlcpI0WOG3P6o534_Cl0xDLX3j6At8Neb7Zbn7hN53eiZYofYb9civCpC2rhbdqA6cibnME2McuWF0CiD3pLJ2HisyCn92rBf__ELGG69osHnmQ0k8PSoT?purpose=fullsize)
+
+    PyTorch
+
+    Deep learning model development
+
+* PyTorch – Model training
+
+* Scikit-learn – Traditional ML algorithms
+
+* TensorFlow/Keras – Optional alternative
+
+* EfficientNet / MobileNet – Image classification or regression architectures
+
+    Database and Storage
+
+    ![Postgresql Logo PNG Transparent With Clear Background ID 473068 |  TOPpng](https://images.openai.com/static-rsc-4/XSP_fjnrm8VSsQeg81PWNQXklnkIrOM_dEWKNYK19Pj8jDWV5xapIESs9MAuSdRsyrXXKEQyUARu5XucWY3tP6Y_cNOixpRUioMdxlrXlWmb4VcIoZiPmQun35IBGAFddSXExgx052yQg5Dm7li27H_GDwTY3mgTp0uaPrspYxTfV_wbJzEqCRgqWjp3dYpv?purpose=fullsize)
+
+    PostgreSQL
+
+    User details and prediction history
+
+* PostgreSQL – Store user information and predictions
+
+* Local file storage – Store uploaded images during development
+
+* SQLAlchemy – Database ORM
+
+    Deployment
+
+    ![Learn How to Develop, Deploy, and Run Your Application with Docker | by Neeraj Kushwaha | Medium](https://images.openai.com/static-rsc-4/fvX34gJxo6GqQa5MYzO380XWIL6qXVCxlvzhvkLB_4_8Akut26nGRcAX2ifWUHlGQo_3a-yGi6Zj2FJup0LOYGAfYiRSK6KRAD3Lx5-e2Tuje1AyY6XQ5ItljbDDCzQqWL5RCMRbAsV7ohHiGSKZUE3dIdv_knevKs21rtpc5uCSYwiKjKkl1l73mJfuysQf?purpose=fullsize)
+
+    Cloud / Hosting
+
+    Application deployment
+
+* Render / Railway – Backend hosting
+
+* Vercel – React frontend hosting
+
+* Google Colab – Model training using GPU
+
+### 2\. Proposed System Architecture
+
+I suggest following this architecture for your application.
+
+### AI-powered Hemoglobin Estimation System
+
+React.js Frontend
+
+Upload / Capture Eye Image
+
+FastAPI Backend
+
+Image upload API and validation
+
+Computer Vision Pipeline
+
+Image preprocessing
+
+Noise removal, brightness, normalization
+
+ROI detection
+
+Lower conjunctiva identification
+
+Color analysis
+
+Redness and color intensity
+
+Feature extraction
+
+Color and texture features
+
+AI / ML Prediction Engine
+
+PyTorch / Scikit-learn
+
+Prediction Result
+
+### Hb: -- g/dL
+
+Estimated value with uncertainty and limitations
+
+PostgreSQL Database
+
+User details, image references and prediction history
+
+### 3\. Which ML Model Should You Use?
+
+This is probably the most important technical decision in your project.
+
+I recommend starting with two approaches and comparing their performance.
+
+| Model                   | Purpose                                    | Difficulty  |
+| ----------------------- | ------------------------------------------ | ----------- |
+| Random Forest Regressor | Predict Hb using extracted color features  | Easy        |
+| XGBoost Regressor       | Predict Hb using structured image features | Medium      |
+| CNN                     | Learn image patterns automatically         | Medium      |
+| MobileNetV3             | Lightweight image-based prediction         | Medium      |
+| EfficientNet-B0         | More advanced image-based prediction       | Medium–High |
+
+My recommendation:
+
+Start with a hybrid approach.
+
+* OpenCV extracts color and texture features.
+
+* Random Forest or XGBoost provides your baseline prediction.
+
+* MobileNetV3 or EfficientNet-B0 provides a deep learning comparison.
+
+The output should be a continuous numerical estimate, so this is a regression problem, not simply an image classification problem.
+
+One important requirement: you need a properly collected dataset of eye images paired with laboratory-measured hemoglobin values (CBC results). Without these paired ground-truth measurements, you cannot train or validate a meaningful prediction model.
+
+### 4\. Dataset Requirements
+
+You need a dataset containing:
+
+| Dataset field | Description                      |
+| ------------- | -------------------------------- |
+| Image ID      | Unique image identifier          |
+| Eye Image     | Inner lower eyelid image         |
+| Hemoglobin    | Laboratory-measured Hb value     |
+| Age           | Patient age                      |
+| Gender        | Patient gender, if collected     |
+| Image Quality | Image quality score              |
+| Device        | Camera/mobile device information |
+
+Potential research starting points:
+
+* [PhysioNet](https://physionet.org/?utm_source=chatgpt.com) – Medical research datasets.
+
+* [Kaggle](https://www.kaggle.com/datasets?utm_source=chatgpt.com) – Search for conjunctiva and anemia image datasets.
+
+* [Papers With Code](https://paperswithcode.com/?utm_source=chatgpt.com) – Research papers and associated implementations.
+
+Note: Do not assume these platforms provide a ready-to-use dataset with paired conjunctival photographs and CBC hemoglobin measurements. Verify the dataset contents and usage permissions.
+
+### 5\. Suggested Project Development Phases
+
+| Phase | Development work          | Technology               |
+| ----- | ------------------------- | ------------------------ |
+| 1     | Frontend and image upload | React                    |
+| 2     | Image preprocessing       | OpenCV                   |
+| 3     | Conjunctiva detection     | OpenCV / U-Net           |
+| 4     | Feature extraction        | OpenCV / NumPy           |
+| 5     | Model training            | PyTorch / Scikit-learn   |
+| 6     | Prediction API            | FastAPI                  |
+| 7     | Database integration      | PostgreSQL               |
+| 8     | Testing and deployment    | Pytest / Vercel / Render |
+
+### 6\. Important: Medical Accuracy and Validation
+
+There is one important scientific consideration to mention in your PPT.
+
+Estimating hemoglobin from conjunctival images is a research problem. Lighting, camera quality, image exposure, skin pigmentation, eye conditions and other factors can affect the image. An image-based estimate should not be presented as a confirmed hemoglobin measurement.
+
+For your project:
+
+* Compare predictions against laboratory CBC results.
+
+* Evaluate MAE, RMSE and R².
+
+* Perform validation across different devices and patient groups.
+
+* Display uncertainty and image quality warnings.
+
+* Clearly state that the prototype is not a substitute for a blood test or medical diagnosis.
+
+### 7\. Final Recommended Stack for Your PPT
+
+My recommended combination
+
+| Layer            | Selected technology                  |
+| ---------------- | ------------------------------------ |
+| Frontend         | React.js                             |
+| UI Framework     | Material UI                          |
+| Backend          | Python + FastAPI                     |
+| Image Processing | OpenCV + NumPy                       |
+| ROI Detection    | OpenCV / U-Net                       |
+| Machine Learning | PyTorch                              |
+| ML Model         | MobileNetV3 + Random Forest baseline |
+| Database         | PostgreSQL                           |
+| ORM              | SQLAlchemy                           |
+| Model Training   | Google Colab                         |
+| Deployment       | Vercel + Render                      |
+
+Why this stack?
+
+* Python provides excellent support for AI, ML and computer vision.
+
+* FastAPI makes it easy to expose ML models through REST APIs.
+
+* React makes it easy to build an interactive user interface.
+
+* OpenCV handles image preprocessing efficiently.
+
+* PyTorch supports experimentation with deep learning architectures.
+
+* PostgreSQL provides reliable storage for patient and prediction records.
+
+### 8\. Suggested PPT Structure
+
+I would organize your presentation into these 10 slides:
+
+* Project Title – AI-Based Hemoglobin Estimation Using Eye Images
+
+* Problem Statement
+
+* Proposed Solution
+
+* System Workflow
+
+* Proposed System Architecture
+
+* Technology Stack
+
+* AI/ML Model and Computer Vision Approach
+
+* Dataset Requirements and Model Training
+
+* Expected Results and Applications
+
+* Future Scope and Conclusion
+
+My suggestion: Use React + FastAPI + OpenCV + PyTorch + PostgreSQL. This is a strong, realistic technology stack for a third-year engineering project and gives you enough scope to demonstrate full-stack development, computer vision and AI/ML.
